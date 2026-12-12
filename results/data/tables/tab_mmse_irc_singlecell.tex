@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lllrrrrrrr@{}}
+\toprule
+Channel & $M\times U$ & Mod.\ (MCS) & \texttt{LMMSE} & \texttt{Diag-DMRS} & \texttt{IRC (RBLW)} & \texttt{IRC (OAS)} & \texttt{IRC (OAS+MSE)} & $\Delta_{\mathrm{OAS-LMMSE}}$ & Cost (\texttt{IRC}/\texttt{LMMSE}) \\
+ &  &  & [dB] & [dB] & [dB] & [dB] & [dB] & [dB] & [CMAC/RE] \\
+\midrule
+    CDL-C & $4\times 3$ & 16Q (13) & $\mathbf{17.28}$ & $17.58$ & $17.45$ & $17.48$ & $\mathbf{17.32}$ & $+0.20$ & 49 / 36 ($1.4\times$) \\
+    CDL-A & $16\times 8$ & 16Q (13) & $\mathbf{1.29}$ & $1.61$ & $1.56$ & $1.55$ & $\mathbf{1.31}$ & $+0.26$ & 542 / 289 ($1.9\times$) \\
+    CDL-C & $16\times 8$ & 16Q (13) & $\mathbf{13.04}$ & $14.01$ & $14.11$ & $14.06$ & $13.20$ & $+1.02$ & 542 / 289 ($1.9\times$) \\
+    CDL-D & $16\times 8$ & 16Q (13) & $\mathbf{21.12}$ & $22.10$ & $22.27$ & $22.21$ & $21.30$ & $+1.09$ & 542 / 289 ($1.9\times$) \\
+    CDL-C & $64\times 16$ & 16Q (10) & $\mathbf{-1.47}$ & $-0.80$ & $-0.74$ & $-0.81$ & $-1.39$ & $+0.66$ & 7.7k / 2.2k ($3.5\times$) \\
+    CDL-C & $64\times 16$ & 16Q (16) & $\mathbf{5.18}$ & $5.44$ & $5.70$ & $5.63$ & $5.41$ & $+0.45$ & 7.7k / 2.2k ($3.5\times$) \\
+    CDL-C & $64\times 16$ & 64Q (20) & $\mathbf{8.85}$ & $9.08$ & $9.50$ & $9.40$ & $9.12$ & $+0.55$ & 7.8k / 2.2k ($3.5\times$) \\
+    CDL-D & $64\times 16$ & 64Q (20) & $\mathbf{18.08}$ & $21.33$ & $22.31$ & $22.23$ & $19.16$ & $+4.15$ & 7.8k / 2.2k ($3.5\times$) \\
+    UMa & $64\times 16$ & QPSK (6) & $\mathbf{-4.59}$ & $-2.86$ & $-2.02$ & $-2.16$ & $-4.05$ & $+2.43$ & 7.7k / 2.2k ($3.6\times$) \\
+    DeepMIMO LOS & $64\times 16$ & 16Q (13) & $\mathbf{21.26}$ & $24.94$ & $25.10$ & $25.04$ & $21.49$ & $+3.78$ & 7.7k / 2.2k ($3.5\times$) \\
+    DeepMIMO NLOS & $64\times 16$ & 16Q (13) & \textit{10.3\%@40} & $\mathbf{39.53}$ & $\mathbf{39.51}$ & $\mathbf{39.51}$ & \textit{10.1\%@40} & \textit{unbr.} & 7.7k / 2.2k ($3.5\times$) \\
+    DeepMIMO NLOS & $256\times 16$ & 16Q (13) & $\mathbf{7.13}$ & $9.14$ & $9.90$ & $9.82$ & $7.55$ & $+2.69$ & 109.6k / 7.4k ($14.7\times$) \\
+    CDL-C & $256\times 24$ & 64Q (20) & $-4.22$ & $\mathbf{-4.29}$ & $-4.10$ & $-4.13$ & $-4.00$ & $+0.09$ & 164.7k / 15.0k ($10.9\times$) \\
+    CDL-D & $256\times 24$ & 16Q (16) & $\mathbf{0.70}$ & $\mathbf{0.66}$ & $1.11$ & $1.09$ & $1.16$ & $+0.39$ & 164.6k / 15.0k ($11.0\times$) \\
+    UMa & $256\times 24$ & 16Q (13) & $\mathbf{-8.56}$ & $\mathbf{-8.52}$ & $-7.86$ & $-7.90$ & $-7.91$ & $+0.66$ & 164.6k / 15.0k ($11.0\times$) \\
+    CDL-C & $256\times 48$ & 16Q (16) & $\mathbf{-2.04}$ & $\mathbf{-2.01}$ & $-1.59$ & $-1.60$ & $-1.67$ & $+0.44$ & 458.0k / 71.3k ($6.4\times$) \\
+    CDL-C & $16\times 16$ & QPSK (6) & $\mathbf{27.50}$ & \textit{58.5\%@37} & \textit{58.4\%@37} & \textit{58.4\%@37} & $27.70$ & \textit{unbr.} & 1.2k / 858 ($1.4\times$) \\
+    DeepMIMO LOS & $16\times 16$ & QPSK (6) & \textit{27.9\%@36} & \textit{52.8\%@36} & \textit{52.8\%@36} & \textit{52.8\%@36} & \textit{27.9\%@36} & \textit{unbr.} & 1.2k / 858 ($1.4\times$) \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,38 @@
+# Build directories
+build*/
+tmp/
+*.exe
+*.obj
+*.o
+*.a
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Report folder (excluded from initial commit; remove this line when ready to commit report/)
+report/
+
+# Local simulation outputs
+runs/
+matlab/results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.bak
+

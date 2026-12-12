@@ -1,0 +1,38 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Regime (Target MCS) & Detector & \texttt{FP64} & \texttt{FP32} & \texttt{FP16-SRAM+INT8} & \texttt{BF16} Core & \texttt{FP16} Pure \\
+ &  & [SNR, dB] & [$\Delta$ dB] & [$\Delta$ dB] & [$\Delta$ dB] & [$\Delta$ dB] \\
+\midrule
+    $16\times 8$ \texttt{CDL-C} 16Q (MCS 13) & \texttt{LMMSE} & $13.47$ & $+0.00$ & $+0.07$ & \textit{49.5\%@10} & $+0.45$ \\
+     & \texttt{EP} & $8.81$ & $+0.00$ & $-0.09$ & \textit{21.8\%@10} & $-0.04$ \\
+     & \texttt{SVD-OAMP} & $9.97$ & $+0.00$ & $-0.15$ & \textit{22.3\%@12} & $-0.12$ \\
+     & \texttt{K-best} & $7.30$ & $+0.00$ & $+0.00$ & $-0.01$ & $+0.00$ \\
+     & \texttt{FlexCore} & $6.84$ & $+0.00$ & $-0.01$ & $+0.41$ & $-0.01$ \\
+     & \texttt{LFSD} & $6.79$ & $+0.00$ & $+0.02$ & $+0.45$ & $+0.03$ \\
+     & \texttt{STS-SD} & $10.18$ & $+0.01$ & $+0.02$ & \textit{13.0\%@22} & $+0.02$ \\
+\midrule
+    $16\times 8$ \texttt{CDL-D} LOS 16Q (MCS 13) & \texttt{LMMSE} & $20.77$ & $+0.01$ & $+0.69$ & \textit{80.7\%@9} & \textit{33.4\%@20} \\
+     & \texttt{EP} & $14.90$ & $+0.00$ & $-0.24$ & \textit{72.6\%@10} & $+0.97$ \\
+     & \texttt{SVD-OAMP} & $17.46$ & $+0.00$ & $+0.42$ & \textit{69.2\%@11} & \textit{15.2\%@23} \\
+     & \texttt{K-best} & $13.11$ & $+0.00$ & $+0.00$ & $+0.09$ & $+0.02$ \\
+     & \texttt{FlexCore} & $10.98$ & $+0.00$ & $-0.01$ & \textit{33.9\%@15} & $+0.07$ \\
+     & \texttt{LFSD} & $10.69$ & $+0.00$ & $+0.00$ & \textit{31.5\%@23} & $+0.06$ \\
+     & \texttt{STS-SD} & $16.29$ & $+0.00$ & $+0.03$ & \textit{72.4\%@17} & $+1.57$ \\
+\midrule
+    $64\times 16$ \texttt{CDL-C} 64Q (MCS 20) & \texttt{LMMSE} & $9.31$ & $+0.00$ & $+0.01$ & \textit{70.7\%@8} & $+0.26$ \\
+     & \texttt{EP} & $7.50$ & $+0.00$ & $+0.00$ & \textit{46.5\%@10} & $+0.09$ \\
+     & \texttt{SVD-OAMP} & $8.04$ & $+0.00$ & $-0.02$ & \textit{42.1\%@12} & $+0.09$ \\
+     & \texttt{K-best} & $7.49$ & $+0.00$ & $-0.02$ & $+0.14$ & $+0.00$ \\
+     & \texttt{FlexCore} & $7.13$ & $+0.00$ & $+0.00$ & $+2.22$ & $+0.02$ \\
+     & \texttt{LFSD} & $8.26$ & $+0.00$ & $+0.00$ & $+2.94$ & $+0.04$ \\
+     & \texttt{STS-SD} & $9.59$ & $+0.00$ & $-0.01$ & \textit{13.0\%@24} & $+0.04$ \\
+\midrule
+    $16\times 16$ \texttt{CDL-C} QPSK (MCS 6) & \texttt{LMMSE} & $28.89$ & $-0.10$ & \textit{27.9\%@22} & \textit{92.6\%@8} & \textit{55.8\%@16} \\
+     & \texttt{EP} & $10.11$ & $+0.00$ & $-0.18$ & \textit{89.9\%@8} & $+0.54$ \\
+     & \texttt{SVD-OAMP} & $12.31$ & $+0.00$ & $-0.10$ & \textit{78.0\%@8} & $+2.16$ \\
+     & \texttt{K-best} & $21.32$ & $+0.00$ & $-0.01$ & $+0.36$ & $-0.05$ \\
+     & \texttt{FlexCore} & $18.63$ & $+0.00$ & $+0.04$ & \textit{100.0\%@8} & \textit{97.8\%@16} \\
+     & \texttt{LFSD} & $21.62$ & $+0.10$ & $+0.01$ & \textit{99.8\%@8} & \textit{98.3\%@16} \\
+     & \texttt{STS-SD} & \textit{97.9\%@30} & \textit{97.9\%@30} & \textit{98.0\%@30} & \textit{100.0\%@8} & \textit{100.0\%@8} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,21 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{i.i.d.\ Rayleigh ($1{,}000$ sl.)} & \multicolumn{3}{c}{\texttt{CDL-C} ($1{,}000$ sl.\ paired)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Modulation & Detector & Low MCS & Mid MCS & High MCS & Low MCS & Mid MCS & High MCS \\
+\midrule
+16-QAM & \texttt{LMMSE} & $\mathbf{-10.8}$ & $-8.6$ & $-6.2$ & $-1.5$ & $1.8$ & $5.2$ \\
+ & \texttt{EP} & $\mathbf{-10.9}$ & $\mathbf{-8.7}$ & $\mathbf{-6.4}$ & $\mathbf{-2.7}$ & $\mathbf{0.0}$ & $\mathbf{2.1}$ \\
+ & \texttt{SVD-OAMP} & $\mathbf{-10.9}$ & $\mathbf{-8.7}$ & $\mathbf{-6.5}$ & $\mathbf{-2.7}$ & $0.1$ & $2.5$ \\
+ & \texttt{AMP} & $\mathbf{-10.8}$ & $\mathbf{-8.7}$ & $\mathbf{-6.5}$ & \textit{(98\%)} & \textit{(99.52\%)} & \textit{(99.98\%)} \\
+ & \texttt{CG ($T=3$)} & $-10.8$ & $-8.5$ & $-5.8$ & \textit{(58\%)} & \textit{(89\%)} & \textit{(98\%)} \\
+ & \texttt{GS ($T=3$)} & $\mathbf{-10.8}$ & $-8.6$ & $-6.1$ & \textit{(75\%)} & \textit{(92\%)} & \textit{(98\%)} \\
+\midrule
+64-QAM & \texttt{LMMSE} & $-5.6$ & $\mathbf{-2.9}$ & $-0.3$ & $5.7$ & $8.8$ & $12.0$ \\
+ & \texttt{EP} & $\mathbf{-5.8}$ & $\mathbf{-3.0}$ & $\mathbf{-0.5}$ & $\mathbf{4.5}$ & $\mathbf{7.2}$ & $\mathbf{9.6}$ \\
+ & \texttt{SVD-OAMP} & $\mathbf{-5.8}$ & $\mathbf{-3.0}$ & $\mathbf{-0.4}$ & $4.7$ & $7.6$ & $9.9$ \\
+ & \texttt{AMP} & $\mathbf{-5.8}$ & $\mathbf{-3.0}$ & $\mathbf{-0.5}$ & \textit{(99\%)} & \textit{(99.96\%)} & \textit{(99.98\%)} \\
+ & \texttt{CG ($T=3$)} & $-5.2$ & $-1.8$ & $2.4$ & \textit{(99\%)} & \textit{(99.84\%)} & \textit{(99.98\%)} \\
+ & \texttt{GS ($T=3$)} & $-5.6$ & $-2.7$ & $0.1$ & \textit{(98\%)} & \textit{(99.80\%)} & \textit{(99.92\%)} \\
+\bottomrule
+\end{tabular}

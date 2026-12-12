@@ -1,0 +1,1699 @@
+[
+  {
+    "channel": "cdl_c",
+    "M": 4,
+    "U": 3,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 17.28,
+        "provisioned_cmacs_per_re": 36.1
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 10.52,
+        "provisioned_cmacs_per_re": 196.0
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": 10.51,
+        "provisioned_cmacs_per_re": 783.0
+      },
+      {
+        "detector": "Exact APP",
+        "snr_db": 10.38,
+        "provisioned_cmacs_per_re": 8231.8
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 17.28,
+        "provisioned_cmacs_per_re": 36.1
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 10.52,
+        "provisioned_cmacs_per_re": 196.0
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 10.51,
+        "provisioned_cmacs_per_re": 870.5
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "CG-LMMSE (T=3)",
+      "CG-LMMSE (T=8)",
+      "EP",
+      "SVD-OAMP",
+      "SUMIS",
+      "LFSD",
+      "FlexCore"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.882,
+        "lowest_snr": 14.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.627,
+        "lowest_snr": 14.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.747,
+        "lowest_snr": 14.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "K-best",
+      "0.50": "K-best",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "K-best",
+    "selected_snr_db": 10.52,
+    "loss_to_best_fixed_db": 0.01,
+    "lmmse_snr_db": 17.28,
+    "gain_over_lmmse_db": 6.76,
+    "selected_cmacs_per_re": 196.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.008,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.055
+  },
+  {
+    "channel": "cdl_a",
+    "M": 16,
+    "U": 8,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 1.29,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 0.83,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 0.35,
+        "provisioned_cmacs_per_re": 2895.5
+      },
+      {
+        "detector": "SUMIS",
+        "snr_db": 0.32,
+        "provisioned_cmacs_per_re": 4554.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 1.29,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 0.83,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 0.35,
+        "provisioned_cmacs_per_re": 2895.5
+      },
+      {
+        "detector": "SUMIS",
+        "snr_db": 0.32,
+        "provisioned_cmacs_per_re": 4554.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "GS-LMMSE (T=8)",
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "SVD-OAMP",
+      "FlexCore",
+      "LFSD"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.249,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.249,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.117,
+        "lowest_snr": 6.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "EP",
+      "0.50": "EP",
+      "1.00": "LMMSE"
+    },
+    "selected_detector_0p5db": "EP",
+    "selected_snr_db": 0.35,
+    "loss_to_best_fixed_db": 0.03,
+    "lmmse_snr_db": 1.29,
+    "gain_over_lmmse_db": 0.94,
+    "selected_cmacs_per_re": 2895.5,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.119,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.238
+  },
+  {
+    "channel": "cdl_c",
+    "M": 16,
+    "U": 8,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 13.04,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 7.2,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 6.69,
+        "provisioned_cmacs_per_re": 5848.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 13.04,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 7.2,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 6.69,
+        "provisioned_cmacs_per_re": 5848.0
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "SVD-OAMP",
+      "EP",
+      "SUMIS",
+      "LFSD"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.9393,
+        "lowest_snr": 10.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9817,
+        "lowest_snr": 8.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.983,
+        "lowest_snr": 18.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.9087,
+        "lowest_snr": 7.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "FlexCore",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 6.69,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": 13.04,
+    "gain_over_lmmse_db": 6.35,
+    "selected_cmacs_per_re": 5848.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.235,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.354
+  },
+  {
+    "channel": "cdl_d",
+    "M": 16,
+    "U": 8,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 21.12,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 13.44,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 11.1,
+        "provisioned_cmacs_per_re": 5848.0
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 10.85,
+        "provisioned_cmacs_per_re": 8822.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 21.12,
+        "provisioned_cmacs_per_re": 288.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 13.44,
+        "provisioned_cmacs_per_re": 1519.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 11.1,
+        "provisioned_cmacs_per_re": 5848.0
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 10.85,
+        "provisioned_cmacs_per_re": 8822.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "SVD-OAMP",
+      "EP",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.9243,
+        "lowest_snr": 9.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9637,
+        "lowest_snr": 8.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9667,
+        "lowest_snr": 14.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.93,
+        "lowest_snr": 8.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "FlexCore",
+      "1.00": "FlexCore"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 11.1,
+    "loss_to_best_fixed_db": 0.25,
+    "lmmse_snr_db": 21.12,
+    "gain_over_lmmse_db": 10.02,
+    "selected_cmacs_per_re": 5848.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.235,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.354
+  },
+  {
+    "channel": "cdl_c",
+    "M": 64,
+    "U": 16,
+    "qm": 4,
+    "mcs": 10,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -1.47,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -1.61,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -2.68,
+        "provisioned_cmacs_per_re": 8577.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": -2.72,
+        "provisioned_cmacs_per_re": 18839.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -1.47,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -1.61,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -2.68,
+        "provisioned_cmacs_per_re": 8577.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": -2.72,
+        "provisioned_cmacs_per_re": 18839.0
+      }
+    ],
+    "finite_dominated": [
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "MMSE-IRC",
+      "FlexCore",
+      "SUMIS",
+      "LFSD"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.578,
+        "lowest_snr": 3.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.7483,
+        "lowest_snr": -3.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.975,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.3018,
+        "lowest_snr": -1.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "SVD-OAMP",
+      "0.50": "SVD-OAMP",
+      "1.00": "SVD-OAMP"
+    },
+    "selected_detector_0p5db": "SVD-OAMP",
+    "selected_snr_db": -2.68,
+    "loss_to_best_fixed_db": 0.04,
+    "lmmse_snr_db": -1.47,
+    "gain_over_lmmse_db": 1.21,
+    "selected_cmacs_per_re": 8577.8,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.377,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.611
+  },
+  {
+    "channel": "cdl_c",
+    "M": 64,
+    "U": 16,
+    "qm": 4,
+    "mcs": 16,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 5.18,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": 3.67,
+        "provisioned_cmacs_per_re": 4821.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 1.36,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 1.08,
+        "provisioned_cmacs_per_re": 21850.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 5.18,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 1.36,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 1.08,
+        "provisioned_cmacs_per_re": 21850.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "SVD-OAMP",
+      "EP",
+      "SUMIS",
+      "LFSD"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.98,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.978,
+        "lowest_snr": 5.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9998,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.317,
+        "lowest_snr": 6.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.8056,
+        "lowest_snr": 6.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "K-best",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "K-best",
+    "selected_snr_db": 1.36,
+    "loss_to_best_fixed_db": 0.28,
+    "lmmse_snr_db": 5.18,
+    "gain_over_lmmse_db": 3.82,
+    "selected_cmacs_per_re": 7159.3,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.322,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.555
+  },
+  {
+    "channel": "cdl_c",
+    "M": 64,
+    "U": 16,
+    "qm": 6,
+    "mcs": 20,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 8.85,
+        "provisioned_cmacs_per_re": 2233.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 7.21,
+        "provisioned_cmacs_per_re": 8185.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 7.18,
+        "provisioned_cmacs_per_re": 19671.0
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 6.85,
+        "provisioned_cmacs_per_re": 25946.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 8.85,
+        "provisioned_cmacs_per_re": 2233.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 7.21,
+        "provisioned_cmacs_per_re": 8185.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 7.18,
+        "provisioned_cmacs_per_re": 19671.0
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 6.85,
+        "provisioned_cmacs_per_re": 25946.7
+      }
+    ],
+    "finite_dominated": [
+      "STS-SD",
+      "MMSE-IRC",
+      "SVD-OAMP",
+      "LFSD",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.9984,
+        "lowest_snr": 7.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.998,
+        "lowest_snr": 10.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9996,
+        "lowest_snr": 13.0
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.568,
+        "lowest_snr": 13.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.9526,
+        "lowest_snr": 10.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "K-best",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "K-best",
+    "selected_snr_db": 7.21,
+    "loss_to_best_fixed_db": 0.36,
+    "lmmse_snr_db": 8.85,
+    "gain_over_lmmse_db": 1.64,
+    "selected_cmacs_per_re": 8185.3,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.362,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.595
+  },
+  {
+    "channel": "cdl_d",
+    "M": 64,
+    "U": 16,
+    "qm": 6,
+    "mcs": 20,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 18.08,
+        "provisioned_cmacs_per_re": 2233.7
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": 17.2,
+        "provisioned_cmacs_per_re": 5333.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 14.54,
+        "provisioned_cmacs_per_re": 8185.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 12.76,
+        "provisioned_cmacs_per_re": 25946.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 18.08,
+        "provisioned_cmacs_per_re": 2233.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 14.54,
+        "provisioned_cmacs_per_re": 8185.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 12.76,
+        "provisioned_cmacs_per_re": 25946.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "SVD-OAMP",
+      "LFSD",
+      "EP"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.9722,
+        "lowest_snr": 9.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9808,
+        "lowest_snr": 9.0
+      },
+      {
+        "detector": "SUMIS",
+        "lowest_bler": null,
+        "lowest_snr": null
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9852,
+        "lowest_snr": 13.0
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.8204,
+        "lowest_snr": 11.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.961,
+        "lowest_snr": 9.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "FlexCore",
+      "1.00": "FlexCore"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 12.76,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": 18.08,
+    "gain_over_lmmse_db": 5.32,
+    "selected_cmacs_per_re": 25946.7,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 1.06,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.294
+  },
+  {
+    "channel": "uma_nlos",
+    "M": 64,
+    "U": 16,
+    "qm": 2,
+    "mcs": 6,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -4.59,
+        "provisioned_cmacs_per_re": 2169.7
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": -5.53,
+        "provisioned_cmacs_per_re": 4565.3
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": -5.66,
+        "provisioned_cmacs_per_re": 5488.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -6.7,
+        "provisioned_cmacs_per_re": 6614.3
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -4.59,
+        "provisioned_cmacs_per_re": 2169.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": -5.66,
+        "provisioned_cmacs_per_re": 5488.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -6.7,
+        "provisioned_cmacs_per_re": 6614.3
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "EP",
+      "FlexCore"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "SUMIS",
+        "lowest_bler": null,
+        "lowest_snr": null
+      }
+    ],
+    "outside_evaluation_scope": [
+      "CG-LMMSE (T=3)",
+      "GS-LMMSE (T=3)",
+      "SVD-OAMP",
+      "AMP",
+      "CG-LMMSE (T=8)",
+      "GS-LMMSE (T=8)"
+    ],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "K-best",
+      "0.50": "K-best",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "K-best",
+    "selected_snr_db": -6.7,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": -4.59,
+    "gain_over_lmmse_db": 2.11,
+    "selected_cmacs_per_re": 6614.3,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.3,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.534
+  },
+  {
+    "channel": "deepmimo_los",
+    "M": 64,
+    "U": 16,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 21.26,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": 14.32,
+        "provisioned_cmacs_per_re": 4821.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 13.68,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 10.15,
+        "provisioned_cmacs_per_re": 21850.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 10.12,
+        "provisioned_cmacs_per_re": 37478.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 21.26,
+        "provisioned_cmacs_per_re": 2193.7
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 13.68,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 10.15,
+        "provisioned_cmacs_per_re": 21850.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 10.12,
+        "provisioned_cmacs_per_re": 37478.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "SVD-OAMP",
+      "EP",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.8073,
+        "lowest_snr": 4
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.8458,
+        "lowest_snr": 4
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.8381,
+        "lowest_snr": 11
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.5404,
+        "lowest_snr": 10.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.7977,
+        "lowest_snr": 7.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "FlexCore",
+      "1.00": "FlexCore"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 10.15,
+    "loss_to_best_fixed_db": 0.03,
+    "lmmse_snr_db": 21.26,
+    "gain_over_lmmse_db": 11.11,
+    "selected_cmacs_per_re": 21850.7,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.899,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.133
+  },
+  {
+    "channel": "deepmimo_nlos",
+    "M": 64,
+    "U": 16,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "STS-SD",
+        "snr_db": 28.79,
+        "provisioned_cmacs_per_re": 4821.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 23.58,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 22.85,
+        "provisioned_cmacs_per_re": 18839.0
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 16.32,
+        "provisioned_cmacs_per_re": 21850.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 15.83,
+        "provisioned_cmacs_per_re": 37478.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "K-best",
+        "snr_db": 23.58,
+        "provisioned_cmacs_per_re": 7159.3
+      },
+      {
+        "detector": "EP",
+        "snr_db": 22.85,
+        "provisioned_cmacs_per_re": 18839.0
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 16.32,
+        "provisioned_cmacs_per_re": 21850.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 15.83,
+        "provisioned_cmacs_per_re": 37478.7
+      }
+    ],
+    "finite_dominated": [
+      "MMSE-IRC",
+      "SVD-OAMP",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "LMMSE",
+        "lowest_bler": 0.1031,
+        "lowest_snr": 40
+      },
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.9271,
+        "lowest_snr": 0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9531,
+        "lowest_snr": -4
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9625,
+        "lowest_snr": 12
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.7362,
+        "lowest_snr": 12.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.9435,
+        "lowest_snr": 12.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "LFSD",
+      "0.50": "FlexCore",
+      "1.00": "FlexCore"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 16.32,
+    "loss_to_best_fixed_db": 0.49,
+    "lmmse_snr_db": null,
+    "gain_over_lmmse_db": null,
+    "selected_cmacs_per_re": 21850.7,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.899,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.133
+  },
+  {
+    "channel": "deepmimo_nlos",
+    "M": 256,
+    "U": 16,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 7.13,
+        "provisioned_cmacs_per_re": 7441.7
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": 3.52,
+        "provisioned_cmacs_per_re": 11989.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 2.35,
+        "provisioned_cmacs_per_re": 14327.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 1.16,
+        "provisioned_cmacs_per_re": 29018.7
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 7.13,
+        "provisioned_cmacs_per_re": 7441.7
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": 5.63,
+        "provisioned_cmacs_per_re": 13825.8
+      },
+      {
+        "detector": "K-best",
+        "snr_db": 2.35,
+        "provisioned_cmacs_per_re": 14327.3
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": 1.16,
+        "provisioned_cmacs_per_re": 29018.7
+      }
+    ],
+    "finite_dominated": [
+      "SVD-OAMP",
+      "EP",
+      "SUMIS",
+      "LFSD",
+      "MMSE-IRC"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.7412,
+        "lowest_snr": -1
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.75,
+        "lowest_snr": -4
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.8554,
+        "lowest_snr": 11
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.4,
+        "lowest_snr": 4.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.5821,
+        "lowest_snr": -2.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "FlexCore",
+      "1.00": "FlexCore"
+    },
+    "selected_detector_0p5db": "FlexCore",
+    "selected_snr_db": 1.16,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": 7.13,
+    "gain_over_lmmse_db": 5.97,
+    "selected_cmacs_per_re": 29018.7,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 1.302,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.543
+  },
+  {
+    "channel": "cdl_c",
+    "M": 256,
+    "U": 24,
+    "qm": 6,
+    "mcs": 20,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -4.22,
+        "provisioned_cmacs_per_re": 15045.4
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -4.57,
+        "provisioned_cmacs_per_re": 31588.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": -4.64,
+        "provisioned_cmacs_per_re": 68937.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -4.22,
+        "provisioned_cmacs_per_re": 15045.4
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -4.57,
+        "provisioned_cmacs_per_re": 31588.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": -4.64,
+        "provisioned_cmacs_per_re": 68937.0
+      }
+    ],
+    "finite_dominated": [
+      "GS-LMMSE (T=8)",
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "K-best",
+      "LFSD",
+      "FlexCore",
+      "SUMIS",
+      "MMSE-IRC"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.8571,
+        "lowest_snr": 1.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.5304,
+        "lowest_snr": 1.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9738,
+        "lowest_snr": 1.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "SVD-OAMP",
+      "0.50": "LMMSE",
+      "1.00": "LMMSE"
+    },
+    "selected_detector_0p5db": "LMMSE",
+    "selected_snr_db": -4.22,
+    "loss_to_best_fixed_db": 0.42,
+    "lmmse_snr_db": -4.22,
+    "gain_over_lmmse_db": 0.0,
+    "selected_cmacs_per_re": 15045.4,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.734,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.106
+  },
+  {
+    "channel": "cdl_d",
+    "M": 256,
+    "U": 24,
+    "qm": 4,
+    "mcs": 16,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 0.7,
+        "provisioned_cmacs_per_re": 14985.4
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": -1.25,
+        "provisioned_cmacs_per_re": 24345.6
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -2.65,
+        "provisioned_cmacs_per_re": 31171.6
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": -3.09,
+        "provisioned_cmacs_per_re": 62371.2
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 0.7,
+        "provisioned_cmacs_per_re": 14985.4
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -2.65,
+        "provisioned_cmacs_per_re": 31171.6
+      },
+      {
+        "detector": "FlexCore",
+        "snr_db": -3.09,
+        "provisioned_cmacs_per_re": 62371.2
+      }
+    ],
+    "finite_dominated": [
+      "EP",
+      "LFSD",
+      "MMSE-IRC"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "SUMIS",
+        "lowest_bler": null,
+        "lowest_snr": null
+      }
+    ],
+    "outside_evaluation_scope": [
+      "CG-LMMSE (T=3)",
+      "GS-LMMSE (T=3)",
+      "SVD-OAMP",
+      "AMP",
+      "CG-LMMSE (T=8)",
+      "GS-LMMSE (T=8)"
+    ],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "FlexCore",
+      "0.50": "K-best",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "K-best",
+    "selected_snr_db": -2.65,
+    "loss_to_best_fixed_db": 0.44,
+    "lmmse_snr_db": 0.7,
+    "gain_over_lmmse_db": 3.35,
+    "selected_cmacs_per_re": 31171.6,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 1.263,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.634
+  },
+  {
+    "channel": "uma_nlos",
+    "M": 256,
+    "U": 24,
+    "qm": 4,
+    "mcs": 13,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -8.56,
+        "provisioned_cmacs_per_re": 14985.4
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -9.01,
+        "provisioned_cmacs_per_re": 30340.8
+      },
+      {
+        "detector": "SUMIS",
+        "snr_db": -9.03,
+        "provisioned_cmacs_per_re": 84192.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -8.56,
+        "provisioned_cmacs_per_re": 14985.4
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -9.01,
+        "provisioned_cmacs_per_re": 30340.8
+      },
+      {
+        "detector": "SUMIS",
+        "snr_db": -9.03,
+        "provisioned_cmacs_per_re": 84192.0
+      }
+    ],
+    "finite_dominated": [
+      "GS-LMMSE (T=3)",
+      "GS-LMMSE (T=8)",
+      "CG-LMMSE (T=8)",
+      "STS-SD",
+      "K-best",
+      "FlexCore",
+      "EP",
+      "LFSD",
+      "MMSE-IRC"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.1066,
+        "lowest_snr": -1.0
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.4363,
+        "lowest_snr": 0.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "SVD-OAMP",
+      "0.50": "LMMSE",
+      "1.00": "LMMSE"
+    },
+    "selected_detector_0p5db": "LMMSE",
+    "selected_snr_db": -8.56,
+    "loss_to_best_fixed_db": 0.47,
+    "lmmse_snr_db": -8.56,
+    "gain_over_lmmse_db": 0.0,
+    "selected_cmacs_per_re": 14985.4,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.732,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 1.104
+  },
+  {
+    "channel": "cdl_c",
+    "M": 256,
+    "U": 48,
+    "qm": 4,
+    "mcs": 16,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -2.04,
+        "provisioned_cmacs_per_re": 71295.3
+      },
+      {
+        "detector": "STS-SD",
+        "snr_db": -2.57,
+        "provisioned_cmacs_per_re": 117120.0
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -3.9,
+        "provisioned_cmacs_per_re": 149698.0
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -4.76,
+        "provisioned_cmacs_per_re": 168016.0
+      },
+      {
+        "detector": "EP",
+        "snr_db": -4.87,
+        "provisioned_cmacs_per_re": 468630.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": -2.04,
+        "provisioned_cmacs_per_re": 71295.3
+      },
+      {
+        "detector": "K-best",
+        "snr_db": -3.9,
+        "provisioned_cmacs_per_re": 149698.0
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": -4.76,
+        "provisioned_cmacs_per_re": 168016.0
+      },
+      {
+        "detector": "EP",
+        "snr_db": -4.87,
+        "provisioned_cmacs_per_re": 468630.0
+      }
+    ],
+    "finite_dominated": [
+      "FlexCore",
+      "MMSE-IRC",
+      "LFSD"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.993,
+        "lowest_snr": -1.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9928,
+        "lowest_snr": -1.0
+      },
+      {
+        "detector": "SUMIS",
+        "lowest_bler": null,
+        "lowest_snr": null
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9998,
+        "lowest_snr": -1.0
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.4404,
+        "lowest_snr": 1.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.8794,
+        "lowest_snr": -1.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "SVD-OAMP",
+      "0.50": "SVD-OAMP",
+      "1.00": "K-best"
+    },
+    "selected_detector_0p5db": "SVD-OAMP",
+    "selected_snr_db": -4.76,
+    "loss_to_best_fixed_db": 0.11,
+    "lmmse_snr_db": -2.04,
+    "gain_over_lmmse_db": 2.72,
+    "selected_cmacs_per_re": 168016.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 3.786,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 4.528
+  },
+  {
+    "channel": "cdl_c",
+    "M": 16,
+    "U": 16,
+    "qm": 2,
+    "mcs": 6,
+    "two_axis_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 27.5,
+        "provisioned_cmacs_per_re": 857.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 21.35,
+        "provisioned_cmacs_per_re": 3152.7
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": 12.04,
+        "provisioned_cmacs_per_re": 6849.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": 10.02,
+        "provisioned_cmacs_per_re": 17111.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LMMSE",
+        "snr_db": 27.5,
+        "provisioned_cmacs_per_re": 857.7
+      },
+      {
+        "detector": "LFSD",
+        "snr_db": 21.35,
+        "provisioned_cmacs_per_re": 3152.7
+      },
+      {
+        "detector": "SVD-OAMP",
+        "snr_db": 12.04,
+        "provisioned_cmacs_per_re": 6849.8
+      },
+      {
+        "detector": "EP",
+        "snr_db": 10.02,
+        "provisioned_cmacs_per_re": 17111.0
+      }
+    ],
+    "finite_dominated": [
+      "K-best",
+      "FlexCore",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "MMSE-IRC",
+        "lowest_bler": 0.5836,
+        "lowest_snr": 37
+      },
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.954,
+        "lowest_snr": 9.0
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9994,
+        "lowest_snr": 8.0
+      },
+      {
+        "detector": "STS-SD",
+        "lowest_bler": 0.991,
+        "lowest_snr": 28
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 1.0,
+        "lowest_snr": 4.0
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.5776,
+        "lowest_snr": 13.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.996,
+        "lowest_snr": 4.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "EP",
+      "0.50": "EP",
+      "1.00": "EP"
+    },
+    "selected_detector_0p5db": "EP",
+    "selected_snr_db": 10.02,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": 27.5,
+    "gain_over_lmmse_db": 17.48,
+    "selected_cmacs_per_re": 17111.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.683,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.914
+  },
+  {
+    "channel": "deepmimo_los",
+    "M": 16,
+    "U": 16,
+    "qm": 2,
+    "mcs": 6,
+    "two_axis_frontier": [
+      {
+        "detector": "LFSD",
+        "snr_db": 20.1,
+        "provisioned_cmacs_per_re": 3152.7
+      },
+      {
+        "detector": "EP",
+        "snr_db": 18.14,
+        "provisioned_cmacs_per_re": 17111.0
+      }
+    ],
+    "fixed_schedule_frontier": [
+      {
+        "detector": "LFSD",
+        "snr_db": 20.1,
+        "provisioned_cmacs_per_re": 3152.7
+      },
+      {
+        "detector": "EP",
+        "snr_db": 18.14,
+        "provisioned_cmacs_per_re": 17111.0
+      }
+    ],
+    "finite_dominated": [
+      "K-best",
+      "SVD-OAMP",
+      "FlexCore",
+      "SUMIS"
+    ],
+    "evaluated_unbracketed": [
+      {
+        "detector": "LMMSE",
+        "lowest_bler": 0.2792,
+        "lowest_snr": 36
+      },
+      {
+        "detector": "MMSE-IRC",
+        "lowest_bler": 0.5285,
+        "lowest_snr": 36
+      },
+      {
+        "detector": "CG-LMMSE (T=3)",
+        "lowest_bler": 0.8313,
+        "lowest_snr": 8
+      },
+      {
+        "detector": "GS-LMMSE (T=3)",
+        "lowest_bler": 0.9469,
+        "lowest_snr": -4
+      },
+      {
+        "detector": "STS-SD",
+        "lowest_bler": 0.3604,
+        "lowest_snr": 36
+      },
+      {
+        "detector": "AMP",
+        "lowest_bler": 0.9423,
+        "lowest_snr": 14
+      },
+      {
+        "detector": "CG-LMMSE (T=8)",
+        "lowest_bler": 0.5935,
+        "lowest_snr": 16.0
+      },
+      {
+        "detector": "GS-LMMSE (T=8)",
+        "lowest_bler": 0.939,
+        "lowest_snr": 13.0
+      }
+    ],
+    "outside_evaluation_scope": [],
+    "selection_rule": "lowest-cost fixed-schedule finite detector within delta_db of best fixed-schedule crossing",
+    "choices_by_allowance_db": {
+      "0.25": "EP",
+      "0.50": "EP",
+      "1.00": "EP"
+    },
+    "selected_detector_0p5db": "EP",
+    "selected_snr_db": 18.14,
+    "loss_to_best_fixed_db": 0.0,
+    "lmmse_snr_db": null,
+    "gain_over_lmmse_db": null,
+    "selected_cmacs_per_re": 17111.0,
+    "selected_fr1_100mhz_det_plus_interp_gmac_per_slot": 0.683,
+    "selected_fr1_100mhz_with_learning_gmac_per_slot": 0.914
+  }
+]

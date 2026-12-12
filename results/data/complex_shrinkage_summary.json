@@ -1,0 +1,3438 @@
+{
+  "configuration": {
+    "real_reference": "matlab/results/nr_uplink_phase2_interference_2026-12-07_npeb",
+    "seed": "19047623",
+    "slots_per_point": 1000,
+    "mcs": [
+      10,
+      13,
+      16
+    ],
+    "change": "--shrinkage-moments complex (RBLW/OAS weights for circular complex snapshots)"
+  },
+  "scenarios": {
+    "16x8_2intf_m3dB": {
+      "inband_cov_models :: MMSE-IRC (RBLW)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.117,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": 20.74
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3347,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2677,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.5945,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.5295,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (OAS)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.12,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": 21.03
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3403,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.274,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.534,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (RBLW+MSE)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1433,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.101,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3953,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.3217,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6645,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.599,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (OAS+MSE)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.146,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1037,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.401,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.329,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6695,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6025,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.146,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1037,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.401,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.329,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6695,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6025,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: CG-LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.17,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.127,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4277,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.365,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.695,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6255,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: GS-LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.681,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6843,
+            "lowest_snr": 22
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.8437,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.8447,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.942,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.939,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: AMP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9523,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.947,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.977,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.975,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9945,
+            "lowest_snr": 18
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.992,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: OAMP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 15.42
+          },
+          "complex": {
+            "snr_db": 13.82
+          },
+          "delta_db": -1.6
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.232,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1357,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.5135,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.383,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: EP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 13.61
+          },
+          "complex": {
+            "snr_db": 12.73
+          },
+          "delta_db": -0.88
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.16,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": 21.6
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4285,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.289,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: SUMIS": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 13.8
+          },
+          "complex": {
+            "snr_db": 12.94
+          },
+          "delta_db": -0.86
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1723,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.101,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4535,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.3255,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: STS-SD": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1683,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": 20.98
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4287,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2633,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.7055,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.5255,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: K-best": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 13.23
+          },
+          "complex": {
+            "snr_db": 12.67
+          },
+          "delta_db": -0.56
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 18.2
+          },
+          "complex": {
+            "snr_db": 16.22
+          },
+          "delta_db": -1.98
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.169,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": 21.64
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: LFSD": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 12.16
+          },
+          "complex": {
+            "snr_db": 11.84
+          },
+          "delta_db": -0.32
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 15.66
+          },
+          "complex": {
+            "snr_db": 14.7
+          },
+          "delta_db": -0.96
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 22.64
+          },
+          "complex": {
+            "snr_db": 18.55
+          },
+          "delta_db": -4.09
+        }
+      },
+      "prewhitened_all_methods :: FlexCore": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 12.33
+          },
+          "complex": {
+            "snr_db": 12.02
+          },
+          "delta_db": -0.31
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 15.84
+          },
+          "complex": {
+            "snr_db": 14.78
+          },
+          "delta_db": -1.06
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 23.26
+          },
+          "complex": {
+            "snr_db": 18.19
+          },
+          "delta_db": -5.07
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (SigCov-Sub+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "psd_fix_rerun",
+        "pre_fix_real_rerun": {
+          "mcs10": {
+            "snr_db": null,
+            "lowest_bler": 0.258,
+            "lowest_snr": 24
+          },
+          "mcs13": {
+            "snr_db": null,
+            "lowest_bler": 0.6323,
+            "lowest_snr": 24
+          },
+          "mcs16": {
+            "snr_db": null,
+            "lowest_bler": 0.9135,
+            "lowest_snr": 24
+          }
+        },
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1363,
+              "lowest_snr": 24
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1363,
+              "lowest_snr": 24
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.48,
+              "lowest_snr": 24
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.4797,
+              "lowest_snr": 24
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.862,
+              "lowest_snr": 24
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.862,
+              "lowest_snr": 24
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1363,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1147,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4797,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.4383,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.862,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.845,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (DD-Data+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "psd_fix_rerun",
+        "pre_fix_real_rerun": {
+          "mcs10": {
+            "snr_db": 21.3
+          },
+          "mcs13": {
+            "snr_db": null,
+            "lowest_bler": 0.2597,
+            "lowest_snr": 24
+          },
+          "mcs16": {
+            "snr_db": null,
+            "lowest_bler": 0.508,
+            "lowest_snr": 24
+          }
+        },
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 20.42
+            },
+            "real_rerun": {
+              "snr_db": 20.3
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.2267,
+              "lowest_snr": 24
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.2257,
+              "lowest_snr": 24
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.473,
+              "lowest_snr": 24
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.4725,
+              "lowest_snr": 24
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 20.3
+          },
+          "complex": {
+            "snr_db": 19.56
+          },
+          "delta_db": -0.74
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.2257,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1913,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4725,
+            "lowest_snr": 24
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.4285,
+            "lowest_snr": 24
+          },
+          "delta_db": null
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (Subspace-Ryy+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          6,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24
+        ],
+        "real_reference": "psd_fix_rerun",
+        "pre_fix_real_rerun": {
+          "mcs10": {
+            "snr_db": null,
+            "lowest_bler": 0.6967,
+            "lowest_snr": 10
+          },
+          "mcs13": {
+            "snr_db": null,
+            "lowest_bler": 0.8797,
+            "lowest_snr": 12
+          },
+          "mcs16": {
+            "snr_db": null,
+            "lowest_bler": 0.959,
+            "lowest_snr": 17
+          }
+        },
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.6967,
+              "lowest_snr": 10
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.6967,
+              "lowest_snr": 10
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.8797,
+              "lowest_snr": 12
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.8797,
+              "lowest_snr": 12
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.959,
+              "lowest_snr": 17
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.959,
+              "lowest_snr": 17
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6967,
+            "lowest_snr": 10
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6967,
+            "lowest_snr": 10
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.8797,
+            "lowest_snr": 12
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.8797,
+            "lowest_snr": 12
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.959,
+            "lowest_snr": 17
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.959,
+            "lowest_snr": 17
+          },
+          "delta_db": null
+        }
+      }
+    },
+    "64x16_2intf_0dB": {
+      "inband_cov_models :: MMSE-IRC (RBLW)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 3.31
+          },
+          "complex": {
+            "snr_db": 3.47
+          },
+          "delta_db": 0.16
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 7.27
+          },
+          "complex": {
+            "snr_db": 7.34
+          },
+          "delta_db": 0.07
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 13.24
+          },
+          "complex": {
+            "snr_db": 12.79
+          },
+          "delta_db": -0.45
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (OAS)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 3.29
+          },
+          "complex": {
+            "snr_db": 3.43
+          },
+          "delta_db": 0.14
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 7.26
+          },
+          "complex": {
+            "snr_db": 7.31
+          },
+          "delta_db": 0.05
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 13.4
+          },
+          "complex": {
+            "snr_db": 12.85
+          },
+          "delta_db": -0.55
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (RBLW+MSE)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.4
+          },
+          "complex": {
+            "snr_db": 2.55
+          },
+          "delta_db": 0.15
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 6.79
+          },
+          "complex": {
+            "snr_db": 6.74
+          },
+          "delta_db": -0.05
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1132,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": 13.65
+          },
+          "delta_db": null
+        }
+      },
+      "inband_cov_models :: MMSE-IRC (OAS+MSE)": {
+        "group": "inband_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.36
+          },
+          "complex": {
+            "snr_db": 2.49
+          },
+          "delta_db": 0.13
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 6.83
+          },
+          "complex": {
+            "snr_db": 6.75
+          },
+          "delta_db": -0.08
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1188,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": 13.84
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: LMMSE": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 1.92
+          },
+          "complex": {
+            "snr_db": 1.81
+          },
+          "delta_db": -0.11
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 5.81
+          },
+          "complex": {
+            "snr_db": 5.65
+          },
+          "delta_db": -0.16
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 10.93
+          },
+          "complex": {
+            "snr_db": 10.44
+          },
+          "delta_db": -0.49
+        }
+      },
+      "prew_dd_oas_mse :: OAMP": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 1.6
+          },
+          "complex": {
+            "snr_db": 1.51
+          },
+          "delta_db": -0.09
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.79
+          },
+          "complex": {
+            "snr_db": 4.63
+          },
+          "delta_db": -0.16
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 8.47
+          },
+          "complex": {
+            "snr_db": 8.15
+          },
+          "delta_db": -0.32
+        }
+      },
+      "prew_dd_oas_mse :: EP": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 1.37
+          },
+          "complex": {
+            "snr_db": 1.25
+          },
+          "delta_db": -0.12
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.71
+          },
+          "complex": {
+            "snr_db": 4.55
+          },
+          "delta_db": -0.16
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 8.8
+          },
+          "complex": {
+            "snr_db": 8.43
+          },
+          "delta_db": -0.37
+        }
+      },
+      "prew_dd_oas_mse :: K-best": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.8
+          },
+          "complex": {
+            "snr_db": 2.67
+          },
+          "delta_db": -0.13
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 5.77
+          },
+          "complex": {
+            "snr_db": 5.47
+          },
+          "delta_db": -0.3
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 10.05
+          },
+          "complex": {
+            "snr_db": 9.31
+          },
+          "delta_db": -0.74
+        }
+      },
+      "prew_dd_oas_mse :: LFSD": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 3.98
+          },
+          "complex": {
+            "snr_db": 3.75
+          },
+          "delta_db": -0.23
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 7.09
+          },
+          "complex": {
+            "snr_db": 6.72
+          },
+          "delta_db": -0.37
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 11.94
+          },
+          "complex": {
+            "snr_db": 11.02
+          },
+          "delta_db": -0.92
+        }
+      },
+      "prew_dd_oas_mse :: FlexCore": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.83
+          },
+          "complex": {
+            "snr_db": 2.65
+          },
+          "delta_db": -0.18
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 5.93
+          },
+          "complex": {
+            "snr_db": 5.64
+          },
+          "delta_db": -0.29
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 10.54
+          },
+          "complex": {
+            "snr_db": 9.76
+          },
+          "delta_db": -0.78
+        }
+      },
+      "prewhitened_all_methods :: LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.36
+          },
+          "complex": {
+            "snr_db": 2.49
+          },
+          "delta_db": 0.13
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 6.83
+          },
+          "complex": {
+            "snr_db": 6.75
+          },
+          "delta_db": -0.08
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1188,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": 13.84
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: CG-LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.64
+          },
+          "complex": {
+            "snr_db": 2.72
+          },
+          "delta_db": 0.08
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 8.47
+          },
+          "complex": {
+            "snr_db": 8.22
+          },
+          "delta_db": -0.25
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.2034,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1792,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: GS-LMMSE": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 7.63
+          },
+          "complex": {
+            "snr_db": 8.31
+          },
+          "delta_db": 0.68
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1686,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1732,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.41,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.4076,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: AMP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9813,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.9842,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9938,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.9946,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9986,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.999,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        }
+      },
+      "prewhitened_all_methods :: OAMP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 0.88
+          },
+          "complex": {
+            "snr_db": 1.03
+          },
+          "delta_db": 0.15
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.29
+          },
+          "complex": {
+            "snr_db": 4.44
+          },
+          "delta_db": 0.15
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 7.56
+          },
+          "complex": {
+            "snr_db": 7.62
+          },
+          "delta_db": 0.06
+        }
+      },
+      "prewhitened_all_methods :: EP": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 0.81
+          },
+          "complex": {
+            "snr_db": 0.96
+          },
+          "delta_db": 0.15
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.19
+          },
+          "complex": {
+            "snr_db": 4.33
+          },
+          "delta_db": 0.14
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 7.46
+          },
+          "complex": {
+            "snr_db": 7.48
+          },
+          "delta_db": 0.02
+        }
+      },
+      "prewhitened_all_methods :: SUMIS": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 0.9
+          },
+          "complex": {
+            "snr_db": 1.02
+          },
+          "delta_db": 0.12
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.52
+          },
+          "complex": {
+            "snr_db": 4.59
+          },
+          "delta_db": 0.07
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 8.46
+          },
+          "complex": {
+            "snr_db": 8.32
+          },
+          "delta_db": -0.14
+        }
+      },
+      "prewhitened_all_methods :: STS-SD": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 4.45
+          },
+          "complex": {
+            "snr_db": 4.5
+          },
+          "delta_db": 0.05
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 7.23
+          },
+          "complex": {
+            "snr_db": 7.2
+          },
+          "delta_db": -0.03
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 10.47
+          },
+          "complex": {
+            "snr_db": 10.24
+          },
+          "delta_db": -0.23
+        }
+      },
+      "prewhitened_all_methods :: K-best": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.46
+          },
+          "complex": {
+            "snr_db": 2.57
+          },
+          "delta_db": 0.11
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.76
+          },
+          "complex": {
+            "snr_db": 4.92
+          },
+          "delta_db": 0.16
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 7.34
+          },
+          "complex": {
+            "snr_db": 7.41
+          },
+          "delta_db": 0.07
+        }
+      },
+      "prewhitened_all_methods :: LFSD": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.57
+          },
+          "complex": {
+            "snr_db": 2.78
+          },
+          "delta_db": 0.21
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 5.14
+          },
+          "complex": {
+            "snr_db": 5.32
+          },
+          "delta_db": 0.18
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 7.72
+          },
+          "complex": {
+            "snr_db": 7.92
+          },
+          "delta_db": 0.2
+        }
+      },
+      "prewhitened_all_methods :: FlexCore": {
+        "group": "prewhitened_all_methods",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "preserved",
+        "mcs10": {
+          "real": {
+            "snr_db": 2.08
+          },
+          "complex": {
+            "snr_db": 2.26
+          },
+          "delta_db": 0.18
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 4.49
+          },
+          "complex": {
+            "snr_db": 4.7
+          },
+          "delta_db": 0.21
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 6.94
+          },
+          "complex": {
+            "snr_db": 7.16
+          },
+          "delta_db": 0.22
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (SigCov-Sub+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 6.74
+            },
+            "real_rerun": {
+              "snr_db": 6.77
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.2888,
+              "lowest_snr": 14
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.2888,
+              "lowest_snr": 14
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.9066,
+              "lowest_snr": 14
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.9066,
+              "lowest_snr": 14
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 6.77
+          },
+          "complex": {
+            "snr_db": 6.89
+          },
+          "delta_db": 0.12
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.2888,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2924,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.9066,
+            "lowest_snr": 14
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.911,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (DD-Data+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 1.91
+            },
+            "real_rerun": {
+              "snr_db": 1.92
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": 5.8
+            },
+            "real_rerun": {
+              "snr_db": 5.81
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": 10.93
+            },
+            "real_rerun": {
+              "snr_db": 10.93
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 1.92
+          },
+          "complex": {
+            "snr_db": 1.81
+          },
+          "delta_db": -0.11
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": 5.81
+          },
+          "complex": {
+            "snr_db": 5.65
+          },
+          "delta_db": -0.16
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": 10.93
+          },
+          "complex": {
+            "snr_db": 10.44
+          },
+          "delta_db": -0.49
+        }
+      },
+      "prior_art_cov_models :: MMSE-IRC (Subspace-Ryy+MSE)": {
+        "group": "prior_art_cov_models",
+        "snrs_compared": [
+          -2,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.6527,
+              "lowest_snr": 0
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.6527,
+              "lowest_snr": 0
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.8572,
+              "lowest_snr": 3
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.8572,
+              "lowest_snr": 3
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.956,
+              "lowest_snr": 4
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.956,
+              "lowest_snr": 4
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6527,
+            "lowest_snr": 0
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6527,
+            "lowest_snr": 0
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.8572,
+            "lowest_snr": 3
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.8572,
+            "lowest_snr": 3
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.956,
+            "lowest_snr": 4
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.9562,
+            "lowest_snr": 4
+          },
+          "delta_db": null
+        }
+      }
+    },
+    "64x16_2intf_m4p5dB_coherent": {
+      "cov_models :: MMSE-IRC (OAS)": {
+        "group": "cov_models",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.3188,
+              "lowest_snr": 4
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.3188,
+              "lowest_snr": 4
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.5866,
+              "lowest_snr": 4
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.5866,
+              "lowest_snr": 4
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.749,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.749,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3188,
+            "lowest_snr": 4
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.3215,
+            "lowest_snr": 2
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.5866,
+            "lowest_snr": 4
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.5892,
+            "lowest_snr": 6
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.749,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.7502,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      },
+      "cov_models :: MMSE-IRC (OAS+MSE)": {
+        "group": "cov_models",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1803,
+              "lowest_snr": 8
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1803,
+              "lowest_snr": 8
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.4068,
+              "lowest_snr": 8
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.4068,
+              "lowest_snr": 8
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.6016,
+              "lowest_snr": 12
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.6016,
+              "lowest_snr": 12
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1803,
+            "lowest_snr": 8
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1823,
+            "lowest_snr": 8
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4068,
+            "lowest_snr": 8
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.4082,
+            "lowest_snr": 10
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6016,
+            "lowest_snr": 12
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6028,
+            "lowest_snr": 12
+          },
+          "delta_db": null
+        }
+      },
+      "cov_models :: MMSE-IRC (SigCov-Sub+MSE)": {
+        "group": "cov_models",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.161,
+              "lowest_snr": 16
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.161,
+              "lowest_snr": 16
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.2022,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.2022,
+              "lowest_snr": 20
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1794,
+              "lowest_snr": 18
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1794,
+              "lowest_snr": 18
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.161,
+            "lowest_snr": 16
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1613,
+            "lowest_snr": 14
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.2022,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2012,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1794,
+            "lowest_snr": 18
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1616,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        }
+      },
+      "cov_models :: MMSE-IRC (DD-Data+MSE)": {
+        "group": "cov_models",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 5.61
+            },
+            "real_rerun": {
+              "snr_db": 5.61
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1648,
+              "lowest_snr": 16
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1648,
+              "lowest_snr": 16
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1894,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1894,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 5.61
+          },
+          "complex": {
+            "snr_db": 5.57
+          },
+          "delta_db": -0.04
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1648,
+            "lowest_snr": 16
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.168,
+            "lowest_snr": 16
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1894,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        }
+      },
+      "cov_models :: MMSE-IRC (Subspace-Ryy+MSE)": {
+        "group": "cov_models",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.3697,
+              "lowest_snr": 2
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.3697,
+              "lowest_snr": 2
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.6542,
+              "lowest_snr": 4
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.6542,
+              "lowest_snr": 4
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.8512,
+              "lowest_snr": 6
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.8512,
+              "lowest_snr": 6
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3697,
+            "lowest_snr": 2
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.3698,
+            "lowest_snr": 2
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.6542,
+            "lowest_snr": 4
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.6542,
+            "lowest_snr": 4
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.8512,
+            "lowest_snr": 6
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.8512,
+            "lowest_snr": 6
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: LMMSE": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 5.61
+            },
+            "real_rerun": {
+              "snr_db": 5.61
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1648,
+              "lowest_snr": 16
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1648,
+              "lowest_snr": 16
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1894,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1894,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 5.61
+          },
+          "complex": {
+            "snr_db": 5.57
+          },
+          "delta_db": -0.04
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1648,
+            "lowest_snr": 16
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.168,
+            "lowest_snr": 16
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1894,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: OAMP": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 6.34
+            },
+            "real_rerun": {
+              "snr_db": 6.34
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.13,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.13,
+              "lowest_snr": 20
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1084,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1084,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 6.34
+          },
+          "complex": {
+            "snr_db": 6.5
+          },
+          "delta_db": 0.16
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.13,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1306,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1084,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.109,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: EP": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": 5.99
+            },
+            "real_rerun": {
+              "snr_db": 5.99
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1456,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1456,
+              "lowest_snr": 20
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1548,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1548,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": 5.99
+          },
+          "complex": {
+            "snr_db": 5.97
+          },
+          "delta_db": -0.02
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1456,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1458,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1548,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1556,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: K-best": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.1323,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.1323,
+              "lowest_snr": 20
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.2804,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.2804,
+              "lowest_snr": 20
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.4276,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.4276,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.1323,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1313,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.2804,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.2808,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.4276,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.4256,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: LFSD": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.184,
+              "lowest_snr": 18
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.184,
+              "lowest_snr": 18
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.3786,
+              "lowest_snr": 18
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.3786,
+              "lowest_snr": 18
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.58,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.58,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.184,
+            "lowest_snr": 18
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1835,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3786,
+            "lowest_snr": 18
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.379,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.58,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.584,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      },
+      "prew_dd_oas_mse :: FlexCore": {
+        "group": "prew_dd_oas_mse",
+        "snrs_compared": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "real_reference": "real_rerun",
+        "preserved_vs_rerun": {
+          "mcs10": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.145,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.145,
+              "lowest_snr": 20
+            }
+          },
+          "mcs13": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.3166,
+              "lowest_snr": 18
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.3166,
+              "lowest_snr": 18
+            }
+          },
+          "mcs16": {
+            "preserved": {
+              "snr_db": null,
+              "lowest_bler": 0.499,
+              "lowest_snr": 20
+            },
+            "real_rerun": {
+              "snr_db": null,
+              "lowest_bler": 0.499,
+              "lowest_snr": 20
+            }
+          }
+        },
+        "mcs10": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.145,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.1432,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        },
+        "mcs13": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.3166,
+            "lowest_snr": 18
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.3168,
+            "lowest_snr": 18
+          },
+          "delta_db": null
+        },
+        "mcs16": {
+          "real": {
+            "snr_db": null,
+            "lowest_bler": 0.499,
+            "lowest_snr": 20
+          },
+          "complex": {
+            "snr_db": null,
+            "lowest_bler": 0.5028,
+            "lowest_snr": 20
+          },
+          "delta_db": null
+        }
+      }
+    }
+  }
+}

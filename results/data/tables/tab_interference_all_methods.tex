@@ -1,0 +1,33 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{$16\times 8$ \texttt{CDL-C} ($2$ Intf., $\mathrm{SIR}\!=\!0$~dB)} & \multicolumn{3}{c}{$64\times 16$ \texttt{CDL-C} ($2$ Intf., $\mathrm{SIR}\!=\!-3$~dB, $T_{\mathrm{p}}\!<\!M$)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Noise Model / Pre-Whitened Detector & MCS~10 & MCS~13 & MCS~16 & MCS~10 & MCS~13 & MCS~16 \\
+\midrule
+    N1: Quiet-Guard + \texttt{LMMSE} (Unwhitened) & \textit{76.1\%@12} & \textit{91.4\%@13} & \textit{98.1\%@16} & \textit{52.2\%@6} & \textit{77.5\%@7} & \textit{92.2\%@12} \\
+    N1: Quiet-Guard + \texttt{EP} (Unwhitened) & \textit{82.7\%@14} & \textit{93.9\%@24} & \textit{99.0\%@24} & \textit{56.4\%@14} & \textit{82.1\%@14} & \textit{94.7\%@14} \\
+    N1: Quiet-Guard + \texttt{FlexCore} (Unwhitened) & \textit{90.9\%@8} & \textit{98.2\%@10} & \textit{99.9\%@8} & \textit{76.3\%@4} & \textit{92.6\%@12} & \textit{98.1\%@10} \\
+    N1+N5: Quiet-Guard SBL + \texttt{MMSE-IRC (OAS)} & \textit{53.0\%@15} & \textit{76.7\%@15} & \textit{91.7\%@15} & $11.11$ & \textit{18.6\%@14} & \textit{40.4\%@14} \\
+    N2: In-Band Scalar + \texttt{LMMSE} (Unwhitened) & \textit{67.9\%@24} & \textit{90.4\%@24} & \textit{98.5\%@22} & \textit{40.7\%@14} & \textit{70.1\%@14} & \textit{90.1\%@14} \\
+    N3: In-Band + \texttt{Diag-MMSE (DMRS)} & \textit{57.9\%@24} & \textit{83.3\%@22} & \textit{95.2\%@24} & \textit{41.7\%@14} & \textit{67.1\%@14} & \textit{86.6\%@14} \\
+    N4: In-Band + \texttt{MMSE-IRC (Unshrunk)} & $21.11$ & \textit{14.9\%@24} & \textit{39.0\%@24} & \textit{14.2\%@14} & \textit{39.0\%@14} & \textit{76.0\%@14} \\
+    N5: In-Band + \texttt{MMSE-IRC (RBLW)} & \textit{11.7\%@24} & \textit{33.5\%@24} & \textit{59.5\%@24} & $3.31$ & $7.27$ & $13.24$ \\
+    N5: In-Band + \texttt{MMSE-IRC (OAS)} & \textit{12.0\%@24} & \textit{34.0\%@24} & \textit{60.0\%@24} & $3.29$ & $7.26$ & $13.40$ \\
+    N6: Calibrated \texttt{MMSE-IRC (OAS+MSE)} & \textit{14.6\%@24} & \textit{40.1\%@24} & \textit{67.0\%@24} & $2.36$ & $6.83$ & \textit{11.9\%@14} \\
+    E1: Signal-Cov.\ \texttt{MMSE-IRC (SigCov-Sub+MSE)} & \textit{13.6\%@24} & \textit{48.0\%@24} & \textit{86.2\%@24} & $6.74$ & \textit{28.9\%@14} & \textit{90.7\%@14} \\
+    E2: Blind Subspace \texttt{MMSE-IRC (Subspace-Ryy+MSE)} & \textit{69.7\%@10} & \textit{88.0\%@12} & \textit{95.9\%@17} & \textit{65.3\%@0} & \textit{85.7\%@3} & \textit{95.6\%@4} \\
+    E3: Data-Aided \texttt{MMSE-IRC (DD-Data+MSE)} & $20.42$ & \textit{22.7\%@24} & \textit{47.3\%@24} & $1.91$ & $5.80$ & $10.93$ \\
+\midrule
+    PreW (\texttt{OAS+MSE}) + \texttt{AMP} ($I\!=\!6$) & \textit{95.2\%@24} & \textit{97.7\%@24} & \textit{99.5\%@18} & \textit{98.1\%@14} & \textit{99.4\%@14} & \textit{99.9\%@14} \\
+    PreW (\texttt{OAS+MSE}) + \texttt{GS-LMMSE} ($T\!=\!8$) & \textit{68.1\%@24} & \textit{84.4\%@24} & \textit{94.2\%@24} & $7.63$ & \textit{16.9\%@14} & \textit{41.0\%@14} \\
+    PreW (\texttt{OAS+MSE}) + \texttt{CG-LMMSE} ($T\!=\!8$) & \textit{17.0\%@24} & \textit{42.8\%@24} & \textit{69.5\%@24} & $2.64$ & $8.47$ & \textit{20.3\%@14} \\
+    PreW (\texttt{OAS+MSE}) + \texttt{LMMSE} ($\equiv$ N6) & \textit{14.6\%@24} & \textit{40.1\%@24} & \textit{67.0\%@24} & $2.36$ & $6.83$ & \textit{11.9\%@14} \\
+    PreW (\texttt{OAS+MSE}) + \texttt{STS-SD} ($B\!=\!256$) & \textit{16.8\%@24} & \textit{42.9\%@24} & \textit{70.5\%@24} & $4.45$ & $7.23$ & $10.47$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{SVD-OAMP} ($I\!=\!6$) & $15.42$ & \textit{23.2\%@24} & \textit{51.3\%@24} & $0.88$ & $4.29$ & $7.56$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{EP} ($I\!=\!6$) & $13.61$ & \textit{16.0\%@24} & \textit{42.9\%@24} & $\mathbf{0.81}$ & $\mathbf{4.19}$ & $7.46$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{SUMIS} ($n_s\!=\!3$) & $13.80$ & \textit{17.2\%@24} & \textit{45.4\%@24} & $0.90$ & $4.52$ & $8.46$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{K-best} ($K\!=\!32$) & $13.23$ & $18.20$ & \textit{16.9\%@24} & $2.46$ & $4.76$ & $7.34$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{LFSD} ($L_f\!=\!2$) & $\mathbf{12.16}$ & $\mathbf{15.66}$ & $\mathbf{22.64}$ & $2.57$ & $5.14$ & $7.72$ \\
+    PreW (\texttt{OAS+MSE}) + \texttt{FlexCore} ($P\!=\!128$) & $12.33$ & $15.84$ & $23.26$ & $2.08$ & $4.49$ & $\mathbf{6.94}$ \\
+\bottomrule
+\end{tabular}
