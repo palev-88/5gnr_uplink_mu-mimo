@@ -13,6 +13,7 @@
 #include <vector>
 
 #include "maxstar_lut.hpp"
+#include "nr_mimo/linalg.hpp"
 
 #ifdef _WIN32
 #define EXPORT extern "C" __declspec(dllexport)
@@ -445,7 +446,7 @@ struct Search {
             for (int i = 0; i < layers * qm; ++i) {
                 const int k = i / qm, b = i % qm;
                 std::array<double, 2> j{-inf, -inf};
-                for (const auto& node : parents) j[bit(node.path[k], b)] = isac::mimo::maxstar_lut(j[bit(node.path[k], b)], -node.metric / noise);
+                for (const auto& node : parents) j[bit(node.path[k], b)] = nr_mimo::maxstar_lut(j[bit(node.path[k], b)], -node.metric / noise);
                 const double l = std::isfinite(j[0]) && std::isfinite(j[1]) ? j[0] - j[1] : std::isfinite(j[0]) ? clip : -clip;
                 llr[i] = std::clamp(l, -clip, clip);
             }
@@ -538,10 +539,7 @@ EXPORT void mimo_nkr_budgeted(int n, int layers, int qm, int side, const double*
 
 namespace {
 using BitBins = std::array<double, 4>;
-
-double log_add(double a, double b) {
-    return std::max(a, b) + std::log1p(std::exp(-std::abs(a-b)));
-}
+using nr_mimo::log_add;
 
 void pair_bit_logs(int qam, int qm, int first_bit, const std::vector<double>& probability,
                    const std::vector<double>& weight, double maximum,

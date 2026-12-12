@@ -39,7 +39,7 @@
 
 #include "nr_mimo/mimo_simulation.hpp"
 
-namespace isac::mimo::nr {
+namespace nr_mimo::nr {
 
 // ============================================================================
 // CP-OFDM PUSCH Resource-Grid Configuration (TS 38.211 / TS 38.214)
@@ -202,4 +202,4 @@ CodeBank make_code_bank(int payload_bits, int transmitted_bits, int qm,
 CodeBank make_user_bank(const UplinkAllocation& allocation, int mcs_index, std::uint16_t rnti,
                         McsTable table = McsTable::qam64);
 
-} // namespace isac::mimo::nr
+} // namespace nr_mimo::nr

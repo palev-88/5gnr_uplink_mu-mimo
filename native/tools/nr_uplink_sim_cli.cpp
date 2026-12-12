@@ -5,7 +5,7 @@
 // Noncommercial use only; commercial use requires a separate licence from the author.
 
 /// @file nr_uplink_sim_cli.cpp
-/// @brief Standalone C++17 Monte Carlo evaluation driver (`isac_nr_uplink_sim`)
+/// @brief Standalone C++17 Monte Carlo evaluation driver (`nr_uplink_sim`)
 ///        for 3GPP 5G NR CP-OFDM PUSCH multi-user MIMO uplink reception.
 ///
 /// ### Architecture Overview & Monograph Mapping
@@ -51,6 +51,7 @@
 ///    reproducibility.
 
 #include "nr_mimo/nr_uplink.hpp"
+#include "nr_mimo/linalg.hpp"
 #include "nr_mimo/cdl_channel.hpp"
 #include "nr_mimo/uma_channel.hpp"
 
@@ -74,8 +75,8 @@
 #include <string>
 #include <thread>
 
-#ifndef ISAC_BUILD_TAG
-#define ISAC_BUILD_TAG "local"
+#ifndef NR_MIMO_BUILD_TAG
+#define NR_MIMO_BUILD_TAG "local"
 #endif
 
 #ifdef _WIN32
@@ -85,8 +86,8 @@
 #include <windows.h>
 #endif
 
-using namespace isac::mimo;
-using isac::TransportEncoder;
+using namespace nr_mimo;
+using nr_mimo::TransportEncoder;
 using Clock = std::chrono::steady_clock;
 
 namespace {
@@ -127,7 +128,7 @@ RadioProfile radio_profile(const std::string& name) {
     throw std::invalid_argument("Unknown radio profile: " + name);
 }
 
-/// @brief Complete immutable configuration of one `isac_nr_uplink_sim` campaign run.
+/// @brief Complete immutable configuration of one `nr_uplink_sim` campaign run.
 struct Options {
     /// Required output path for the schema-v3 JSON summary (must not already exist).
     std::string output;
@@ -561,7 +562,7 @@ Options parse_options(int argc, char** argv) {
             continue;
         }
         if (flag == "--help") {
-            std::cout << "isac_nr_uplink_sim --output new.json [--records blocks.csv --user-records users.csv]\n"
+            std::cout << "nr_uplink_sim --output new.json [--records blocks.csv --user-records users.csv]\n"
                       << "  [--condition-records kappa.csv [--channel-only]]\n"
                       << "  --antennas 256 --users 16 --slots 1 --threads 1 --first-block 0 --seed 26112197\n"
                       << "  --dmrs-symbols auto|2|4|8 (8 ports per symbol)\n"
@@ -1092,70 +1093,15 @@ SpatialRayBank draw_cdl_slot(const Options& options, std::size_t profile, std::u
 ///   3. Clamps residual numerical round-off at zero (since $\mathbf{G} \succeq \mathbf{0}$) and sorts
 ///      $\lambda_0 \le \lambda_1 \le \dots \le \lambda_{U-1}$.
 std::vector<double> gram_eigenvalues(const Matrix& channel) {
-    const std::size_t num_users = channel.columns;
-    std::vector<Complex> gram(num_users * num_users);
-    double frobenius_sq = 0.0;
-    for (std::size_t p = 0; p < num_users; ++p) {
-        for (std::size_t q = 0; q < num_users; ++q) {
-            Complex sum{};
-            for (std::size_t m = 0; m < channel.rows; ++m) {
-                sum += std::conj(channel(m, p)) * channel(m, q);
-            }
-            gram[p * num_users + q] = sum;
-            frobenius_sq += std::norm(sum);
-        }
-    }
-    const double tol = 1.0e-14 * std::sqrt(frobenius_sq);
-    constexpr int kMaxJacobiSweeps = 100;
-    for (int sweep = 0; sweep < kMaxJacobiSweeps; ++sweep) {
-        double max_off_diag = 0.0;
-        for (std::size_t p = 0; p < num_users; ++p) {
-            for (std::size_t q = p + 1; q < num_users; ++q) {
-                max_off_diag = std::max(max_off_diag, std::abs(gram[p * num_users + q]));
-            }
-        }
-        if (max_off_diag <= tol) {
-            break;
-        }
-        for (std::size_t p = 0; p < num_users; ++p) {
-            for (std::size_t q = p + 1; q < num_users; ++q) {
-                const Complex g_pq = gram[p * num_users + q];
-                const double abs_pq = std::abs(g_pq);
-                if (abs_pq <= tol) {
-                    continue;
-                }
-                // Unitary 2x2 Jacobi rotation J annihilating off-diagonal pivot G(p, q):
-                //   tau = (G_qq - G_pp) / (2 |G_pq|),  t = sgn(tau) / (|tau| + sqrt(1 + tau^2)),
-                //   c   = 1 / sqrt(1 + t^2),           s = t * c * (G_pq / |G_pq|).
-                const Complex phase = g_pq / abs_pq;
-                const double tau = (gram[q * num_users + q].real() - gram[p * num_users + p].real()) / (2.0 * abs_pq);
-                const double t = (tau >= 0.0 ? 1.0 : -1.0) / (std::abs(tau) + std::sqrt(1.0 + tau * tau));
-                const double cos_theta = 1.0 / std::sqrt(1.0 + t * t);
-                const Complex sin_theta = t * cos_theta * phase;
-                // Right rotation: G <- G * J (updates columns p and q).
-                for (std::size_t k = 0; k < num_users; ++k) {
-                    const Complex g_kp = gram[k * num_users + p];
-                    const Complex g_kq = gram[k * num_users + q];
-                    gram[k * num_users + p] = cos_theta * g_kp - std::conj(sin_theta) * g_kq;
-                    gram[k * num_users + q] = sin_theta * g_kp + cos_theta * g_kq;
-                }
-                // Left rotation: G <- J^H * G (updates rows p and q) and exact pivot zeroing.
-                for (std::size_t k = 0; k < num_users; ++k) {
-                    const Complex g_pk = gram[p * num_users + k];
-                    const Complex g_qk = gram[q * num_users + k];
-                    gram[p * num_users + k] = cos_theta * g_pk - sin_theta * g_qk;
-                    gram[q * num_users + k] = std::conj(sin_theta) * g_pk + cos_theta * g_qk;
-                }
-                gram[p * num_users + q] = Complex{};
-                gram[q * num_users + p] = Complex{};
-            }
-        }
-    }
-    std::vector<double> values(num_users);
-    for (std::size_t i = 0; i < num_users; ++i) {
-        values[i] = std::max(0.0, gram[i * num_users + i].real());
-    }
-    std::sort(values.begin(), values.end());
+    const Matrix gram = hermitian_gram(channel);
+    JacobiEigenOptions opts;
+    opts.rel_tol = 1.0e-14;
+    opts.max_sweeps = 100;
+    opts.compute_eigenvectors = false;
+    opts.clamp_nonnegative = true;
+    opts.sort_order = +1;
+    std::vector<double> values;
+    hermitian_jacobi_eigen(gram, values, nullptr, opts);
     return values;
 }
 
@@ -2359,7 +2305,7 @@ void write_results(const Options& options, const std::vector<CodeBank>& banks, c
     // 1. Top-level campaign provenance, 3GPP resource-grid geometry, channel/interference & decoder metadata:
     output << std::setprecision(12)
            << "{\n\"schema\":3,\n\"runtime\":\"standalone C++17\",\n"
-           << "\"build_tag\":\"" << ISAC_BUILD_TAG << "\",\n"
+           << "\"build_tag\":\"" << NR_MIMO_BUILD_TAG << "\",\n"
            << "\"threads\":" << effective_threads << ",\n"
            << "\"scope\":\"Configured NR PUSCH resource grid; supplied timing/grants; "
            << (rays ? "static frequency-selective multipath channel" : "flat slot channel") << "\",\n"
@@ -2522,7 +2468,7 @@ void write_results(const Options& options, const std::vector<CodeBank>& banks, c
 
 } // namespace
 
-/// @brief CLI entry point for `isac_nr_uplink_sim`: parse options, optionally lower
+/// @brief CLI entry point for `nr_uplink_sim`: parse options, optionally lower
 ///        process priority, construct heterogeneous per-UE QC-LDPC code banks (`RNTI = 0x1234 + u`),
 ///        execute the slot campaign, verify the $2\text{ GB}$ memory ceiling, and write JSON results.
 int main(int argc, char** argv) {

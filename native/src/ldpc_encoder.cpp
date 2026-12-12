@@ -58,7 +58,7 @@
 #include <stdexcept>
 #include <utility>
 
-namespace isac {
+namespace nr_mimo {
 namespace {
 
 /// @brief Throw `std::invalid_argument(message)` unless `condition` holds.
@@ -349,4 +349,4 @@ std::size_t TransportEncoder::workspace_bytes() const {
     return bytes;
 }
 
-} // namespace isac
+} // namespace nr_mimo

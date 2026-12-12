@@ -18,7 +18,7 @@
 #include <stdexcept>
 #include <string>
 
-using namespace isac::mimo;
+using namespace nr_mimo;
 
 namespace {
 
@@ -135,7 +135,7 @@ int main() {
         double worst = 0.0;
         for (double a = -20; a <= 20; a += 0.37)
             for (double b = -20; b <= 20; b += 0.41)
-                worst = std::max(worst, std::abs(isac::mimo::maxstar_lut(a, b) - (std::max(a, b) + std::log1p(std::exp(-std::abs(a - b))))));
+                worst = std::max(worst, std::abs(nr_mimo::maxstar_lut(a, b) - (std::max(a, b) + std::log1p(std::exp(-std::abs(a - b))))));
         std::cout << "table max* worst pairwise error: " << worst << "\n";
         expect(worst < 0.13, "table max* pairwise error below 0.13");
     }

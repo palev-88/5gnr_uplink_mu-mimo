@@ -31,7 +31,7 @@
 #include <array>
 #include <istream>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 /// @brief Single multipath ray component in global BS panel coordinates.
 struct SpatialPath {
@@ -249,4 +249,4 @@ std::vector<Complex> whiten_observation_vector(const Matrix& cholesky_lower,
 /// @brief Solve $L_w \tilde{H} = H$ column-by-column by forward substitution ($\frac{1}{2}M^2 U$ CMACs).
 Matrix whiten_channel_matrix(const Matrix& cholesky_lower, const Matrix& channel);
 
-} // namespace isac::mimo
+} // namespace nr_mimo

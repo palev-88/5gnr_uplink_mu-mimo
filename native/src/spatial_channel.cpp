@@ -28,6 +28,7 @@
 ///   `estimate_dd_data_noise_covariance()` (E3), and `whiten_*()` (`L_w^{-1}`).
 
 #include "nr_mimo/spatial_channel.hpp"
+#include "nr_mimo/linalg.hpp"
 #include <algorithm>
 #include <cmath>
 #include <cstring>
@@ -35,7 +36,7 @@
 #include <map>
 #include <stdexcept>
 
-namespace isac::mimo {
+namespace nr_mimo {
 namespace {
 
 constexpr double kPi = 3.14159265358979323846;
@@ -1529,127 +1530,13 @@ SpatialNoiseCovariance finalize_shrunk_covariance(
 /// - Uses an adaptive early-sweep threshold (`0.25 * ||off||_F / n` for sweeps 0..3)
 ///   to zero dominant off-diagonal entries first before polishing down to `1e-6 * ||A||_F`.
 void hermitian_jacobi_sorted(const Matrix& mat, Matrix& eigvecs, std::vector<double>& eigvals) {
-    const std::size_t n = mat.rows;
-    Matrix work(n, n);
-    Matrix vecs_t(n, n);
-    eigvals.assign(n, 0.0);
-    for (std::size_t i = 0; i < n; ++i) {
-        vecs_t(i, i) = Complex{1.0, 0.0};
-        eigvals[i] = mat(i, i).real();
-        work(i, i) = Complex{eigvals[i], 0.0};
-        for (std::size_t j = i + 1; j < n; ++j) {
-            const Complex avg = 0.5 * (mat(i, j) + std::conj(mat(j, i)));
-            work(i, j) = avg;
-            work(j, i) = std::conj(avg);
-        }
-    }
-
-    double frob_sq = 0.0;
-    for (const Complex& v : work.values) {
-        frob_sq += std::norm(v);
-    }
-    const double frob_norm = std::sqrt(std::max(frob_sq, 1.0e-30));
-    const double tol = 1.0e-6 * frob_norm;
-
-    constexpr int kMaxSweeps = 12;
-    for (int sweep = 0; sweep < kMaxSweeps; ++sweep) {
-        double off_sq = 0.0;
-        double max_off = 0.0;
-        for (std::size_t p = 0; p < n; ++p) {
-            const Complex* row_p = &work.values[p * n];
-            for (std::size_t q = p + 1; q < n; ++q) {
-                const double ns = std::norm(row_p[q]);
-                off_sq += ns;
-                if (ns > max_off) max_off = ns;
-            }
-        }
-        max_off = std::sqrt(max_off);
-        if (max_off <= tol) {
-            break;
-        }
-        const double sweep_thresh = (sweep < 4)
-            ? std::max(tol, 0.25 * std::sqrt(off_sq) / static_cast<double>(n))
-            : tol;
-        for (std::size_t p = 0; p < n; ++p) {
-            Complex* w_row_p = &work.values[p * n];
-            Complex* v_row_p = &vecs_t.values[p * n];
-            // Complex Rutishauser-Jacobi 2x2 unitary plane rotation annihilating A_{pq}:
-            //   tau = (d_p - d_q) / (2 |A_{pq}|),  t = sgn(tau) / (|tau| + sqrt(1 + tau^2)),
-            //   c = 1 / sqrt(1 + t^2),             s = t * c.
-            for (std::size_t q = p + 1; q < n; ++q) {
-                const Complex a_pq = w_row_p[q];
-                const double r = std::abs(a_pq);
-                if (r <= sweep_thresh) {
-                    if (r <= tol) {
-                        w_row_p[q] = Complex{};
-                        work(q, p) = Complex{};
-                    }
-                    continue;
-                }
-                const Complex phase = a_pq / r;
-                const Complex conj_phase = std::conj(phase);
-                const double tau = (eigvals[p] - eigvals[q]) / (2.0 * r);
-                const double sign_tau = (tau >= 0.0) ? 1.0 : -1.0;
-                const double t = sign_tau / (std::abs(tau) + std::sqrt(1.0 + tau * tau));
-                const double c = 1.0 / std::sqrt(1.0 + t * t);
-                const double s = t * c;
-                const Complex s_phase = s * phase;
-                const Complex s_conj_phase = s * conj_phase;
-
-                // Secant update of diagonal eigenvalues and exact zeroing of pivot (p, q).
-                eigvals[p] += t * r;
-                eigvals[q] -= t * r;
-                w_row_p[p] = Complex{eigvals[p], 0.0};
-                Complex* w_row_q = &work.values[q * n];
-                w_row_q[q] = Complex{eigvals[q], 0.0};
-                w_row_p[q] = Complex{};
-                w_row_q[p] = Complex{};
-
-                // Update rows p and q contiguously, then mirror Hermitian columns p and q.
-                for (std::size_t k = 0; k < n; ++k) {
-                    if (k != p && k != q) {
-                        const Complex ap_k = w_row_p[k];
-                        const Complex aq_k = w_row_q[k];
-                        w_row_p[k] = c * ap_k + s_phase * aq_k;
-                        w_row_q[k] = -s_conj_phase * ap_k + c * aq_k;
-                    }
-                }
-                for (std::size_t k = 0; k < n; ++k) {
-                    if (k != p && k != q) {
-                        work.values[k * n + p] = std::conj(w_row_p[k]);
-                        work.values[k * n + q] = std::conj(w_row_q[k]);
-                    }
-                }
-                // Accumulate unitary eigenvector basis row-wise in `vecs_t` (V^T).
-                Complex* v_row_q = &vecs_t.values[q * n];
-                for (std::size_t k = 0; k < n; ++k) {
-                    const Complex vkp = v_row_p[k];
-                    const Complex vkq = v_row_q[k];
-                    v_row_p[k] = c * vkp + s_conj_phase * vkq;
-                    v_row_q[k] = -s_phase * vkp + c * vkq;
-                }
-            }
-        }
-    }
-
-    std::vector<std::size_t> order(n);
-    for (std::size_t i = 0; i < n; ++i) {
-        order[i] = i;
-    }
-    std::sort(order.begin(), order.end(), [&](std::size_t a, std::size_t b) {
-        return eigvals[a] > eigvals[b];
-    });
-    eigvecs = Matrix(n, n);
-    std::vector<double> sorted_vals(n);
-    for (std::size_t col = 0; col < n; ++col) {
-        const std::size_t src = order[col];
-        sorted_vals[col] = eigvals[src];
-        const Complex* src_row = &vecs_t.values[src * n];
-        for (std::size_t row = 0; row < n; ++row) {
-            eigvecs(row, col) = src_row[row];
-        }
-    }
-    eigvals = std::move(sorted_vals);
+    JacobiEigenOptions opts;
+    opts.rel_tol = 1.0e-6;
+    opts.max_sweeps = 12;
+    opts.adaptive_early_sweeps = true;
+    opts.compute_eigenvectors = true;
+    opts.sort_order = -1;
+    hermitian_jacobi_eigen(mat, eigvals, &eigvecs, opts);
 }
 
 /// Project a Hermitian difference matrix `diff` (such as `\hat{R}_{yy} - \hat{R}_{\mathrm{sig}}`
@@ -2156,4 +2043,4 @@ Matrix whiten_channel_matrix(const Matrix& cholesky_lower, const Matrix& channel
     return whitened;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

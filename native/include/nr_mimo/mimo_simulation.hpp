@@ -14,7 +14,7 @@
 /// ### End-to-End 3GPP NR Uplink BICM Link Architecture
 /// For each scheduled user equipment (UE) $u \in \{0, \dots, U - 1\}$, this
 /// module bridges the per-resource-element (RE) soft-output MIMO detector
-/// (`isac::mimo::Detector`) to the 3GPP NR transport-channel chain:
+/// (`nr_mimo::Detector`) to the 3GPP NR transport-channel chain:
 /// 1. **Base Graph & Lifting Geometry (TS 38.212 Clauses 5.2.2, 5.3.2, 6.2.2):**
 ///    - **BG1** ($m_b = 46$ check rows, $n_b = 68$ variable columns,
 ///      $K_b = n_b - m_b = 22$ systematic columns, mother rate $22/68 \approx 1/3$)
@@ -56,7 +56,7 @@
 #include <istream>
 #include <random>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 /// @brief Modulation-specific rate-matching, bit-interleaving, and RNTI Gold
 ///        scrambling profile for one `CodeBank`.
@@ -241,4 +241,4 @@ struct MemoryUsage {
 };
 MemoryUsage process_memory();
 
-} // namespace isac::mimo
+} // namespace nr_mimo

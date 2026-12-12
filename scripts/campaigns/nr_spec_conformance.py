@@ -1,6 +1,6 @@
 """Independent 3GPP conformance check of the native NR PUSCH transmit side.
 
-Compares the JSON written by `isac_nr_uplink_spec_dump` (native/tools/
+Compares the JSON written by `nr_uplink_spec_dump` (native/tools/
 nr_uplink_spec_dump.cpp) with a reference written here directly from the
 specification text, without reusing any native table or helper:
 

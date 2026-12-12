@@ -4,8 +4,8 @@ Evaluates the correlation-induced breakdown of standard Massive-MIMO approximati
 (`CG-LMMSE`, `GS-LMMSE`, matrix-free `AMP`) vs. exact `LMMSE`, `EP`, per-tone
 `SVD-OAMP`, and `O(U^3) SUMIS` across paired `64 x 16` i.i.d. Rayleigh and 3GPP
 `CDL-C` planar-array channels. The published records were produced with
-`tmp/opt_build_p6/isac_nr_uplink_sim.exe`; pass `--exe` (or set
-`NR_UPLINK_SIM_EXE`) to use another build, e.g. `build_zenodo/isac_nr_uplink_sim.exe`.
+`tmp/opt_build_p6/nr_uplink_sim.exe`; pass `--exe` (or set
+`NR_UPLINK_SIM_EXE`) to use another build, e.g. `build_zenodo/nr_uplink_sim.exe`.
 
 A cached record is reused only when it parses and matches the requested slots,
 SNR, array size and detector list; otherwise the point is rerun. Each record is
@@ -32,7 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ZENODO = ROOT / "results"
 OUT_DIR = ZENODO / "data" / "diagnostic_sweeps"
-EXE = Path(os.environ.get("NR_UPLINK_SIM_EXE", ROOT / "tmp" / "opt_build_p6" / "isac_nr_uplink_sim.exe"))
+EXE = Path(os.environ.get("NR_UPLINK_SIM_EXE", ROOT / "tmp" / "opt_build_p6" / "nr_uplink_sim.exe"))
 
 
 def cached(out_json: Path, *, slots: int, snr_db: int, antennas: int, users: int, methods: list[str]) -> bool:

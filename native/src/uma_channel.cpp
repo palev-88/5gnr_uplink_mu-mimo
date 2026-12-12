@@ -57,7 +57,7 @@
 #include <random>
 #include <stdexcept>
 
-namespace isac::mimo {
+namespace nr_mimo {
 namespace {
 
 constexpr double kPi = 3.14159265358979323846;
@@ -380,4 +380,4 @@ SpatialRayBank make_uma_nlos_bank(double carrier_hz, std::uint64_t seed, std::si
     return bank;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

@@ -33,7 +33,7 @@
 #include <cmath>
 #include <limits>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 // ============================================================================
 // Soft-List LLR Extraction: 8-Entry Midpoint-Quantized Robertson max* Operator
@@ -87,4 +87,4 @@ inline double maxstar_lut(double a, double b) {
     return d < 4.0 ? top + table[static_cast<int>(d * 2.0)] : top;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

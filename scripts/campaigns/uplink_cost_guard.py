@@ -1,6 +1,6 @@
 """Cost guard for NR uplink detector campaigns (Phase 2 enabler 6, 22 Nov 2026).
 
-Predicts the wall time and peak memory of one ``isac_nr_uplink_sim`` case
+Predicts the wall time and peak memory of one ``nr_uplink_sim`` case
 from a structural complexity model and refuses cases over budget, so that a
 Phase 2 runner never launches a run that would take hours or exceed the
 2 GB native memory guard.
@@ -312,7 +312,7 @@ def configuration(case: dict) -> tuple:
 
 def build_model(run: Path, backend: str = "direct") -> dict:
     rows = load_rows(run)
-    model = {"scope": "Host wall time of isac_nr_uplink_sim on the calibration machine, one process per "
+    model = {"scope": "Host wall time of nr_uplink_sim on the calibration machine, one process per "
                       "detector, 6 slots, 0 dB received SNR, DM-RS CSI, CDL-C, NMS decoder. "
                       "Not a hardware cost model.",
              "channel_backend": backend,

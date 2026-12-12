@@ -3,7 +3,7 @@
 // Copyright (c) 2026 palev-88. SPDX-License-Identifier: MIT
 #pragma once
 #include <array>
-namespace isac::mimo::nr {
+namespace nr_mimo::nr {
 inline constexpr std::array<std::array<int, 10>, 197> bg2_edges{{
     {{0, 0, 9, 174, 0, 72, 3, 156, 143, 145}},
     {{1, 0, 167, 27, 137, 53, 19, 17, 18, 142}},
@@ -203,4 +203,4 @@ inline constexpr std::array<std::array<int, 10>, 197> bg2_edges{{
     {{40, 50, 0, 0, 0, 0, 0, 0, 0, 0}},
     {{41, 51, 0, 0, 0, 0, 0, 0, 0, 0}},
 }};
-} // namespace isac::mimo::nr
+} // namespace nr_mimo::nr

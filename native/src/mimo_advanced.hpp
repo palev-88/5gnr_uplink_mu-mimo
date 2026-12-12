@@ -109,14 +109,15 @@
 ///    stopping, requiring multi-second joint sum-product sweeps per slot, and
 ///    confounding detector gains with SPA-versus-NMS check-rule differences.
 ///
-/// @note Internal to the `isac_mimo` library; `isac::mimo::Detector` owns the
+/// @note Internal to the `nr_mimo` library; `nr_mimo::Detector` owns the
 ///       immutable per-tone `AdvancedPrep` state and dispatches per-RE calls.
 
 #include "nr_mimo/mimo_detector.hpp"
+#include "nr_mimo/linalg.hpp"
 
 #include <memory>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 struct AdvancedPrep;
 struct TreeModel;
@@ -125,19 +126,6 @@ struct TreeModel;
 ///        (`sts_sphere`, `lfsd`, `flexcore`, `sumis`, `cg_lmmse`, `gs_lmmse`,
 ///        `oamp`, or `amp`).
 bool is_advanced(Method method);
-
-/// @brief Compute the unnormalized $U \times U$ Hermitian Gram matrix $G_{\text{raw}} = H^H H$.
-///
-/// Accumulates rank-1 outer products row-by-row across the $M$ receive antennas
-/// of the row-major $M \times U$ `channel` matrix so inner loops traverse memory
-/// at unit stride in L1 cache. Evaluates only the lower triangle $(r \ge c)$ in
-/// $\frac{1}{2} M U (U + 1)$ complex multiply-accumulates (CMACs) and mirrors
-/// the strictly upper triangle by Hermitian conjugation $G_{cr} = G_{rc}^*$.
-///
-/// @param channel Complex baseband channel matrix $H \in \mathbb{C}^{M \times U}$
-///                (row-major: receive antenna major, spatial layer minor).
-/// @return Hermitian positive-semidefinite Gram matrix $H^H H \in \mathbb{C}^{U \times U}$.
-Matrix hermitian_gram(const Matrix& channel);
 
 /// @brief Build a shared Sorted QR Decomposition (SQRD) tree model $H \Pi = Q R$ on one tone.
 ///
@@ -196,4 +184,4 @@ void detect_advanced(Method method, const AdvancedPrep& prep, const std::vector<
                      const std::vector<Complex>* precomputed_sqrd_z = nullptr,
                      const std::vector<Complex>* precomputed_matched = nullptr);
 
-} // namespace isac::mimo
+} // namespace nr_mimo

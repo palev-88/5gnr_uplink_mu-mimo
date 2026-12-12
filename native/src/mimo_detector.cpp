@@ -72,6 +72,7 @@
 ///     `SUMIS`, `STS-SD`, `LFSD`, `FlexCore`, `K-best`, `DARE`, `NKR`, and `COIL`.
 
 #include "nr_mimo/mimo_detector.hpp"
+#include "nr_mimo/linalg.hpp"
 #include "nr_mimo/mimo_study_kernels.hpp"
 #include "mimo_advanced.hpp"
 
@@ -83,7 +84,7 @@
 #include <stdexcept>
 #include <utility>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 // ============================================================================
 // Statistical Pilot MMSE Shrinkage & Effective Noise Conditioning
@@ -153,19 +154,6 @@ using LogWeights = std::vector<std::vector<double>>;
 /// @brief Return true iff both real and imaginary components of `value` are finite IEEE-754 numbers.
 bool finite(Complex value) {
     return std::isfinite(value.real()) && std::isfinite(value.imag());
-}
-
-/// @brief Exact two-term Jacobian logarithm $\ln(e^a + e^b) = \max(a, b) + \ln(1 + e^{-|a - b|})$,
-///        treating $-\infty$ as the additive identity ($\ln 0$).
-double log_add(double first, double second) {
-    if (first == -infinity) {
-        return second;
-    }
-    if (second == -infinity) {
-        return first;
-    }
-    const double maximum = std::max(first, second);
-    return maximum + std::log1p(std::exp(-std::abs(first - second)));
 }
 
 /// @brief Flatten complex array `values` into interleaved `[re_0, im_0, re_1, im_1, ...]`
@@ -2377,4 +2365,4 @@ Detection Detector::process_shared(const std::vector<Complex>& received,
     return result;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

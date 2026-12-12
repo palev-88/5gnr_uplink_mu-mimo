@@ -10,7 +10,7 @@
 #include <stdexcept>
 #include <vector>
 
-using namespace isac::mimo;
+using namespace nr_mimo;
 
 namespace {
 
@@ -152,7 +152,7 @@ double check_time_variation() {
 int main(int argc, char** argv) {
     try {
         if (argc != 2) {
-            throw std::invalid_argument("Usage: isac_dmrs_pilot_checks output.json");
+            throw std::invalid_argument("Usage: nr_dmrs_pilot_checks output.json");
         }
         check_port_capacities();
         check_pilot_collision();

@@ -1,4 +1,5 @@
 #include "nr_mimo/mimo_precoder.hpp"
+#include "nr_mimo/linalg.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -6,7 +7,7 @@
 #include <stdexcept>
 #include <utility>
 
-namespace isac::mimo {
+namespace nr_mimo {
 namespace {
 
 constexpr double pi = 3.14159265358979323846;
@@ -114,16 +115,6 @@ Matrix constrained_wmmse_update(const Matrix& channel, const Matrix& beams,
         }
     }
     return feasible;
-}
-
-double log_add(double first, double second) {
-    if (first == -std::numeric_limits<double>::infinity()) {
-        return second;
-    }
-    if (second == -std::numeric_limits<double>::infinity()) {
-        return first;
-    }
-    return std::max(first, second) + std::log1p(std::exp(-std::abs(first - second)));
 }
 
 } // namespace
@@ -343,4 +334,4 @@ std::vector<double> wrapped_gaussian_llrs(Complex equalized, double noise,
     return llrs;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

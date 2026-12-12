@@ -18,7 +18,7 @@
 #include <psapi.h>
 #endif
 
-using namespace isac::mimo;
+using namespace nr_mimo;
 
 namespace {
 
@@ -349,7 +349,7 @@ void check_final_decoder_output() {
 int main(int argc, char** argv) {
     try {
         if (argc != 2) {
-            throw std::invalid_argument("Usage: isac_mimo_checks output.json");
+            throw std::invalid_argument("Usage: nr_mimo_checks output.json");
         }
         check_app_and_partition();
         check_ep_and_strong_priors();

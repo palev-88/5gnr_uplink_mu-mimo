@@ -59,7 +59,7 @@
 #include <string>
 #include <vector>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 /// @brief Hardware numerical precision regime for MIMO detector setup, core arithmetic, and LLR output.
 enum class NumericPrecision {
@@ -283,4 +283,4 @@ inline void quantize_output_llrs(std::vector<double>& llrs, NumericPrecision mod
     }
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

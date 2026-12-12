@@ -96,7 +96,7 @@
 #include <string>
 #include <vector>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 struct AdvancedPrep;
 struct TreeModel;
@@ -413,4 +413,4 @@ private:
     double uniform_symbol_variance_ = 1.0;        ///< Uniform-prior constellation variance ($1$ for unit-energy QAM).
 };
 
-} // namespace isac::mimo
+} // namespace nr_mimo

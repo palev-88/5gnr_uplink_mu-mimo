@@ -2,7 +2,7 @@
 
 #include "nr_mimo/mimo_detector.hpp"
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 enum class PrecodingMethod { mrt, zf, rzf, wmmse };
 
@@ -51,4 +51,4 @@ Complex complex_modulo(Complex value, double period);
 std::vector<double> wrapped_gaussian_llrs(Complex equalized, double noise_variance,
                                          const Constellation& qam, double clip = 50.0);
 
-} // namespace isac::mimo
+} // namespace nr_mimo

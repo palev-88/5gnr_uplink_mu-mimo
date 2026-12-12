@@ -7,7 +7,7 @@
 #include <random>
 #include <stdexcept>
 
-using namespace isac::mimo;
+using namespace nr_mimo;
 void require(bool condition,const char* message) {
     if (!condition) throw std::runtime_error(message);
 }

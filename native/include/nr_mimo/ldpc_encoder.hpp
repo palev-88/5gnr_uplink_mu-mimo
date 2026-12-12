@@ -12,7 +12,7 @@
 #include <cstdint>
 #include <vector>
 
-namespace isac {
+namespace nr_mimo {
 
 /// Encoder configuration. Sizes follow TS 38.212 notation.
 struct TransportConfig {
@@ -52,4 +52,4 @@ private:
     void codeblock(); // LDPC-encode block_ into word_
 };
 
-} // namespace isac
+} // namespace nr_mimo

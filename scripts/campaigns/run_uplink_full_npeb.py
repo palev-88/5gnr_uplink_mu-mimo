@@ -52,12 +52,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_uplink_phase2 as stage_a_mod  # noqa: E402
 import run_uplink_phase2_stageB as stage_b_mod  # noqa: E402
+import campaign_common  # noqa: E402
 import run_uplink_phase2_stageC as stage_c_mod  # noqa: E402
 import run_uplink_phase2_stageD as stage_d_mod  # noqa: E402
 import run_uplink_phase2_additions as add_mod  # noqa: E402
 
 ROOT = stage_a_mod.ROOT
-EXE = ROOT / "tmp" / "opt_build_npeb" / "isac_nr_uplink_sim.exe"
+EXE = campaign_common.default_sim_exe(ROOT)
 RAY_BANK = ROOT / "matlab" / "results" / "nr_realistic_array_2026-11-21" / "path_bank.bin"
 
 RESULTS = ROOT / "matlab" / "results"
@@ -92,40 +93,8 @@ def log_status(phase: str, detail: str, start_ts: float) -> None:
 
 
 def run_atomic_sim(label: str, out_json: Path, cmd: list[str], write_users_csv: bool = False) -> float:
-    """Run `isac_nr_uplink_sim.exe` atomically unless `out_json` already exists."""
-    if out_json.exists():
-        try:
-            doc = json.loads(out_json.read_text(encoding="utf-8"))
-            if "methods" in doc and "frames" in doc:
-                return 0.0
-        except Exception:
-            out_json.unlink(missing_ok=True)
-
-    out_json.parent.mkdir(parents=True, exist_ok=True)
-    tmp_json = out_json.with_suffix(".tmp.json")
-    tmp_json.unlink(missing_ok=True)
-    full_cmd = list(cmd) + ["--output", str(tmp_json)]
-
-    out_csv = out_json.with_name(f"{out_json.stem}_users.csv")
-    tmp_csv = out_json.with_name(f"{out_json.stem}.tmp_users.csv")
-    if write_users_csv:
-        tmp_csv.unlink(missing_ok=True)
-        full_cmd += ["--user-records", str(tmp_csv)]
-
-    t0 = time.perf_counter()
-    proc = subprocess.run(full_cmd, cwd=ROOT, capture_output=True, text=True)
-    dt = time.perf_counter() - t0
-    if proc.returncode != 0:
-        tmp_json.unlink(missing_ok=True)
-        tmp_csv.unlink(missing_ok=True)
-        raise RuntimeError(f"{label} failed ({proc.returncode}): {proc.stderr.strip()[-1500:]}")
-
-    if write_users_csv:
-        out_csv.unlink(missing_ok=True)
-        tmp_csv.replace(out_csv)
-    tmp_json.replace(out_json)
-    print(f"{datetime.now():%H:%M:%S} {label}: {dt:.2f}s", flush=True)
-    return dt
+    """Run `nr_uplink_sim` atomically unless `out_json` already exists."""
+    return campaign_common.run_atomic_sim(label, out_json, cmd, cwd=ROOT, write_users_csv=write_users_csv)
 
 
 def copy_if_missing(src: Path, dst: Path) -> None:

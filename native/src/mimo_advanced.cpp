@@ -96,7 +96,7 @@
 #include <queue>
 #include <stdexcept>
 
-namespace isac::mimo {
+namespace nr_mimo {
 
 // Trivially-destructible per-thread scratch accessor: avoids MinGW-w64 static
 // TLS destructor heap faults (`tls_callback -> run_dtor_list`) at `std::thread`
@@ -118,34 +118,6 @@ struct TreeModel {
     std::vector<Complex> conjugate_q_trans; ///< $Q^H \in \mathbb{C}^{U \times M}$ (layer-major) for contiguous dot products.
     std::vector<std::size_t> layer;         ///< Permutation `layer[k]` = original transmitted UE index at tree level `k`.
 };
-
-Matrix hermitian_gram(const Matrix& channel) {
-    const std::size_t antenna_count = channel.rows;
-    const std::size_t layer_count = channel.columns;
-    Matrix gram(layer_count, layer_count);
-
-    // Stream sequentially across receive-antenna rows so each inner rank-1
-    // accumulation reads `channel` contiguously and updates only the lower
-    // triangle of `gram` in (1/2) * M * U * (U + 1) complex MACs.
-    for (std::size_t ant = 0; ant < antenna_count; ++ant) {
-        const Complex* h_row = &channel.values[ant * layer_count];
-        for (std::size_t row = 0; row < layer_count; ++row) {
-            const Complex conj_h_row = std::conj(h_row[row]);
-            Complex* gram_row = &gram.values[row * layer_count];
-            for (std::size_t col = 0; col <= row; ++col) {
-                gram_row[col] += conj_h_row * h_row[col];
-            }
-        }
-    }
-
-    // Fill the strictly upper triangle by Hermitian symmetry: G(col, row) = conj(G(row, col)).
-    for (std::size_t row = 0; row < layer_count; ++row) {
-        for (std::size_t col = 0; col < row; ++col) {
-            gram(col, row) = std::conj(gram(row, col));
-        }
-    }
-    return gram;
-}
 
 namespace {
 
@@ -1413,20 +1385,9 @@ AxisBits extract_axis_bits(const Constellation& qam, bool inphase) {
     return out;
 }
 
-/// Exact Jacobian logarithm log(exp(a) + exp(b)), with -inf as the identity.
-inline double log_add(double a, double b) {
-    if (a == -kInfinity) {
-        return b;
-    }
-    if (b == -kInfinity) {
-        return a;
-    }
-    return std::max(a, b) + std::log1p(std::exp(-std::abs(a - b)));
-}
-
 } // namespace
 
-/// @brief Per-tone prepared state owned by `isac::mimo::Detector`.
+/// @brief Per-tone prepared state owned by `nr_mimo::Detector`.
 struct AdvancedPrep {
     std::shared_ptr<const TreeModel> shared_tree;
     TreeModel local_tree;
@@ -2435,84 +2396,16 @@ void detect_gs_lmmse(const AdvancedPrep& prep, const std::vector<Complex>& recei
 /// when $H$ is ill-conditioned.
 void hermitian_eigendecompose(const Matrix& hermitian_mat, std::vector<Complex>& eigvecs,
                               std::vector<double>& eigvals) {
-    const std::size_t n = hermitian_mat.rows;
-    std::vector<Complex> work = hermitian_mat.values;
-    eigvecs.assign(n * n, Complex{});
-    eigvals.resize(n);
-    for (std::size_t i = 0; i < n; ++i) {
-        eigvecs[i * n + i] = 1.0;
-        eigvals[i] = work[i * n + i].real();
-        work[i * n + i] = eigvals[i];
-    }
-
-    double frobenius_diag = 0.0;
-    for (std::size_t i = 0; i < n; ++i) {
-        frobenius_diag += eigvals[i] * eigvals[i];
-    }
-    const double tol = 1e-15 * std::sqrt(std::max(frobenius_diag, 1e-30));
-
-    constexpr int kMaxSweeps = 60;
-    for (int sweep = 0; sweep < kMaxSweeps; ++sweep) {
-        double max_off_diag = 0.0;
-        for (std::size_t p = 0; p < n; ++p) {
-            for (std::size_t q = p + 1; q < n; ++q) {
-                max_off_diag = std::max(max_off_diag, std::abs(work[p * n + q]));
-            }
-        }
-        if (max_off_diag <= tol) {
-            break;
-        }
-
-        for (std::size_t p = 0; p < n; ++p) {
-            for (std::size_t q = p + 1; q < n; ++q) {
-                const Complex a_pq = work[p * n + q];
-                const double r = std::abs(a_pq);
-                if (r <= tol) {
-                    work[p * n + q] = 0.0;
-                    work[q * n + p] = 0.0;
-                    continue;
-                }
-                const Complex phase = a_pq / r;
-                const Complex conj_phase = std::conj(phase);
-                const double tau = (eigvals[p] - eigvals[q]) / (2.0 * r);
-                const double sign_tau = (tau >= 0.0) ? 1.0 : -1.0;
-                const double t = sign_tau / (std::abs(tau) + std::sqrt(1.0 + tau * tau));
-                const double c = 1.0 / std::sqrt(1.0 + t * t);
-                const double s = t * c;
-                const Complex s_phase = s * phase;
-                const Complex s_conj_phase = s * conj_phase;
-
-                eigvals[p] += t * r;
-                eigvals[q] -= t * r;
-                work[p * n + p] = eigvals[p];
-                work[q * n + q] = eigvals[q];
-                work[p * n + q] = 0.0;
-                work[q * n + p] = 0.0;
-
-                // Apply unitary plane rotation to off-diagonal matrix entries and eigenvectors V.
-                for (std::size_t k = 0; k < n; ++k) {
-                    if (k != p && k != q) {
-                        const Complex akp = work[k * n + p];
-                        const Complex akq = work[k * n + q];
-                        const Complex new_kp = c * akp + s_conj_phase * akq;
-                        const Complex new_kq = -s_phase * akp + c * akq;
-                        work[k * n + p] = new_kp;
-                        work[p * n + k] = std::conj(new_kp);
-                        work[k * n + q] = new_kq;
-                        work[q * n + k] = std::conj(new_kq);
-                    }
-                    const Complex vkp = eigvecs[k * n + p];
-                    const Complex vkq = eigvecs[k * n + q];
-                    eigvecs[k * n + p] = c * vkp + s_conj_phase * vkq;
-                    eigvecs[k * n + q] = -s_phase * vkp + c * vkq;
-                }
-            }
-        }
-    }
-
-    for (double& ev : eigvals) {
-        ev = std::max(ev, 0.0);
-    }
+    JacobiEigenOptions opts;
+    opts.rel_tol = 1e-15;
+    opts.max_sweeps = 60;
+    opts.use_diag_norm = true;
+    opts.compute_eigenvectors = true;
+    opts.clamp_nonnegative = true;
+    opts.sort_order = 0;
+    Matrix vec_mat;
+    hermitian_jacobi_eigen(hermitian_mat, eigvals, &vec_mat, opts);
+    eigvecs = std::move(vec_mat.values);
 }
 
 /// @brief Precompute the per-tone eigenspace $G_{\text{raw}} = H^H H = V \Xi V^H$
@@ -3260,4 +3153,4 @@ void detect_advanced(Method method, const AdvancedPrep& prep, const std::vector<
     }
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

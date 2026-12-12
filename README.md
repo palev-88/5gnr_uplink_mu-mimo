@@ -54,7 +54,7 @@ For complete from-scratch toolchain installation (Windows, Linux, macOS), simple
 Requires CMake $\ge 3.16$ and a C++17 compiler (MinGW-w64 GCC $\ge 12$, Clang, or MSVC):
 
 ```powershell
-cmake -S native -B build_zenodo -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DISAC_NATIVE_SIMD=ON
+cmake -S native -B build_zenodo -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DNR_MIMO_NATIVE_SIMD=ON
 cmake --build build_zenodo --parallel 4
 ctest --test-dir build_zenodo --output-on-failure
 ```
@@ -64,7 +64,7 @@ From the parent workspace root. The campaign drivers call fixed builds:
 `tmp/opt_build/` (Stage A), `tmp/opt_build_p7/` (Stages B-D, Additions,
 i.i.d. controls); `run_diagnostic_sweeps.py` defaults to `tmp/opt_build_p6/`
 and accepts `--exe`. Build the simulator from step 1 into those folders, or
-pass `--exe build_zenodo/isac_nr_uplink_sim.exe` to the diagnostic runner.
+pass `--exe build_zenodo/nr_uplink_sim.exe` to the diagnostic runner.
 Rerunning reproduces counts only with the same build and settings.
 
 The current zero-prior results (expecting the binary in `tmp/opt_build_npeb/`)
@@ -88,7 +88,7 @@ foreach ($phase in 'regression','linear','detectors','dd_detectors','psd_fix','s
 
 The channel condition numbers of the evaluated realizations (report §8.7) were recorded
 after the campaigns. `records` regenerates each scenario's true channels with
-`isac_nr_uplink_sim --channel-only --condition-records` (no detection) and accepts them only
+`nr_uplink_sim --channel-only --condition-records` (no detection) and accepts them only
 if the stored per-UE power statistics and Gaussian MAC capacity are reproduced to 1e-9;
 `summary` (about 25 minutes, reading the per-UE records) splits every detector's outcomes
 by kappa tercile and quintile:

@@ -9,7 +9,7 @@
 // (python/nr_spec_conformance.py). Nothing here is evaluated; the Python
 // reference re-derives every value from TS 38.211/38.212/38.214.
 //
-// Usage: isac_nr_uplink_spec_dump <output.json>
+// Usage: nr_uplink_spec_dump <output.json>
 #include "nr_mimo/nr_uplink.hpp"
 #include "nr_mimo/mimo_detector.hpp"
 
@@ -20,8 +20,8 @@
 #include <string>
 #include <vector>
 
-using namespace isac::mimo;
-using namespace isac::mimo::nr;
+using namespace nr_mimo;
+using namespace nr_mimo::nr;
 
 namespace {
 
@@ -47,7 +47,7 @@ void write_mcs(std::ostream& out, McsTable table, int entries) {
 
 int main(int argc, char** argv) {
     if (argc != 2) {
-        std::cerr << "usage: isac_nr_uplink_spec_dump <output.json>\n";
+        std::cerr << "usage: nr_uplink_spec_dump <output.json>\n";
         return 2;
     }
     std::ofstream out(argv[1]);
@@ -168,7 +168,7 @@ int main(int argc, char** argv) {
         const auto& profile = bank.profiles.at(0);
         std::vector<std::uint8_t> payload(bank.payload_bits / 8);
         for (auto& byte : payload) byte = static_cast<std::uint8_t>(random() & 0xff);
-        isac::TransportEncoder encoder(config);
+        nr_mimo::TransportEncoder encoder(config);
         const auto encoded = encoder.encode(payload.data(), payload.size());
         out << (b ? "," : "") << "{\"prbs\":" << banks[b].prbs << ",\"dmrs_symbols\":" << banks[b].dmrs
             << ",\"table\":" << banks[b].table << ",\"mcs\":" << banks[b].index << ",\"rnti\":" << banks[b].rnti

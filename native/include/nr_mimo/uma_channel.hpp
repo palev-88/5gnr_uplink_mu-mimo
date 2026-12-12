@@ -20,10 +20,10 @@
 ///   the CDL banks.
 #include "nr_mimo/spatial_channel.hpp"
 
-namespace isac::mimo {
+namespace nr_mimo {
 // Links are written to bank.profiles[1]; bank.profiles[0] stays empty.
 // bank.delay_prior is the population power-delay profile of this model at
 // the given carrier (a fixed Monte Carlo average, independent of `seed`).
 SpatialRayBank make_uma_nlos_bank(double carrier_hz, std::uint64_t seed, std::size_t users);
 double uma_nlos_path_loss_db(double distance_2d, double carrier_hz);
-} // namespace isac::mimo
+} // namespace nr_mimo

@@ -62,7 +62,7 @@
 #include <psapi.h>
 #endif
 
-namespace isac::mimo {
+namespace nr_mimo {
 namespace {
 
 // =============================================================================
@@ -590,4 +590,4 @@ MemoryUsage process_memory() {
     return result;
 }
 
-} // namespace isac::mimo
+} // namespace nr_mimo

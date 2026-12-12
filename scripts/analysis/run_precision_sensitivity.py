@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ZENODO = ROOT / "results"
 DATA_DIR = ZENODO / "data"
 TAB_DIR = DATA_DIR / "tables"
-DEFAULT_EXE = ROOT / "tmp" / "build_mmse_irc_2026-12-07" / "isac_nr_uplink_sim.exe"
+DEFAULT_EXE = ROOT / "tmp" / "build_mmse_irc_2026-12-07" / "nr_uplink_sim.exe"
 OUT_ROOT = ROOT / "matlab" / "results" / "nr_uplink_precision_check_2026-12-11_npeb"
 
 PRECISION_MODES = ("fp64", "fp32", "fp16_mixed", "bf16", "fp16_pure")
@@ -129,7 +129,7 @@ def run_one_point(
     slots: int,
     threads: int,
 ) -> Path:
-    """Execute (or reuse cached) `isac_nr_uplink_sim` run for one `(regime, precision, snr)`."""
+    """Execute (or reuse cached) `nr_uplink_sim` run for one `(regime, precision, snr)`."""
     out_dir = OUT_ROOT / regime["key"] / precision
     out_dir.mkdir(parents=True, exist_ok=True)
     tag = f"m{abs(snr_db)}" if snr_db < 0 else f"{snr_db}"

@@ -3,7 +3,7 @@
 Complete from-scratch instructions for installing the toolchain, compiling the standalone C++17 5G NR uplink MU-MIMO simulator, running simple single-point or small-sweep experiments, executing the full multi-stage evaluation campaigns, and regenerating all figures, tables, VLSI cost models, and the 96-page PDF monograph.
 
 > **Architecture overview:** The repository has two layers:
-> 1. **Compiled C++17 engine (`isac_nr_uplink_sim`)** — simulates the 3GPP channel, DM-RS pilots, detectors, and QC-LDPC decoder. Build it once with the two CMake commands in Section 2, then invoke it directly or through the Python drivers.
+> 1. **Compiled C++17 engine (`nr_uplink_sim`)** — simulates the 3GPP channel, DM-RS pilots, detectors, and QC-LDPC decoder. Build it once with the two CMake commands in Section 2, then invoke it directly or through the Python drivers.
 > 2. **Python drivers and analysis scripts (`scripts/campaigns/`, `scripts/analysis/`)** — orchestrate parameter sweeps, parse JSON/CSV records, compute VLSI and statistical summaries, and generate publication figures and tables.
 
 > **Directory layout note:** When preparing a standalone release directory, place `native/`, `scripts/campaigns/`, and `` (or their merged contents) under one project root `<PROJECT_ROOT>`. All commands below are run from `<PROJECT_ROOT>` and use explicit `--exe` paths where supported so they work identically in the development repository and in any newly created final release directory.
@@ -30,7 +30,7 @@ The simulator and campaign suite are **100% standalone C++17 + Python** (no MATL
 
 | Component | Minimum Version | Purpose |
 | :--- | :--- | :--- |
-| **C++17 Compiler** | GCC $\ge 12$ (MinGW-w64 on Windows), Clang $\ge 15$, or MSVC 2022 | Compiles `isac_nr_uplink_sim` and all 9 unit-test targets (AVX2/FMA SIMD supported on x86-64) |
+| **C++17 Compiler** | GCC $\ge 12$ (MinGW-w64 on Windows), Clang $\ge 15$, or MSVC 2022 | Compiles `nr_uplink_sim` and all 9 unit-test targets (AVX2/FMA SIMD supported on x86-64) |
 | **CMake** | $\ge 3.16$ | Configures out-of-source C++17 builds |
 | **Python** | $\ge 3.10$ | Runs campaign drivers, VLSI cost accounting, bootstrap CIs, and figure/table builders |
 | **Python Packages** | `numpy`, `scipy`, `matplotlib` | Numerical aggregation, Spearman/bootstrap statistics, and vector PDF/PNG plotting |
@@ -103,25 +103,25 @@ pip install numpy scipy matplotlib
 
 From `<PROJECT_ROOT>`:
 
-> **Build notes:** Always pass `-DCMAKE_BUILD_TYPE=Release` (an unoptimized Debug build runs 5–15× slower) and `-DISAC_NATIVE_SIMD=ON` on x86-64 hosts to enable AVX2/FMA kernels. Out-of-source builds (`-B build_release`) leave the source tree untouched; a full build takes ~30–60 s across 4 cores.
+> **Build notes:** Always pass `-DCMAKE_BUILD_TYPE=Release` (an unoptimized Debug build runs 5–15× slower) and `-DNR_MIMO_NATIVE_SIMD=ON` on x86-64 hosts to enable AVX2/FMA kernels. Out-of-source builds (`-B build_release`) leave the source tree untouched; a full build takes ~30–60 s across 4 cores.
 
 **Windows (PowerShell, MinGW-w64):**
 ```powershell
-cmake -S native -B build_release -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DISAC_NATIVE_SIMD=ON
+cmake -S native -B build_release -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DNR_MIMO_NATIVE_SIMD=ON
 cmake --build build_release --parallel 4
 ```
 
 **Linux / macOS (Bash):**
 ```bash
-cmake -S native -B build_release -DCMAKE_BUILD_TYPE=Release -DISAC_NATIVE_SIMD=ON
+cmake -S native -B build_release -DCMAKE_BUILD_TYPE=Release -DNR_MIMO_NATIVE_SIMD=ON
 cmake --build build_release --parallel 4
 ```
 
 This builds the primary uplink simulator executable:
-- Windows: `build_release\isac_nr_uplink_sim.exe`
-- Linux/macOS: `build_release/isac_nr_uplink_sim`
+- Windows: `build_release\nr_uplink_sim.exe`
+- Linux/macOS: `build_release/nr_uplink_sim`
 
-along with all supporting libraries (`isac_mimo`, `isac_nr_uplink`, `isac_tx`, `isac_polar`, `isac_siso`, `isac_eca`) and unit tests.
+along with all supporting libraries (`nr_mimo`, `nr_mimo_simulation`, `nr_uplink`, `nr_tx`) and unit tests.
 
 ### 2.2 Run the Automated C++ Verification Suite
 
@@ -133,14 +133,14 @@ Expected output: **`100% tests passed, 0 tests failed out of 9`** (covering `nat
 
 Check CLI help to verify the binary runs cleanly:
 ```powershell
-.\build_release\isac_nr_uplink_sim.exe --help
+.\build_release\nr_uplink_sim.exe --help
 ```
 
 ---
 
 ## 3. Running Simple Evaluations (Seconds to Minutes)
 
-All examples below use Windows PowerShell syntax (`.\build_release\isac_nr_uplink_sim.exe`). On Linux/macOS, replace `.\build_release\isac_nr_uplink_sim.exe` with `./build_release/isac_nr_uplink_sim` and line-continuation backticks `` ` `` with `\`.
+All examples below use Windows PowerShell syntax (`.\build_release\nr_uplink_sim.exe`). On Linux/macOS, replace `.\build_release\nr_uplink_sim.exe` with `./build_release/nr_uplink_sim` and line-continuation backticks `` ` `` with `\`.
 
 ### Example 3.1 — Quick Single-Point Smoke Test (`4x3 CDL-C`, 16-QAM, 100 Slots, ~2 seconds)
 
@@ -149,7 +149,7 @@ Compares linear `LMMSE`, message-passing `EP` and `SVD-OAMP` (`OAMP`), subspace 
 ```powershell
 New-Item -ItemType Directory -Force -Path runs\quick_4x3 | Out-Null
 
-.\build_release\isac_nr_uplink_sim.exe `
+.\build_release\nr_uplink_sim.exe `
   --radio mu1_fixture --channel cdl_c `
   --estimator nonparametric_eb --noise estimated --csi estimated `
   --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -188,7 +188,7 @@ Adds `--user-records` (one row per slot and UE for bootstrap CIs or tercile/quin
 ```powershell
 New-Item -ItemType Directory -Force -Path runs\quick_16x8 | Out-Null
 
-.\build_release\isac_nr_uplink_sim.exe `
+.\build_release\nr_uplink_sim.exe `
   --radio mu1_fixture --channel cdl_d `
   --estimator nonparametric_eb --noise estimated --csi estimated `
   --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -214,7 +214,7 @@ Sweep `SNR = 4, 6, 8, 10, 12, 14 dB` and print the $10\%$-BLER crossing table:
 New-Item -ItemType Directory -Force -Path runs\sweep_16x8 | Out-Null
 
 foreach ($snr in 4, 6, 8, 10, 12, 14) {
-  .\build_release\isac_nr_uplink_sim.exe `
+  .\build_release\nr_uplink_sim.exe `
     --radio mu1_fixture --channel cdl_c `
     --estimator nonparametric_eb --noise estimated --csi estimated `
     --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -239,7 +239,7 @@ import subprocess
 from pathlib import Path
 import matplotlib.pyplot as plt
 
-EXE = Path("build_release/isac_nr_uplink_sim.exe")  # Linux/macOS: Path("build_release/isac_nr_uplink_sim")
+EXE = Path("build_release/nr_uplink_sim.exe")  # Linux/macOS: Path("build_release/nr_uplink_sim")
 OUT_DIR = Path("runs/custom_sweep")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -289,7 +289,7 @@ New-Item -ItemType Directory -Force -Path runs\intf_64x16 | Out-Null
 
 # 1. Compare linear covariance front ends (real vs. complex shrinkage weights)
 foreach ($mom in "real", "complex") {
-  .\build_release\isac_nr_uplink_sim.exe `
+  .\build_release\nr_uplink_sim.exe `
     --radio mu1_fixture --channel cdl_c `
     --estimator nonparametric_eb --noise guard_interfered --csi estimated `
     --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -304,7 +304,7 @@ foreach ($mom in "real", "complex") {
 }
 
 # 2. Run nonlinear detectors unchanged behind universal OAS+MSE Cholesky pre-whitening
-.\build_release\isac_nr_uplink_sim.exe `
+.\build_release\nr_uplink_sim.exe `
   --radio mu1_fixture --channel cdl_c `
   --estimator nonparametric_eb --noise guard_interfered --csi estimated `
   --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -321,7 +321,7 @@ foreach ($mom in "real", "complex") {
 
 **B. Coherent DM-RS pilot reuse ($J = 2$ interferers at $-4.5$~dB reusing ports $0$ and $1$, recovered via two-pass `DD-Data+MSE`):**
 ```powershell
-.\build_release\isac_nr_uplink_sim.exe `
+.\build_release\nr_uplink_sim.exe `
   --radio mu1_fixture --channel cdl_c `
   --estimator nonparametric_eb --noise estimated --csi estimated `
   --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -342,7 +342,7 @@ foreach ($mom in "real", "complex") {
 New-Item -ItemType Directory -Force -Path runs\precision_16x8 | Out-Null
 
 foreach ($prec in "fp64", "fp32", "fp16_mixed", "bf16", "fp16_pure") {
-  .\build_release\isac_nr_uplink_sim.exe `
+  .\build_release\nr_uplink_sim.exe `
     --radio mu1_fixture --channel cdl_d `
     --estimator nonparametric_eb --noise estimated --csi estimated `
     --ray-power equalized --snr-reference received --channel-backend tiled `
@@ -361,7 +361,7 @@ foreach ($prec in "fp64", "fp32", "fp16_mixed", "bf16", "fp16_pure") {
 
 ```powershell
 python -I scripts/analysis/run_diagnostic_sweeps.py `
-  --exe build_release/isac_nr_uplink_sim.exe `
+  --exe build_release/nr_uplink_sim.exe `
   --slots 120 --threads 4
 ```
 
@@ -371,7 +371,7 @@ python -I scripts/analysis/run_diagnostic_sweeps.py `
 
 All elaborated Python campaign drivers are **resumable and atomic**: each completed SNR point writes to a temporary file and renames on completion, so interrupted runs resume cleanly without recomputing finished JSONs.
 
-> **Executable path convention:** Several campaign orchestrators default to historical build directories under `tmp/` (e.g., `tmp/opt_build_npeb/`, `tmp/build_kappa_2026-12-12/`). Either pass `--exe build_release/isac_nr_uplink_sim.exe` (supported by `run_uplink_channel_condition.py`, `run_uplink_complex_shrinkage_study.py`, `run_precision_sensitivity.py`, and `run_diagnostic_sweeps.py`) or copy/build `build_release/` into the expected path noted in the table below.
+> **Executable path convention:** Several campaign orchestrators default to historical build directories under `tmp/` (e.g., `tmp/opt_build_npeb/`, `tmp/build_kappa_2026-12-12/`). Either pass `--exe build_release/nr_uplink_sim.exe` (supported by `run_uplink_channel_condition.py`, `run_uplink_complex_shrinkage_study.py`, `run_precision_sensitivity.py`, and `run_diagnostic_sweeps.py`) or copy/build `build_release/` into the expected path noted in the table below.
 
 ### 4.1 Campaign Driver Inventory
 
@@ -391,7 +391,7 @@ Keep `--workers * --threads <= physical_cores` (e.g., `--workers 2 --threads 4` 
 
 1. **Zero-prior single-cell campaigns (full or stage-by-stage):**
    ```powershell
-   # Full zero-prior campaign (expects binary in tmp/opt_build_npeb/isac_nr_uplink_sim.exe)
+   # Full zero-prior campaign (expects binary in tmp/opt_build_npeb/nr_uplink_sim.exe)
    python -I scripts/campaigns/run_uplink_full_npeb.py --workers 2 --threads 4
 
    # Or run a single stage only (e.g., phase1 diagnostics, stage-a, stage-b, stage-c, stage-d, additions, deepmimo):
@@ -407,21 +407,21 @@ Keep `--workers * --threads <= physical_cores` (e.g., `--workers 2 --threads 4` 
    ```powershell
    foreach ($phase in "regression", "linear", "detectors", "dd_detectors", "psd_fix", "summary") {
      python -I scripts/campaigns/run_uplink_complex_shrinkage_study.py $phase `
-       --exe build_release/isac_nr_uplink_sim.exe --workers 2 --threads 4
+       --exe build_release/nr_uplink_sim.exe --workers 2 --threads 4
    }
    ```
    > The `regression` phase first verifies that default `--shrinkage-moments real` reproduces stored Campaign B failure counts bit-exactly before launching the complex-weight arms.
 
 4. **Channel condition-number audit and BLER-by-conditioning stratification (Section 8.7):**
    ```powershell
-   python -I scripts/campaigns/run_uplink_channel_condition.py records --exe build_release/isac_nr_uplink_sim.exe --threads 4
+   python -I scripts/campaigns/run_uplink_channel_condition.py records --exe build_release/nr_uplink_sim.exe --threads 4
    python -I scripts/campaigns/run_uplink_channel_condition.py summary
    ```
 
 5. **Reduced-precision hardware datapath sweep (Section 7.5):**
    ```powershell
    python -I scripts/analysis/run_precision_sensitivity.py `
-     --exe build_release/isac_nr_uplink_sim.exe --slots 400 --threads 8
+     --exe build_release/nr_uplink_sim.exe --slots 400 --threads 8
    ```
 
 ---
@@ -465,7 +465,7 @@ The compiled monograph is written to `report/report.pdf` (0 Overfull boxes, 0 wa
 
 ## 6. Complete Simulator CLI Reference
 
-Key options accepted by `isac_nr_uplink_sim`:
+Key options accepted by `nr_uplink_sim`:
 
 | Category | Flag | Values / Default | Description |
 | :--- | :--- | :--- | :--- |
@@ -500,7 +500,7 @@ Key options accepted by `isac_nr_uplink_sim`:
   $env:PATH = "C:\mingw64\bin;C:\Program Files\CMake\bin;" + $env:PATH
   ```
 - **CMake fails with `CMAKE_CXX_COMPILER not set` or Visual Studio generator error (Windows):** Always pass `-G "MinGW Makefiles"` when using MinGW-w64 `g++`. If you previously ran `cmake` without `-G` and got an error, delete the partial `build_release` folder (`Remove-Item -Recurse -Force build_release`) and re-run the exact `cmake -S native -B build_release -G "MinGW Makefiles" ...` command.
-- **Simulations feel unusually slow:** Make sure you configured CMake with `-DCMAKE_BUILD_TYPE=Release` (not Debug) and `-DISAC_NATIVE_SIMD=ON`, and pass `--channel-backend tiled` on `cdl_*` / `uma_nlos` channels plus `--transport-only` when you do not need uncoded BER.
+- **Simulations feel unusually slow:** Make sure you configured CMake with `-DCMAKE_BUILD_TYPE=Release` (not Debug) and `-DNR_MIMO_NATIVE_SIMD=ON`, and pass `--channel-backend tiled` on `cdl_*` / `uma_nlos` channels plus `--transport-only` when you do not need uncoded BER.
 - **Memory and CPU budgeting:** Large arrays (`256x48`) with `EP` or `SUMIS` allocate per-thread scratch buffers. On an 8-core / 16 GB laptop, prefer `--workers 2 --threads 4` (or `--workers 1 --threads 4` for `256x48`) instead of launching many concurrent Python workers.
 - **Bit-exact reproducibility across runs:** Passing identical `--seed`, `--first-block`, `--slots`, and `--methods` produces deterministic slot draws via SplitMix64 stream separation regardless of `--threads` count (multi-threaded workers reduce into totals in deterministic slot order).
 - **Windows encoding:** Run the scripts with `python -I` (isolated mode) as shown. The result files are plain ASCII JSON/CSV; if you add non-ASCII text to them, start Python with `-X utf8`, because some older campaign drivers use the system default encoding.

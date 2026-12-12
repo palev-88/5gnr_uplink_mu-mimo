@@ -48,7 +48,7 @@ import run_uplink_phase2_stageC as stage_c  # noqa: E402
 import run_uplink_phase2_stageD as stage_d  # noqa: E402
 
 ROOT = stage.ROOT
-EXE = ROOT / "tmp" / "opt_build_p7" / "isac_nr_uplink_sim.exe"
+EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
 OUT_ROOT = ROOT / "matlab" / "results" / "nr_uplink_phase2_additions_2026-11-26"
 SEED = stage_c.SEED
 SLOTS = stage_c.SLOTS

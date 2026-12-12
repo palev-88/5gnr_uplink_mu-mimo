@@ -3,7 +3,7 @@
 The Phase 2 campaigns never stored the conditioning of their channel realizations. This
 script regenerates the exact same true channels (same executable source, seed 19047623,
 block IDs 0..N-1, `--snr-reference received`, equalized ray power, tiled/direct backend)
-with `isac_nr_uplink_sim --channel-only --condition-records`, which stops each slot after
+with `nr_uplink_sim --channel-only --condition-records`, which stops each slot after
 channel synthesis and normalization. Each record is accepted only if the run reproduces
 the campaign JSON's per-UE power statistics and Gaussian MAC capacity to 1e-9 relative,
 which pins the realizations to those that produced the stored BLER.
@@ -44,7 +44,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 RESULTS = ROOT / "matlab" / "results"
 OUT = RESULTS / "nr_uplink_channel_condition_2026-12-12"
-EXE = ROOT / "tmp" / "build_kappa_2026-12-12" / "isac_nr_uplink_sim.exe"
+EXE = ROOT / "tmp" / "build_kappa_2026-12-12" / "nr_uplink_sim.exe"
 RAY_BANK = RESULTS / "nr_realistic_array_2026-11-21" / "path_bank.bin"
 CAMPAIGNS = [
     "nr_uplink_phase2_stageC_2026-11-29_npeb",
@@ -216,7 +216,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("phase", choices=["records", "summary", "all"])
     parser.add_argument("--threads", type=int, default=2)
-    parser.add_argument("--exe", type=Path, default=EXE, help="isac_nr_uplink_sim with --channel-only")
+    parser.add_argument("--exe", type=Path, default=EXE, help="nr_uplink_sim with --channel-only")
     args = parser.parse_args()
     found = campaign_folders()
     if args.phase in ("records", "all"):

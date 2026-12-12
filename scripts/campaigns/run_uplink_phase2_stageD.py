@@ -12,7 +12,7 @@ Scope (docs/NR_UPLINK_PHASE2_PLAN.md, Stage D):
   configurations for M <= 256.
 - Receivers, seed (19047623), adaptive 200-slot 4 dB pilot + 1,000-slot 1 dB
   main window + up to 3 open-side 1 dB extensions, cost guard, and executable
-  (``tmp/opt_build_p5/isac_nr_uplink_sim.exe`` with ``--transport-only`` and
+  (``tmp/opt_build_p5/nr_uplink_sim.exe`` with ``--transport-only`` and
   ``--channel-backend tiled``) match Stage C identically so crossings pair
   directly against ``Stage C`` ``cdl_c`` and ``uma_nlos``.
 

@@ -63,7 +63,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import uplink_cost_guard as guard  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-EXE = ROOT / "tmp" / "opt_build" / "isac_nr_uplink_sim.exe"
+EXE = ROOT / "tmp" / "opt_build" / "nr_uplink_sim.exe"
 STAGE_A = ROOT / "matlab" / "results" / "nr_uplink_phase2_stageA_2026-11-22"
 PHASE1B_16X4 = ROOT / "matlab" / "results" / "nr_uplink_review_2026-11-22_phase1b_nonlinear" / "curves_16x4"
 SEED = "19047623"

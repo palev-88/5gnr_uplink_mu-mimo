@@ -56,7 +56,7 @@
 #include <random>
 #include <stdexcept>
 
-namespace isac::mimo {
+namespace nr_mimo {
 namespace {
 
 constexpr double pi = 3.14159265358979323846, c = 299792458;
@@ -224,4 +224,4 @@ SpatialRayBank make_cdl_umi_bank(std::size_t groups, double carrier_hz, double d
     }
     return bank;
 }
-} // namespace isac::mimo
+} // namespace nr_mimo

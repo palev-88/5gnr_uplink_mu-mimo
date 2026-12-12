@@ -57,7 +57,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_uplink_phase2 as stage  # noqa: E402
 
 ROOT = stage.ROOT
-EXE = ROOT / "tmp" / "opt_build_p7" / "isac_nr_uplink_sim.exe"
+EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
 STAGE_B = ROOT / "matlab" / "results" / "nr_uplink_phase2_stageB_2026-11-23"
 CSI = "estimated"
 LSE = ["--tree-llr", "logsumexp"]
@@ -184,7 +184,7 @@ def summary() -> None:
 
 
 # --- matrix extension ------------------------------------------------------------
-MATRIX_EXE = ROOT / "tmp" / "opt_build_p7" / "isac_nr_uplink_sim.exe"
+MATRIX_EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
 MATRIX = STAGE_B / "matrix"
 MATRIX_RULES = {"lse": "logsumexp", "lut": "maxstar_lut"}
 MATRIX_DETECTORS = ("LFSD", "K-best", "FlexCore")

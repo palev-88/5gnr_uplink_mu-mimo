@@ -33,6 +33,7 @@
 ///   and the lifted compressed-sparse-row (CSR) parity-check matrix.
 
 #include "nr_mimo/nr_uplink.hpp"
+#include "nr_mimo/linalg.hpp"
 #include "../generated/nr_bg1_shifts.hpp"
 #include "../generated/nr_bg2_shifts.hpp"
 
@@ -41,7 +42,7 @@
 #include <limits>
 #include <stdexcept>
 
-namespace isac::mimo::nr {
+namespace nr_mimo::nr {
 namespace {
 
 // ============================================================================
@@ -267,16 +268,7 @@ double gaussian_mac_bits_per_re(const Matrix& channel, double noise_variance) {
         throw std::invalid_argument("Gaussian MAC requires a channel and positive finite noise variance");
     }
 
-    // Stream row-wise across M BS antennas to accumulate the lower triangle of H^H H.
-    Matrix gram(channel.columns, channel.columns);
-    for (std::size_t antenna = 0; antenna < channel.rows; ++antenna) {
-        for (std::size_t u = 0; u < channel.columns; ++u) {
-            const auto conjugate_gain = std::conj(channel(antenna, u));
-            for (std::size_t v = 0; v <= u; ++v) {
-                gram(u, v) += conjugate_gain * channel(antenna, v);
-            }
-        }
-    }
+    Matrix gram = hermitian_gram(channel);
     // Form G = I_U + (1 / sigma^2) H^H H as a full Hermitian positive-definite matrix.
     for (std::size_t u = 0; u < channel.columns; ++u) {
         for (std::size_t v = 0; v < u; ++v) {
@@ -566,4 +558,4 @@ CodeBank make_user_bank(const UplinkAllocation& allocation, int mcs_index, std::
                           mcs.bits_per_symbol, mcs.rate_times_1024 / 1024.0, rnti, allocation.data_scrambling_id);
 }
 
-} // namespace isac::mimo::nr
+} // namespace nr_mimo::nr

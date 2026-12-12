@@ -13,7 +13,7 @@
 /// the estimator can use the prior without seeing the realized ray phases.
 #include "nr_mimo/spatial_channel.hpp"
 
-namespace isac::mimo {
+namespace nr_mimo {
 // Table for the NLOS profile (bank.profiles[1]); the LOS profile is always CDL-D.
 enum class CdlNlosModel { c, a };
 // Static co-polarized CDL-C/D small-scale channels plus UMi path loss.
@@ -24,4 +24,4 @@ SpatialRayBank make_cdl_umi_bank(std::size_t groups,double carrier_hz,
                                 double delay_spread_seconds,std::uint64_t seed,
                                 std::size_t users=16,CdlNlosModel nlos=CdlNlosModel::c);
 double umi_path_loss_db(double distance_2d,double carrier_hz,bool line_of_sight);
-} // namespace isac::mimo
+} // namespace nr_mimo
