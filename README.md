@@ -54,21 +54,18 @@ For complete from-scratch toolchain installation (Windows, Linux, macOS), simple
 Requires CMake $\ge 3.16$ and a C++17 compiler (MinGW-w64 GCC $\ge 12$, Clang, or MSVC):
 
 ```powershell
-cmake -S native -B build_zenodo -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DNR_MIMO_NATIVE_SIMD=ON
-cmake --build build_zenodo --parallel 4
-ctest --test-dir build_zenodo --output-on-failure
+cmake -S native -B build_release -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release -DNR_MIMO_NATIVE_SIMD=ON
+cmake --build build_release --parallel 4
+ctest --test-dir build_release --output-on-failure
 ```
 
 ### 2. Reproduce Simulation Campaigns
-From the parent workspace root. The campaign drivers call fixed builds:
-`tmp/opt_build/` (Stage A), `tmp/opt_build_p7/` (Stages B-D, Additions,
-i.i.d. controls); `run_diagnostic_sweeps.py` defaults to `tmp/opt_build_p6/`
-and accepts `--exe`. Build the simulator from step 1 into those folders, or
-pass `--exe build_zenodo/nr_uplink_sim.exe` to the diagnostic runner.
-Rerunning reproduces counts only with the same build and settings.
+Run from the repository root. All drivers use the simulator in `build_release/`
+(then `build_zenodo/`, then `build/`); set `NR_UPLINK_SIM_EXE` to use another binary.
+Rerunning reproduces counts only with the same build options and settings. The raw
+campaign records and the DeepMIMO ray bank are not part of this repository.
 
-The current zero-prior results (expecting the binary in `tmp/opt_build_npeb/`)
-were produced by one resumable orchestrator that runs all of the stages below
+The current zero-prior results were produced by one resumable orchestrator that runs all of the stages below
 with `--estimator nonparametric_eb` (plus DeepMIMO) into new `*_2026-11-29_npeb`
 folders, and by a bounded DeepMIMO known-PDP control:
 
@@ -125,8 +122,8 @@ python -I scripts/campaigns/run_uplink_phase2_iid_knee.py summary
 
 ### 3. Regenerate Figures, Tables, VLSI Accounting & PDF Monograph
 
-These scripts read the saved campaign results under `matlab/results/` in the
-parent workspace; the release folder alone does not contain them.
+These scripts read the saved campaign results under `matlab/results/`, which this
+repository does not contain; run the campaigns first.
 `build_zenodo_assets.py` checks its inputs first, builds into a staging
 folder, and replaces `results/figures/` and `results/data/tables/` only when all 16 figures
 (PDF and PNG) and 15 tables were produced; otherwise it exits with an error.

@@ -26,8 +26,8 @@ two CDM groups without data, transform precoding disabled, one layer and one
 codeword per UE (q = 0), I_LBRM = 0, RV0, xOverhead not configured.
 
 Usage:
-    python -I python/nr_spec_conformance.py DUMP.json --spec-dir DIR [--out OUT.json]
-    python -I python/nr_spec_conformance.py --self-test
+    python -I scripts/campaigns/nr_spec_conformance.py DUMP.json --spec-dir DIR [--out OUT.json]
+    python -I scripts/campaigns/nr_spec_conformance.py --self-test
 
 DIR must hold ts_138212v150200p.pdf and ts_138214v150300p.pdf (converted with
 Poppler or MiKTeX/Xpdf `pdftotext -layout`). The TS 38.211 items are transcribed

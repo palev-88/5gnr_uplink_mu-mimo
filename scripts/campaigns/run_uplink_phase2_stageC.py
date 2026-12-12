@@ -43,9 +43,9 @@ M ascending, two workers, longest case first within a step.
 
 Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2_stageC.py run --plan [--max-m 256]
-    python -I python/run_uplink_phase2_stageC.py run [--workers 2] [--max-m 256] [--channels cdl_c,uma_nlos] [--modulations 2,4,6]
-    python -I python/run_uplink_phase2_stageC.py summary
+    python -I scripts/campaigns/run_uplink_phase2_stageC.py run --plan [--max-m 256]
+    python -I scripts/campaigns/run_uplink_phase2_stageC.py run [--workers 2] [--max-m 256] [--channels cdl_c,uma_nlos] [--modulations 2,4,6]
+    python -I scripts/campaigns/run_uplink_phase2_stageC.py summary
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
@@ -69,7 +69,7 @@ import run_uplink_phase2 as stage  # noqa: E402
 import uplink_cost_guard as guard  # noqa: E402
 
 ROOT = stage.ROOT
-EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
+EXE = stage.EXE
 STAGE_C = ROOT / "matlab" / "results" / "nr_uplink_phase2_stageC_2026-11-23"
 SEED = stage.SEED
 SLOTS = 1000

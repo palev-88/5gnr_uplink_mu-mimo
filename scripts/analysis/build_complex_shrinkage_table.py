@@ -1,8 +1,8 @@
 """Export the paired real- vs complex-moment RBLW/OAS shrinkage comparison.
 
 Reads `matlab/results/nr_uplink_complex_shrinkage_2026-12-11_npeb/complex_shrinkage_summary.json`
-(written by `python/run_uplink_complex_shrinkage_study.py`), copies it to
-`data/complex_shrinkage_summary.json`, and writes `data/tables/tab_complex_shrinkage.tex`
+(written by `scripts/campaigns/run_uplink_complex_shrinkage_study.py`), copies it to
+`results/data/complex_shrinkage_summary.json`, and writes `results/data/tables/tab_complex_shrinkage.tex`
 for uncoordinated interference (16x8, 64x16): linear front ends, all detectors behind
 `OAS+MSE` pre-whitening, and (64x16 only) six detectors behind `DD-Data+MSE` pre-whitening.
 The coherent pilot-reuse comparison is reported in the text from the same JSON.
@@ -124,7 +124,7 @@ def main() -> None:
     summary = json.loads(SOURCE.read_text(encoding="utf-8"))
     shutil.copyfile(SOURCE, DATA_DIR / "complex_shrinkage_summary.json")
     build_tables(summary)
-    print("Wrote data/complex_shrinkage_summary.json and data/tables/tab_complex_shrinkage.tex")
+    print("Wrote results/data/complex_shrinkage_summary.json and results/data/tables/tab_complex_shrinkage.tex")
 
 
 if __name__ == "__main__":

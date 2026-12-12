@@ -18,9 +18,9 @@ Scope (docs/NR_UPLINK_PHASE2_PLAN.md, Stage D):
 
 Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2_stageD.py run --plan [--max-m 256]
-    python -I python/run_uplink_phase2_stageD.py run [--workers 2] [--max-m 256]
-    python -I python/run_uplink_phase2_stageD.py summary
+    python -I scripts/campaigns/run_uplink_phase2_stageD.py run --plan [--max-m 256]
+    python -I scripts/campaigns/run_uplink_phase2_stageD.py run [--workers 2] [--max-m 256]
+    python -I scripts/campaigns/run_uplink_phase2_stageD.py summary
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0

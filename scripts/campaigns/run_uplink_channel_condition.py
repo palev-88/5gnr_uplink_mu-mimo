@@ -41,10 +41,13 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import campaign_common  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 RESULTS = ROOT / "matlab" / "results"
 OUT = RESULTS / "nr_uplink_channel_condition_2026-12-12"
-EXE = ROOT / "tmp" / "build_kappa_2026-12-12" / "nr_uplink_sim.exe"
+EXE = campaign_common.default_sim_exe(ROOT)
 RAY_BANK = RESULTS / "nr_realistic_array_2026-11-21" / "path_bank.bin"
 CAMPAIGNS = [
     "nr_uplink_phase2_stageC_2026-11-29_npeb",

@@ -139,7 +139,7 @@ def load_json_safe(path: Path):
     return json.loads(txt) if txt else None
 
 
-# Campaign filename grammar (python/run_uplink_phase2_stageC.py `NAME`): pilot or
+# Campaign filename grammar (scripts/campaigns/run_uplink_phase2_stageC.py `NAME`): pilot or
 # main record, optional extension pass (`mainx1_`), optional per-method split
 # (`main-SUMIS_`). Any main record outranks the 200-slot pilot at the same SNR.
 RECORD_NAME = re.compile(r"(?P<kind>pilot|main)(?:x\d+)?(?:-[A-Za-z]+)?_(?P<snr>-?\d+)dB")
@@ -221,7 +221,7 @@ def crossing_10pct(pts: list[tuple[float, float]], target: float = 0.10) -> floa
         return None
     pts = sorted(pts)
     lt = math.log10(target)
-    # Same rule as the campaign (`python/run_uplink_phase2.py` `crossing`): first
+    # Same rule as the campaign (`scripts/campaigns/run_uplink_phase2.py` `crossing`): first
     # strict downward pass through the target. When the upper point has zero
     # errors, log interpolation is undefined and the upper SNR is returned as a
     # bound, not an interpolated threshold.
@@ -1535,7 +1535,7 @@ def build_vlsi_pareto(audit: dict) -> None:
     if not vlsi:
         return
     import sys as _sys
-    _sys.path.insert(0, str(ROOT / "python"))
+    _sys.path.insert(0, str(ROOT / "scripts" / "campaigns"))
     import run_uplink_phase2_stageC as _sc
     assert vlsi.get("campaign_knobs") == _sc.GUARD_KNOBS, (
         f"VLSI complexity knobs {vlsi.get('campaign_knobs')} do not match Stage C {_sc.GUARD_KNOBS}; "
@@ -1598,7 +1598,7 @@ def build_regime_pareto_atlas(audit: dict) -> None:
     """Figures ``fig_pareto_regimes`` (3-panel propagation & site collinearity Pareto frontiers)
     and ``fig_pareto_extremes`` (3-panel dispersion & extreme-load Pareto frontiers),
     rendered at native text-width scale (~6.55 in wide) for ~9 pt print legibility,
-    plus Table ``tab_pareto_frontiers`` + ``data/pareto_frontiers.json``.
+    plus Table ``tab_pareto_frontiers`` + ``results/data/pareto_frontiers.json``.
     """
     vlsi = load_json_safe(DATA_DIR / "vlsi_complexity.json")
     if not vlsi:

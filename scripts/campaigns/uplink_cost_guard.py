@@ -47,9 +47,9 @@ Refusals:
 
 Usage (from the repository root)::
 
-    python -I python/uplink_cost_guard.py --calibrate <simulator.exe>
-    python -I python/uplink_cost_guard.py --rebuild <calibration run directory>
-    python -I python/uplink_cost_guard.py --antennas 256 --users 48 --qm 4 --slots 1000 \\
+    python -I scripts/campaigns/uplink_cost_guard.py --calibrate <simulator.exe>
+    python -I scripts/campaigns/uplink_cost_guard.py --rebuild <calibration run directory>
+    python -I scripts/campaigns/uplink_cost_guard.py --antennas 256 --users 48 --qm 4 --slots 1000 \\
         --methods LMMSE,EP,K-best [--max-seconds 3600]
 
 Runners import ``predict`` and ``check``.
@@ -75,9 +75,11 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 CALIBRATION = ROOT / "matlab" / "results" / "nr_uplink_cost_calibration_2026-11-22"
-MODEL = CALIBRATION / "cost_model.json"  # direct channel backend (Phase 1b build)
+# Fitted models ship with the scripts; `--calibrate` rewrites them for the local machine.
+MODEL_DIR = Path(__file__).resolve().parent / "cost_models"
+MODEL = MODEL_DIR / "cost_model.json"  # direct channel backend (Phase 1b build)
 # Tiled channel backend (--channel-backend tiled, -fcx-limited-range build).
-MODELS = {"direct": MODEL, "tiled": CALIBRATION / "cost_model_tiled.json"}
+MODELS = {"direct": MODEL, "tiled": MODEL_DIR / "cost_model_tiled.json"}
 
 
 def load_model(backend: str = "direct") -> dict:

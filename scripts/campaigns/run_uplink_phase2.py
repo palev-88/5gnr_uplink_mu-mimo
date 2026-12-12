@@ -33,9 +33,9 @@ Flow (each step is resumable; existing case JSONs are kept and reused):
 At most ``--workers`` (default 2) single-threaded processes at normal
 priority. Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2.py stage-a --plan      # dry run: cases, predictions, refusals
-    python -I python/run_uplink_phase2.py stage-a [--workers 2] [--anchors 16x4,16x8,64x16]
-    python -I python/run_uplink_phase2.py summary             # crossings table from saved JSONs
+    python -I scripts/campaigns/run_uplink_phase2.py stage-a --plan      # dry run: cases, predictions, refusals
+    python -I scripts/campaigns/run_uplink_phase2.py stage-a [--workers 2] [--anchors 16x4,16x8,64x16]
+    python -I scripts/campaigns/run_uplink_phase2.py summary             # crossings table from saved JSONs
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
@@ -60,10 +60,11 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import campaign_common  # noqa: E402
 import uplink_cost_guard as guard  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-EXE = ROOT / "tmp" / "opt_build" / "nr_uplink_sim.exe"
+EXE = campaign_common.default_sim_exe(ROOT)
 STAGE_A = ROOT / "matlab" / "results" / "nr_uplink_phase2_stageA_2026-11-22"
 PHASE1B_16X4 = ROOT / "matlab" / "results" / "nr_uplink_review_2026-11-22_phase1b_nonlinear" / "curves_16x4"
 SEED = "19047623"

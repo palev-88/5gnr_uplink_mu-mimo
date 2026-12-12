@@ -1,19 +1,19 @@
 """Export channel condition numbers of the evaluated realizations and the detector regimes.
 
 Reads `matlab/results/nr_uplink_channel_condition_2026-12-12/condition_summary.json`
-(written by `python/run_uplink_channel_condition.py`, which regenerates the campaigns'
+(written by `scripts/campaigns/run_uplink_channel_condition.py`, which regenerates the campaigns'
 exact true channels and verifies them against the stored diagnostics), copies it to
-`data/channel_condition_summary.json`, and writes:
+`results/data/channel_condition_summary.json`, and writes:
 
-- `data/tables/tab_channel_condition.tex`: median and 10th-90th percentile of the per-slot
+- `results/data/tables/tab_channel_condition.tex`: median and 10th-90th percentile of the per-slot
   kappa(H^H H) in dB (median over the 24 grant tones) for every evaluated scenario.
-- `data/tables/tab_condition_terciles.tex`: for representative scenarios at the MCS where most detectors reach 10% BLER,
+- `results/data/tables/tab_condition_terciles.tex`: for representative scenarios at the MCS where most detectors reach 10% BLER,
   each detector's 10%-BLER threshold on all slots and its shift between the
   best-conditioned and worst-conditioned third of the same slots.
-- `figures/fig_condition_regimes.pdf/.png`: the SNR loss of each detector family to the
+- `results/figures/fig_condition_regimes.pdf/.png`: the SNR loss of each detector family to the
   best tested detector at 10% BLER (the campaigns' published crossings, every scenario and
   MCS), against the scenario's median kappa(H^H H).
-- `figures/fig_condition_quintiles.pdf/.png`: for four scenarios, each detector's BLER on
+- `results/figures/fig_condition_quintiles.pdf/.png`: for four scenarios, each detector's BLER on
   the slots of each kappa quintile at one SNR (the grid point simulated for most detectors).
 
 Copyright (c) 2026 Panos N. Alevizos
@@ -362,8 +362,8 @@ def main() -> None:
     regime_figure(summary)
     for channel, size, mcs, snr in quintile_figure(summary):
         print(f"quintile panel {channel} {size} MCS {mcs}: {snr} dB")
-    print("Wrote data/channel_condition_summary.json, tab_channel_condition.tex, tab_condition_terciles.tex, "
-          "figures/fig_condition_regimes.pdf/.png and figures/fig_condition_quintiles.pdf/.png")
+    print("Wrote results/data/channel_condition_summary.json, tab_channel_condition.tex, tab_condition_terciles.tex, "
+          "results/figures/fig_condition_regimes.pdf/.png and results/figures/fig_condition_quintiles.pdf/.png")
 
 
 if __name__ == "__main__":

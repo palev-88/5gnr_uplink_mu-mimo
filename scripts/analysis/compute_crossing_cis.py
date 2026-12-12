@@ -1,7 +1,7 @@
 """Compute parametric bootstrap 95% confidence intervals for 10%-BLER SNR thresholds.
 
 Reads the selected Monte Carlo `(failed_blocks, transport_blocks)` counts from
-`data/curve_sources.json` alongside the single-cell and multi-cell interference
+`results/data/curve_sources.json` alongside the single-cell and multi-cell interference
 records in `matlab/results/nr_uplink_phase2_{mmse_irc,interference}_2026-12-07_npeb`,
 and quantifies statistical sampling uncertainty on the campaign's log-linear
 10%-BLER crossing estimator without cluttering the waterfall or Pareto plots.

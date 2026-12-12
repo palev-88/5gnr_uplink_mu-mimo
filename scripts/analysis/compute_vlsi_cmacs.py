@@ -243,7 +243,7 @@ def detector_costs_per_tone(
 ) -> dict[str, float | str]:
     """Compute silicon-accurate leading + second-order CMACs, special ops, SRAM, and latency class.
 
-    Defaults match Stage C / Stage D campaign settings (`python/run_uplink_phase2_stageC.py`).
+    Defaults match Stage C / Stage D campaign settings (`scripts/campaigns/run_uplink_phase2_stageC.py`).
     Returns counts for ONE subcarrier across S_d data OFDM symbols, plus
     amortized per-data-RE counts.
     """
@@ -696,13 +696,13 @@ def npeb_learning_cost_per_bundle(M: int, U: int, n_iter: int = 10, n_taps: int 
 def build_vlsi_report_data() -> dict:
     """Compute the provisioned complexity of every detector and scenario.
 
-    Writes ``data/vlsi_complexity.json`` (setup, mean and worst-case
+    Writes ``results/data/vlsi_complexity.json`` (setup, mean and worst-case
     detection CMACs per data RE, SRAM working set, multi-cell covariance
     front-end costs, and derived 100 MHz FR1 throughput and latency estimates)
-    and ``data/tables/tab_vlsi_numeric.tex``. Asserts that Stage C knobs match.
+    and ``results/data/tables/tab_vlsi_numeric.tex``. Asserts that Stage C knobs match.
     """
     import sys as _sys
-    _sys.path.insert(0, str(ROOT / "python"))
+    _sys.path.insert(0, str(ROOT / "scripts" / "campaigns"))
     import run_uplink_phase2_stageC as _sc
     assert _sc.GUARD_KNOBS == {
         "kbest_list": 32, "flexcore_paths": 128,

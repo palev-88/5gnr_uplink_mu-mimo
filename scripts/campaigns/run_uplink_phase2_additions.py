@@ -21,9 +21,9 @@ Scope:
 
 Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2_additions.py run --plan
-    python -I python/run_uplink_phase2_additions.py run [--workers 2]
-    python -I python/run_uplink_phase2_additions.py summary
+    python -I scripts/campaigns/run_uplink_phase2_additions.py run --plan
+    python -I scripts/campaigns/run_uplink_phase2_additions.py run [--workers 2]
+    python -I scripts/campaigns/run_uplink_phase2_additions.py summary
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
@@ -48,7 +48,7 @@ import run_uplink_phase2_stageC as stage_c  # noqa: E402
 import run_uplink_phase2_stageD as stage_d  # noqa: E402
 
 ROOT = stage.ROOT
-EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
+EXE = stage.EXE
 OUT_ROOT = ROOT / "matlab" / "results" / "nr_uplink_phase2_additions_2026-11-26"
 SEED = stage_c.SEED
 SLOTS = stage_c.SLOTS
@@ -282,7 +282,7 @@ def collect_jobs() -> list[tuple[str, Path, list[str], tuple[str, int, int, int,
 def run(workers: int, plan: bool) -> None:
     """List the cases (``plan``) or run the pending ones with ``workers`` processes."""
     if not plan and not EXE.exists():
-        raise FileNotFoundError(f"Build opt_build_p7 binary first: {EXE}")
+        raise FileNotFoundError(f"Build the simulator first: {EXE}")
     jobs = collect_jobs()
     pending = [j for j in jobs if not j[1].exists()]
     print(f"Phase 2 Additions: {len(jobs)} total cases ({len(pending)} pending)", flush=True)

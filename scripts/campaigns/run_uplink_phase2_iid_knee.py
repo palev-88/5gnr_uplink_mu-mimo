@@ -16,9 +16,9 @@ build p7) and writes to a fresh directory:
 
 Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2_iid_knee.py pilot [--workers 2]
-    python -I python/run_uplink_phase2_iid_knee.py main [--workers 2]
-    python -I python/run_uplink_phase2_iid_knee.py summary
+    python -I scripts/campaigns/run_uplink_phase2_iid_knee.py pilot [--workers 2]
+    python -I scripts/campaigns/run_uplink_phase2_iid_knee.py main [--workers 2]
+    python -I scripts/campaigns/run_uplink_phase2_iid_knee.py summary
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0

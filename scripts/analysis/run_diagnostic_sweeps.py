@@ -3,15 +3,14 @@
 Evaluates the correlation-induced breakdown of standard Massive-MIMO approximations
 (`CG-LMMSE`, `GS-LMMSE`, matrix-free `AMP`) vs. exact `LMMSE`, `EP`, per-tone
 `SVD-OAMP`, and `O(U^3) SUMIS` across paired `64 x 16` i.i.d. Rayleigh and 3GPP
-`CDL-C` planar-array channels. The published records were produced with
-`tmp/opt_build_p6/nr_uplink_sim.exe`; pass `--exe` (or set
-`NR_UPLINK_SIM_EXE`) to use another build, e.g. `build_zenodo/nr_uplink_sim.exe`.
+`CDL-C` planar-array channels. Pass `--exe` (or set
+`NR_UPLINK_SIM_EXE`) to choose the simulator; the default is `build_release/`.
 
 A cached record is reused only when it parses and matches the requested slots,
 SNR, array size and detector list; otherwise the point is rerun. Each record is
 written to a temporary name and renamed when the simulator succeeds.
 
-Outputs deterministic JSON records into `data/diagnostic_sweeps/`
+Outputs deterministic JSON records into `results/data/diagnostic_sweeps/`
 without touching active background Stage D / Phase 2 Additions campaign directories.
 
 Copyright (c) 2026 Panos N. Alevizos
@@ -27,12 +26,16 @@ import concurrent.futures as futures
 import json
 import os
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 ZENODO = ROOT / "results"
 OUT_DIR = ZENODO / "data" / "diagnostic_sweeps"
-EXE = Path(os.environ.get("NR_UPLINK_SIM_EXE", ROOT / "tmp" / "opt_build_p6" / "nr_uplink_sim.exe"))
+sys.path.insert(0, str(ROOT / "scripts" / "campaigns"))
+import campaign_common  # noqa: E402
+
+EXE = campaign_common.default_sim_exe(ROOT)
 
 
 def cached(out_json: Path, *, slots: int, snr_db: int, antennas: int, users: int, methods: list[str]) -> bool:

@@ -49,9 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_uplink_mmse_irc_study as irc  # noqa: E402
 
 ROOT = irc.ROOT
-DEFAULT_EXE = ROOT / "tmp" / "build_complex_shrink_2026-12-11" / "nr_uplink_sim.exe"
-# 12 Dec: restores `n >= 2 * users` in `clamp_hermitian_psd_auto` (M = 2U, i.e. 16x8 only).
-PSD_FIX_EXE = ROOT / "tmp" / "build_psd_fix_2026-12-12" / "nr_uplink_sim.exe"
+DEFAULT_EXE = irc.DEFAULT_EXE
 REF = irc.OUT_INTF
 OUT = irc.RESULTS / "nr_uplink_complex_shrinkage_2026-12-11_npeb"
 PSD_FIX = OUT / "psd_fix_2026-12-12"
@@ -274,7 +272,7 @@ def main() -> None:
         run_jobs(dd_detector_jobs(args.exe, args.threads), args.workers)
         phase_summary()
     elif args.phase == "psd_fix":
-        exe = PSD_FIX_EXE if args.exe == DEFAULT_EXE else args.exe
+        exe = args.exe
         run_jobs(psd_fix_jobs(exe, args.threads), args.workers)
         phase_summary()
     else:

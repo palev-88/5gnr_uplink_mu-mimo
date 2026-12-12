@@ -6,7 +6,7 @@
 
 // Dump the native NR PUSCH transmit-side constants and geometry as JSON for
 // an independent comparison against the 3GPP specification text
-// (python/nr_spec_conformance.py). Nothing here is evaluated; the Python
+// (scripts/campaigns/nr_spec_conformance.py). Nothing here is evaluated; the Python
 // reference re-derives every value from TS 38.211/38.212/38.214.
 //
 // Usage: nr_uplink_spec_dump <output.json>

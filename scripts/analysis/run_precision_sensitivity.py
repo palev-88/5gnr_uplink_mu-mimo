@@ -38,6 +38,7 @@ import json
 import math
 from pathlib import Path
 import subprocess
+import sys
 
 import numpy as np
 
@@ -45,7 +46,10 @@ ROOT = Path(__file__).resolve().parents[2]
 ZENODO = ROOT / "results"
 DATA_DIR = ZENODO / "data"
 TAB_DIR = DATA_DIR / "tables"
-DEFAULT_EXE = ROOT / "tmp" / "build_mmse_irc_2026-12-07" / "nr_uplink_sim.exe"
+sys.path.insert(0, str(ROOT / "scripts" / "campaigns"))
+import campaign_common  # noqa: E402
+
+DEFAULT_EXE = campaign_common.default_sim_exe(ROOT)
 OUT_ROOT = ROOT / "matlab" / "results" / "nr_uplink_precision_check_2026-12-11_npeb"
 
 PRECISION_MODES = ("fp64", "fp32", "fp16_mixed", "bf16", "fp16_pure")

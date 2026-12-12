@@ -1,0 +1,426 @@
+{
+ "scope": "Host wall time of nr_uplink_sim on the calibration machine, one process per detector, 6 slots, 0 dB received SNR, DM-RS CSI, CDL-C, NMS decoder. Not a hardware cost model.",
+ "calibration_run": "matlab/results/nr_uplink_cost_calibration_2026-11-22/run_20261122_142934",
+ "created": "2026-11-22T14:31:39",
+ "components": {
+  "LMMSE": {
+   "coefficients": [
+    7.170300376929467,
+    0.0,
+    0.0,
+    8.3674171640434e-05,
+    9.289194869068793e-05,
+    3.404477679787553e-06,
+    2.5926088394640026e-05
+   ],
+   "envelope": 1.323782344403751,
+   "fit_ratio_min": 0.8328412121404929,
+   "fit_ratio_max": 1.323782344403751,
+   "points": 14
+  },
+  "memory_LMMSE": {
+   "coefficients": [
+    8.24626642038802,
+    0.0,
+    1.5649699697960608e-05
+   ],
+   "envelope": 1.7421286277756487,
+   "fit_ratio_min": 0.7955547036368498,
+   "fit_ratio_max": 1.7421286277756487,
+   "points": 14
+  },
+  "EP": {
+   "coefficients": [
+    8.020580758130327,
+    3.0836961774908994e-06,
+    0.0,
+    0.0,
+    0.0,
+    4.270238379326716e-06,
+    7.124461611039953e-05,
+    1.1269618990653442e-05
+   ],
+   "envelope": 1.336468764629257,
+   "fit_ratio_min": 0.9012458776826262,
+   "fit_ratio_max": 1.336468764629257,
+   "points": 14
+  },
+  "memory_EP": {
+   "coefficients": [
+    8.30649218962719,
+    0.0,
+    1.5808667227159623e-05
+   ],
+   "envelope": 1.726372492210409,
+   "fit_ratio_min": 0.7974450164596967,
+   "fit_ratio_max": 1.726372492210409,
+   "points": 14
+  },
+  "SUMIS": {
+   "coefficients": [
+    4.706545987232105,
+    5.059639017736044e-07,
+    0.0,
+    0.0,
+    0.0,
+    5.236910027842808e-06,
+    0.0,
+    0.0005018331532348469,
+    0.00010571275025316422
+   ],
+   "envelope": 1.2395207618036181,
+   "fit_ratio_min": 0.8548625175088832,
+   "fit_ratio_max": 1.2395207618036181,
+   "points": 11
+  },
+  "memory_SUMIS": {
+   "coefficients": [
+    7.940425330743509,
+    0.0,
+    4.104735593851473e-05
+   ],
+   "envelope": 3.087051650203116,
+   "fit_ratio_min": 0.8347528695056894,
+   "fit_ratio_max": 3.087051650203116,
+   "points": 11
+  },
+  "LFSD": {
+   "coefficients": [
+    6.815666476588143,
+    3.3468726976490657e-06,
+    0.0,
+    0.0,
+    0.0,
+    6.73810956781617e-06,
+    0.0,
+    5.3912587832272206e-05,
+    6.542302475477581e-05
+   ],
+   "envelope": 1.2914360660851623,
+   "fit_ratio_min": 0.8645697217868782,
+   "fit_ratio_max": 1.2914360660851623,
+   "points": 15
+  },
+  "memory_LFSD": {
+   "coefficients": [
+    8.174742615434047,
+    0.0,
+    1.6400236024784954e-05
+   ],
+   "envelope": 1.7725488202992754,
+   "fit_ratio_min": 0.8073399062901875,
+   "fit_ratio_max": 1.7725488202992754,
+   "points": 15
+  },
+  "K-best": {
+   "coefficients": [
+    6.771768027431189,
+    3.1745156355442135e-06,
+    0.0,
+    0.0001689146794092205,
+    0.0,
+    3.572255023065312e-06,
+    6.460330587210708e-07,
+    0.0,
+    3.288333972238602e-05
+   ],
+   "envelope": 1.230997829487124,
+   "fit_ratio_min": 0.8789304170862445,
+   "fit_ratio_max": 1.230997829487124,
+   "points": 15
+  },
+  "memory_K-best": {
+   "coefficients": [
+    8.335186875355431,
+    0.0,
+    1.612639561320235e-05
+   ],
+   "envelope": 1.7529215603739194,
+   "fit_ratio_min": 0.8039986158048474,
+   "fit_ratio_max": 1.7529215603739194,
+   "points": 15
+  },
+  "FlexCore": {
+   "coefficients": [
+    4.507624410455986,
+    3.023606051482502e-06,
+    0.0,
+    0.00023980624502916898,
+    0.0,
+    0.0,
+    9.404191568698113e-07,
+    5.305123538182947e-06,
+    4.1327992773673897e-05
+   ],
+   "envelope": 1.3954381386037582,
+   "fit_ratio_min": 0.8356699980074385,
+   "fit_ratio_max": 1.3954381386037582,
+   "points": 15
+  },
+  "memory_FlexCore": {
+   "coefficients": [
+    8.357363467063559,
+    0.0,
+    1.61294321213527e-05
+   ],
+   "envelope": 1.73524713297466,
+   "fit_ratio_min": 0.8119649016246115,
+   "fit_ratio_max": 1.73524713297466,
+   "points": 15
+  },
+  "STS-SD": {
+   "coefficients": [
+    4.487606035901149,
+    3.006844061622823e-06,
+    0.0,
+    4.246882213215817e-05,
+    0.0,
+    1.8290040651553246e-05,
+    0.0,
+    2.9330305705387012e-05,
+    3.8805655448416664e-05
+   ],
+   "envelope": 1.6454445166795515,
+   "fit_ratio_min": 0.7260191758760486,
+   "fit_ratio_max": 1.6454445166795515,
+   "points": 15
+  },
+  "memory_STS-SD": {
+   "coefficients": [
+    8.187271502530779,
+    0.0,
+    1.6155509387323243e-05
+   ],
+   "envelope": 1.742775660892606,
+   "fit_ratio_min": 0.8083769895415543,
+   "fit_ratio_max": 1.742775660892606,
+   "points": 15
+  },
+  "Exact APP": {
+   "coefficients": [
+    9.476724647300596,
+    0.0,
+    0.0,
+    0.0,
+    8.303579032999998e-08,
+    2.0687042098967674e-06
+   ],
+   "envelope": 1.0825595964646704,
+   "fit_ratio_min": 0.9449254029268109,
+   "fit_ratio_max": 1.0825595964646704,
+   "points": 4
+  },
+  "memory_Exact APP": {
+   "coefficients": [
+    7.084338319310017,
+    0.0,
+    0.00015739851110434448
+   ],
+   "envelope": 1.100302387854597,
+   "fit_ratio_min": 0.8856092390049194,
+   "fit_ratio_max": 1.100302387854597,
+   "points": 4
+  }
+ },
+ "holdout": {
+  "LMMSE": {
+   "worst_measured_over_predicted": 1.3415128728183316,
+   "worst_configuration": [
+    4,
+    3,
+    4,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_LMMSE": {
+   "worst_measured_over_predicted": 1.1813971050754022,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "EP": {
+   "worst_measured_over_predicted": 1.360784620197839,
+   "worst_configuration": [
+    4,
+    3,
+    4,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_EP": {
+   "worst_measured_over_predicted": 1.1492201006094938,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "SUMIS": {
+   "worst_measured_over_predicted": 1.214157661199341,
+   "worst_configuration": [
+    4,
+    3,
+    4,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_SUMIS": {
+   "worst_measured_over_predicted": 1.2156638396290071,
+   "worst_configuration": [
+    64,
+    24,
+    4,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "LFSD": {
+   "worst_measured_over_predicted": 1.129415569898657,
+   "worst_configuration": [
+    256,
+    48,
+    4,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_LFSD": {
+   "worst_measured_over_predicted": 1.1756991158069763,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "K-best": {
+   "worst_measured_over_predicted": 1.1184689014825977,
+   "worst_configuration": [
+    16,
+    4,
+    6,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_K-best": {
+   "worst_measured_over_predicted": 1.1349320693191087,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "FlexCore": {
+   "worst_measured_over_predicted": 1.1616108397797573,
+   "worst_configuration": [
+    16,
+    4,
+    6,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_FlexCore": {
+   "worst_measured_over_predicted": 1.1475446290502764,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "STS-SD": {
+   "worst_measured_over_predicted": 1.0263781378200372,
+   "worst_configuration": [
+    16,
+    4,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "memory_STS-SD": {
+   "worst_measured_over_predicted": 1.1627352350207318,
+   "worst_configuration": [
+    64,
+    16,
+    8,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  },
+  "Exact APP": {
+   "worst_measured_over_predicted": 1.0,
+   "worst_configuration": null
+  },
+  "memory_Exact APP": {
+   "worst_measured_over_predicted": 1.0211106979574565,
+   "worst_configuration": [
+    4,
+    2,
+    6,
+    16,
+    128,
+    64,
+    3,
+    1
+   ]
+  }
+ }
+}

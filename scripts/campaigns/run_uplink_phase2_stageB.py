@@ -33,11 +33,11 @@ form). The max-log reference is the Stage C point itself (same slots). Build
 
 Usage (from the repository root)::
 
-    python -I python/run_uplink_phase2_stageB.py verify
-    python -I python/run_uplink_phase2_stageB.py run [--plan] [--workers 2] [--anchors ...]
-    python -I python/run_uplink_phase2_stageB.py summary
-    python -I python/run_uplink_phase2_stageB.py matrix [--plan] [--workers 2]
-    python -I python/run_uplink_phase2_stageB.py matrix-summary
+    python -I scripts/campaigns/run_uplink_phase2_stageB.py verify
+    python -I scripts/campaigns/run_uplink_phase2_stageB.py run [--plan] [--workers 2] [--anchors ...]
+    python -I scripts/campaigns/run_uplink_phase2_stageB.py summary
+    python -I scripts/campaigns/run_uplink_phase2_stageB.py matrix [--plan] [--workers 2]
+    python -I scripts/campaigns/run_uplink_phase2_stageB.py matrix-summary
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
@@ -57,7 +57,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_uplink_phase2 as stage  # noqa: E402
 
 ROOT = stage.ROOT
-EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
+EXE = stage.EXE
 STAGE_B = ROOT / "matlab" / "results" / "nr_uplink_phase2_stageB_2026-11-23"
 CSI = "estimated"
 LSE = ["--tree-llr", "logsumexp"]
@@ -184,7 +184,7 @@ def summary() -> None:
 
 
 # --- matrix extension ------------------------------------------------------------
-MATRIX_EXE = ROOT / "tmp" / "opt_build_p7" / "nr_uplink_sim.exe"
+MATRIX_EXE = stage.EXE
 MATRIX = STAGE_B / "matrix"
 MATRIX_RULES = {"lse": "logsumexp", "lut": "maxstar_lut"}
 MATRIX_DETECTORS = ("LFSD", "K-best", "FlexCore")

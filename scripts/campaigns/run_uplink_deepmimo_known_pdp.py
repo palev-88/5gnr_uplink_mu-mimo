@@ -11,7 +11,7 @@ Subset: `deepmimo_los` and `deepmimo_nlos`, `64x16` and `256x16`, 16-QAM,
 detectors LMMSE, EP, LFSD and FlexCore, 960 slots (20 passes over the 48
 held-out campus groups), SNR points within 2 dB of the zero-prior crossings.
 
-Usage: python -I python/run_uplink_deepmimo_known_pdp.py [--workers 2] [--threads 4] [--summary-only]
+Usage: python -I scripts/campaigns/run_uplink_deepmimo_known_pdp.py [--workers 2] [--threads 4] [--summary-only]
 
 Copyright (c) 2026 Panos N. Alevizos
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0

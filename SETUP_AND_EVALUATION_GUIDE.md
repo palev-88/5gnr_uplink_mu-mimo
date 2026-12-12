@@ -6,7 +6,7 @@ Complete from-scratch instructions for installing the toolchain, compiling the s
 > 1. **Compiled C++17 engine (`nr_uplink_sim`)** — simulates the 3GPP channel, DM-RS pilots, detectors, and QC-LDPC decoder. Build it once with the two CMake commands in Section 2, then invoke it directly or through the Python drivers.
 > 2. **Python drivers and analysis scripts (`scripts/campaigns/`, `scripts/analysis/`)** — orchestrate parameter sweeps, parse JSON/CSV records, compute VLSI and statistical summaries, and generate publication figures and tables.
 
-> **Directory layout note:** When preparing a standalone release directory, place `native/`, `scripts/campaigns/`, and `` (or their merged contents) under one project root `<PROJECT_ROOT>`. All commands below are run from `<PROJECT_ROOT>` and use explicit `--exe` paths where supported so they work identically in the development repository and in any newly created final release directory.
+> **Directory layout note:** All commands below are run from the repository root (`<PROJECT_ROOT>`).
 
 ---
 
@@ -30,7 +30,7 @@ The simulator and campaign suite are **100% standalone C++17 + Python** (no MATL
 
 | Component | Minimum Version | Purpose |
 | :--- | :--- | :--- |
-| **C++17 Compiler** | GCC $\ge 12$ (MinGW-w64 on Windows), Clang $\ge 15$, or MSVC 2022 | Compiles `nr_uplink_sim` and all 9 unit-test targets (AVX2/FMA SIMD supported on x86-64) |
+| **C++17 Compiler** | GCC $\ge 12$ (MinGW-w64 on Windows), Clang $\ge 15$, or MSVC 2022 | Compiles `nr_uplink_sim` and all verification tests (AVX2/FMA SIMD supported on x86-64) |
 | **CMake** | $\ge 3.16$ | Configures out-of-source C++17 builds |
 | **Python** | $\ge 3.10$ | Runs campaign drivers, VLSI cost accounting, bootstrap CIs, and figure/table builders |
 | **Python Packages** | `numpy`, `scipy`, `matplotlib` | Numerical aggregation, Spearman/bootstrap statistics, and vector PDF/PNG plotting |
@@ -129,7 +129,7 @@ along with all supporting libraries (`nr_mimo`, `nr_mimo_simulation`, `nr_uplink
 ctest --test-dir build_release --output-on-failure
 ```
 
-Expected output: **`100% tests passed, 0 tests failed out of 9`** (covering `native_mimo`, `native_mimo_advanced`, `native_dmrs_pilots`, `coded_cdl_paired_slot`, `native_nr_uplink`, `native_polar`, `native_primitives`, `native_eca`, and `native_q16`, in ~3–5 seconds).
+Expected output: **`100% tests passed, 0 tests failed out of 5`** (`native_mimo`, `native_mimo_advanced`, `native_dmrs_pilots`, `native_cdl`, and `coded_cdl_paired_slot`, in ~5–10 seconds).
 
 Check CLI help to verify the binary runs cleanly:
 ```powershell
@@ -371,7 +371,9 @@ python -I scripts/analysis/run_diagnostic_sweeps.py `
 
 All elaborated Python campaign drivers are **resumable and atomic**: each completed SNR point writes to a temporary file and renames on completion, so interrupted runs resume cleanly without recomputing finished JSONs.
 
-> **Executable path convention:** Several campaign orchestrators default to historical build directories under `tmp/` (e.g., `tmp/opt_build_npeb/`, `tmp/build_kappa_2026-12-12/`). Either pass `--exe build_release/nr_uplink_sim.exe` (supported by `run_uplink_channel_condition.py`, `run_uplink_complex_shrinkage_study.py`, `run_precision_sensitivity.py`, and `run_diagnostic_sweeps.py`) or copy/build `build_release/` into the expected path noted in the table below.
+> **Executable path convention:** All drivers look for the simulator in `build_release/`, then `build_zenodo/`, then `build/`. Set the `NR_UPLINK_SIM_EXE` environment variable to use another binary; `run_uplink_mmse_irc_study.py`, `run_uplink_channel_condition.py`, `run_uplink_complex_shrinkage_study.py`, `run_precision_sensitivity.py`, and `run_diagnostic_sweeps.py` also accept `--exe`.
+
+> **Data not in this repository:** The raw campaign records (`matlab/results/`) and the DeepMIMO ray bank (`path_bank.bin`) are not included. DeepMIMO runs need the ray bank. The channel-conditioning audit, the paired shrinkage study, and the builders in Section 5 read campaign records, so run the corresponding campaigns first.
 
 ### 4.1 Campaign Driver Inventory
 
@@ -391,7 +393,7 @@ Keep `--workers * --threads <= physical_cores` (e.g., `--workers 2 --threads 4` 
 
 1. **Zero-prior single-cell campaigns (full or stage-by-stage):**
    ```powershell
-   # Full zero-prior campaign (expects binary in tmp/opt_build_npeb/nr_uplink_sim.exe)
+   # Full zero-prior campaign (the DeepMIMO stage needs the ray bank)
    python -I scripts/campaigns/run_uplink_full_npeb.py --workers 2 --threads 4
 
    # Or run a single stage only (e.g., phase1 diagnostics, stage-a, stage-b, stage-c, stage-d, additions, deepmimo):

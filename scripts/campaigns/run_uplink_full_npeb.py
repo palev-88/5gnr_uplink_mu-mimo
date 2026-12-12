@@ -411,7 +411,7 @@ def run_phase1b_and_diagnostics(workers: int, threads: int, start_ts: float) -> 
 # 3..7. CONFIGURE AND RUN STAGES A, C, D, B, AND ADDITIONS
 # =============================================================================
 def configure_phase2_modules(threads: int) -> None:
-    """Point all Phase 2 campaign modules at `opt_build_npeb`, `nonparametric_eb`,
+    """Point all Phase 2 campaign modules at the default simulator build, `nonparametric_eb`,
     `--threads`, and the preserved `*_2026-11-29_npeb` result directories."""
     stage_a_mod.EXE = EXE
     stage_a_mod.STAGE_A = STAGE_A_NPEB
