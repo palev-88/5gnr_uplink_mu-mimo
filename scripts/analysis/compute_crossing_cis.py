@@ -229,6 +229,13 @@ def main() -> None:
     """Evaluate and save bootstrap 95% confidence intervals across all campaign curves."""
     curve_sources = json.loads((DATA_DIR / "curve_sources.json").read_text(encoding="utf-8"))
     base_folders = {entry["folder"] for entry in curve_sources}
+    needed = sorted(base_folders | {
+        str((RESULTS_DIR / name).relative_to(ROOT)).replace("\\", "/")
+        for name in ("nr_uplink_phase2_mmse_irc_2026-12-07_npeb", "nr_uplink_phase2_interference_2026-12-07_npeb")})
+    missing = [folder for folder in needed if not (ROOT / folder).exists()]
+    if missing:
+        raise SystemExit("Raw campaign records are missing, so the published confidence intervals were left unchanged:\n  "
+                         + "\n  ".join(missing))
     slot_counts = load_slot_counts_by_record(base_folders)
 
     extra_irc, slots_irc = load_extra_campaign_curves(RESULTS_DIR / "nr_uplink_phase2_mmse_irc_2026-12-07_npeb")

@@ -589,7 +589,8 @@ def main() -> None:
     if not args.exe.exists():
         raise FileNotFoundError(f"Simulator executable not found: {args.exe}")
     if not RAY_BANK.exists():
-        raise FileNotFoundError(f"DeepMIMO ray bank not found: {RAY_BANK}")
+        print(f"WARNING: DeepMIMO rows skipped, ray bank not found: {RAY_BANK}", flush=True)
+        SINGLE_CELL_SPECS[:] = [spec for spec in SINGLE_CELL_SPECS if not spec[0].startswith("deepmimo_")]
 
     t0 = time.perf_counter()
     run_campaign_a(args.exe, args.workers, args.threads)

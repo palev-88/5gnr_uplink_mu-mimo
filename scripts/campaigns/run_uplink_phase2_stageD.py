@@ -1,6 +1,6 @@
 """Phase 2 Stage D runner: channel robustness on CDL-A and CDL-D (middle loads).
 
-Scope (docs/NR_UPLINK_PHASE2_PLAN.md, Stage D):
+Scope (Stage D):
 
 - Question: how sensitive is the detector ranking to rich NLOS scattering
   (CDL-A, 23 clusters, 100 ns delay spread) and strong Ricean LOS (CDL-D,

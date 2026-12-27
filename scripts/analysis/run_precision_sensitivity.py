@@ -104,7 +104,7 @@ REGIMES = (
         "mcs_cycle": "4,6,9",
         "target_mcs": 6,
         "fsd_levels": 2,
-        "snrs_db": [8, 10, 12, 16, 18, 20, 22, 26, 30],
+        "snrs_db": [8, 10, 12, 14, 16, 18, 20, 22, 26, 30],
         "high_snr_db": 30,
         "record_users_fp64": False,
     },
@@ -244,7 +244,7 @@ def analyze_paired_slot_correlation(regime_dir: Path, target_mcs: int, snrs_db: 
     n_boot = 5_000
     # Pre-pack `fail_matrix[det_idx, snr_idx, slot_idx]`
     snrs_sorted = sorted(snrs_db)
-    det_list = list(DETECTORS)
+    det_list = ["SVD-OAMP" if d == "OAMP" else d for d in DETECTORS]
     k_mcs = float(next(iter(per_slot.values()))[slot_ids[0]][1])
     mat = np.zeros((len(det_list), len(snrs_sorted), n_slots), dtype=np.float64)
     for d_i, det in enumerate(det_list):

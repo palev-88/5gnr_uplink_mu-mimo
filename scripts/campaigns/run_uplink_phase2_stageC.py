@@ -1,6 +1,6 @@
 """Phase 2 Stage C runner: the (M, U, modulation, channel) regime matrix.
 
-Matrix (docs/NR_UPLINK_PHASE2_PLAN.md, agreed 22 Nov 2026):
+Matrix (agreed 22 Nov 2026):
 
 - M = 4, 16, 64, 256 (M = 1024 is decided later from the trend; ``--max-m``),
   loads 2,3,4 / 4,8,16 / 8,16,24 / 12,24,48 (and 24,48,64 at M = 1024).

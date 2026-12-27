@@ -1,7 +1,7 @@
 """Phase 2 runner for the NR uplink detector study: Stage A (algorithm knobs).
 
 Stage A asks what each detector buys per unit of complexity, and at which
-knob setting it should run in the regime matrix (docs/NR_UPLINK_PHASE2_PLAN.md).
+knob setting it should run in the regime matrix.
 Outputs are the 10% PER required SNR per MCS class for every knob variant,
 paired over identical slots, and the evaluations per RE.
 

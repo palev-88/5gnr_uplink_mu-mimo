@@ -1,6 +1,6 @@
 """Phase 2 Stage B runner: max-log against exact log-sum-exp tree LLRs.
 
-Question (docs/NR_UPLINK_PHASE2_PLAN.md, Stage B): do the tree detectors
+Question (Stage B): do the tree detectors
 lose at low code rate because of the max-log LLR rule or because of the
 search? Stage B reruns LFSD, K-best and FlexCore with ``--tree-llr
 logsumexp``: the same search and visited leaf list, but the exact

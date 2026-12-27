@@ -126,6 +126,11 @@ TERCILE_ROWS = [
 ]
 
 
+def times(size: str) -> str:
+    """LaTeX form of an ``MxU`` array size (kept out of f-strings for Python < 3.12)."""
+    return size.replace('x', r' \times ')
+
+
 def primary_folders(entry: dict) -> list:
     return [(f, v) for f, v in sorted(entry["folders"].items()) if f.startswith(PRIMARY)]
 
@@ -148,7 +153,7 @@ def condition_table(summary: dict) -> None:
             k = cells.get((key, size))
             row.append("--" if k is None else
                        rf"${k['median']:.1f}$\,{{\scriptsize $[{k['p10']:.0f}, {k['p90']:.0f}]$}}")
-        lines.append(rf"${size.replace('x', r' \times ')}$ & " + " & ".join(row) + r" \\")
+        lines.append(rf"${times(size)}$ & " + " & ".join(row) + r" \\")
     lines += [r"\bottomrule", r"\end{tabular}"]
     (TABLES / "tab_channel_condition.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -183,7 +188,7 @@ def tercile_table(summary: dict) -> None:
         # MCS at which the most rows reach 10% BLER; ties prefer 16-QAM MCS 13, then higher rate.
         mcs = max(by_mcs_arms, key=lambda m: (reached(m), m == TERCILE_MCS, int(m)))
         columns.append((channel, size, mcs, by_mcs_arms[mcs], entry["kappa_db_tercile_edges"]))
-    head = " & ".join(rf"\begin{{tabular}}[c]{{@{{}}c@{{}}}}{PLAIN[c]}\\${s.replace('x', r' \times ')}$, MCS~{m}"
+    head = " & ".join(rf"\begin{{tabular}}[c]{{@{{}}c@{{}}}}{PLAIN[c]}\\${times(s)}$, MCS~{m}"
                       r"\end{tabular}"
                       for c, s, m, _, _ in columns)
     lines = [r"\begin{tabular}{@{}l" + "c" * len(columns) + "@{}}", r"\toprule",
@@ -211,10 +216,11 @@ def tercile_table(summary: dict) -> None:
 
 
 def stored_crossings() -> dict:
-    """{(channel, M, U, mcs): {detector: 10%-BLER dB or None}} from the campaigns' crossing files.
+    """{(channel, M, U, qm, mcs): {detector: 10%-BLER dB or None}} from the crossing files.
 
     These are the report's published thresholds (pilot and main points combined). Stage C/D
     and the i.i.d. knee take precedence over the slot-paired additions re-runs of a detector.
+    The key needs `qm`: 64-QAM and 256-QAM (MCS tables 1 and 2) share the indices 20 and 23.
     """
     table = defaultdict(dict)
     for path, default_channel in CROSSING_FILES:
@@ -223,7 +229,8 @@ def stored_crossings() -> dict:
             for key, value in record.items():
                 if key.startswith("mcs") and key.endswith("_db") and key[3:-3].isdigit():
                     mcs = int(key[3:-3])
-                    table[(channel, record["M"], record["U"], mcs)].setdefault(record["detector"], value)
+                    table[(channel, record["M"], record["U"], record["qm"], mcs)].setdefault(
+                        record["detector"], value)
     return table
 
 
@@ -231,7 +238,7 @@ def regime_points(summary: dict) -> list:
     """(channel, median kappa dB, {family: penalty dB, or None when no member reaches 10%})."""
     kappa = {(s["channel"], s["M"], s["U"]): s["kappa_db"]["median"] for s in summary["scenarios"]}
     points = []
-    for (channel, antennas, users, _), crossings in sorted(stored_crossings().items()):
+    for (channel, antennas, users, *_), crossings in sorted(stored_crossings().items()):
         reached = [x for d, x in crossings.items() if x is not None and d != "Exact APP"]
         if not reached or (channel, antennas, users) not in kappa:
             continue
@@ -314,7 +321,7 @@ def quintile_figure(summary: dict) -> list:
             ax.semilogy(x, [max(b, 2e-4) for b in bler], color=colour, linestyle=line, marker=marker,
                         markersize=3.6, linewidth=1.0, label=plain_label(label))
         ax.axhline(0.1, color="#adb5bd", linewidth=0.6, linestyle=":")
-        ax.set_title(f"{PLAIN[channel]} ${size.replace('x', r' \times ')}$, MCS {mcs}, {snr} dB", fontsize=8.6)
+        ax.set_title(f"{PLAIN[channel]} ${times(size)}$, MCS {mcs}, {snr} dB", fontsize=8.6)
         ax.set_xlabel(r"quintile median $\kappa$ [dB]")
         ax.grid(True, which="both", linestyle="-", linewidth=0.4, color="#e2e6ea")
         ax.set_ylim(1.5e-4, 1.2)

@@ -1556,7 +1556,7 @@ def build_vlsi_pareto(audit: dict) -> None:
             axes[0, 1], "16x8", ("cdl_c", 16, 8, 4), 13,
             r"(b) Moderate CDL-C $16 \times 8$, 16-QAM (MCS 13)",
             [300, 600, 1500, 3000, 6000, 10000],
-            {"LMMSE": (6, -11), "CG-LMMSE (T=8)": (6, 3), "SVD-OAMP": (-56, -10),
+            {"LMMSE": (6, -11), "CG-LMMSE (T=8)": (6, 3), "SVD-OAMP": (7, 3),
              "EP": (-22, -11), "K-best": (-40, -11), "FlexCore": (-24, -14), "LFSD": (-16, 7), "SUMIS": (6, 3)},
         ),
         (
@@ -1571,7 +1571,8 @@ def build_vlsi_pareto(audit: dict) -> None:
             r"(d) Massive CDL-C $256 \times 24$, 64-QAM (MCS 20)",
             [15000, 25000, 40000, 70000, 140000],
             {"LMMSE": (7, -10), "CG-LMMSE (T=8)": (-30, 7), "STS-SD": (7, 3),
-             "SVD-OAMP": (-54, -12), "EP": (-18, -13), "FlexCore": (-24, 7), "SUMIS": (-18, 8)},
+             "SVD-OAMP": (-54, -12), "EP": (-18, -13), "FlexCore": (-24, 7), "SUMIS": (-18, 8),
+             "K-best": (8, -4), "LFSD": (7, 2)},
         ),
     ]
     for ax, vkey, ctuple, mcs, title, xticks, offsets in panels:
@@ -1644,8 +1645,8 @@ def build_regime_pareto_atlas(audit: dict) -> None:
         ax_a.step([p[0] for p in front_ch], [p[1] for p in front_ch], where="post",
                   color=col, linestyle=ls, lw=1.6, label=clbl, zorder=4)
     for ch_key, det_key, off in [("cdl_d", "LMMSE", (8, 5)), ("cdl_d", "SVD-OAMP", (8, 4)),
-                                 ("cdl_d", "EP", (8, 4)), ("cdl_d", "K-best", (8, 2)),
-                                 ("cdl_d", "FlexCore", (-52, 8)), ("cdl_d", "LFSD", (-24, 9))]:
+                                 ("cdl_d", "EP", (8, 4)), ("cdl_d", "K-best", (-40, -3)),
+                                 ("cdl_d", "FlexCore", (-16, 9)), ("cdl_d", "LFSD", (0, 9))]:
         if (ch_key, det_key) in rel_by_ch_det:
             ax_a.annotate(det_key, rel_by_ch_det[(ch_key, det_key)], textcoords="offset points",
                           xytext=off, fontsize=8.9, fontweight="bold", color="#222222")
@@ -1742,8 +1743,8 @@ def build_regime_pareto_atlas(audit: dict) -> None:
             axes2[1], "256x48", ("cdl_c", 256, 48, 4), 16,
             r"(b) High User Count: CDL-C $256\times 48$, 16-QAM (MCS 16)",
             [70000, 120000, 220000, 400000],
-            {"LMMSE": (8, -11), "STS-SD": (-52, -4), "SVD-OAMP": (-62, -12), "FlexCore": (-32, 8),
-             "K-best": (8, 4), "EP": (-24, -13), "LFSD": (-34, 7)},
+            {"LMMSE": (8, -11), "STS-SD": (8, 3), "SVD-OAMP": (8, 2), "FlexCore": (-32, 8),
+             "K-best": (-44, -4), "EP": (-24, -13), "LFSD": (-34, 7)},
         ),
         (
             axes2[2], "16x16_q2", ("cdl_c", 16, 16, 2), 6,

@@ -453,62 +453,87 @@ def configure_phase2_modules(threads: int) -> None:
             add_mod.ITERATIVE_ANCHORS.append(extra_uma)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--workers", type=int, default=4)
-    parser.add_argument("--threads", type=int, default=4)
-    args = parser.parse_args()
-
-    if not EXE.exists():
-        raise FileNotFoundError(f"Expected binary not found: {EXE}")
-    if not RAY_BANK.exists():
-        raise FileNotFoundError(f"Expected DeepMIMO ray bank not found: {RAY_BANK}")
-
-    start_ts = time.perf_counter()
-    configure_phase2_modules(args.threads)
-
-    # Step 1: DeepMIMO LOS & NLOS ray-tracing benchmark
-    run_deepmimo_suite(args.workers, args.threads, start_ts)
-
-    # Step 2: Phase 1b + Diagnostic sweeps
-    run_phase1b_and_diagnostics(args.workers, args.threads, start_ts)
-
-    # Step 3: Stage A (copy unchanged 16x4 perfect records first)
+def run_stage_a(workers: int, threads: int, start_ts: float) -> None:
+    # Copy unchanged 16x4 perfect records first.
     log_status("Step 3/7: Stage A", "Running decoder (SPA/NMS/OMS) and knob anchor sweeps", start_ts)
     if (STAGE_A_OLD / "16x4").exists():
         for p in (STAGE_A_OLD / "16x4").iterdir():
             if p.name.startswith("perfect_"):
                 copy_if_missing(p, STAGE_A_NPEB / "16x4" / p.name)
-    stage_a_mod.stage_a(list(stage_a_mod.ANCHORS), args.workers, plan=False)
+    stage_a_mod.stage_a(list(stage_a_mod.ANCHORS), workers, plan=False)
     stage_a_mod.summary()
 
-    # Step 4: Stage C (full M = 4..256 regime matrix on CDL-C & UMa NLOS)
+
+def run_stage_c(workers: int, threads: int, start_ts: float) -> None:
     log_status("Step 4/7: Stage C", "Running full M=4..256 load x modulation matrix on CDL-C & UMa NLOS", start_ts)
-    stage_c_mod.run(256, stage_c_mod.CHANNELS, tuple(stage_c_mod.MODULATIONS), args.workers, plan=False)
+    stage_c_mod.run(256, stage_c_mod.CHANNELS, tuple(stage_c_mod.MODULATIONS), workers, plan=False)
     stage_c_mod.summary()
 
-    # Step 5: Stage D (CDL-A & CDL-D LOS middle loads)
+
+def run_stage_d(workers: int, threads: int, start_ts: float) -> None:
     log_status("Step 5/7: Stage D", "Running CDL-A and CDL-D LOS robustness sweeps", start_ts)
-    stage_d_mod.run(256, stage_d_mod.CHANNELS, stage_d_mod.MODULATIONS, args.workers, plan=False)
+    stage_d_mod.run(256, stage_d_mod.CHANNELS, stage_d_mod.MODULATIONS, workers, plan=False)
     stage_d_mod.summary()
 
-    # Step 6: Stage B (logsumexp + 8-entry max* LUT matrix)
+
+def run_stage_b(workers: int, threads: int, start_ts: float) -> None:
     log_status("Step 6/7: Stage B", "Running logsumexp and 8-entry max* LUT equivalence sweeps", start_ts)
-    stage_b_mod.run(list(stage_a_mod.ANCHORS), args.workers, plan=False)
+    stage_b_mod.run(list(stage_a_mod.ANCHORS), workers, plan=False)
     stage_b_mod.summary()
-    stage_b_mod.matrix(args.workers, plan=False)
+    stage_b_mod.matrix(workers, plan=False)
     stage_b_mod.matrix_summary()
 
-    # Step 7: Phase 2 Additions (copy unchanged iid controls first, then run paired selective jobs)
+
+def run_additions(workers: int, threads: int, start_ts: float) -> None:
+    # Copy unchanged iid controls first, then run paired selective jobs.
     log_status("Step 7/7: Additions", "Running CG/GS-LMMSE, SVD-OAMP, AMP, and large-U SUMIS", start_ts)
     if (ADD_OLD / "iid_control").exists():
         for p in (ADD_OLD / "iid_control").rglob("*"):
             if p.is_file():
                 copy_if_missing(p, ADD_NPEB / "iid_control" / p.relative_to(ADD_OLD / "iid_control"))
-    add_mod.run(args.workers, plan=False)
+    add_mod.run(workers, plan=False)
     add_mod.summary()
 
-    log_status("COMPLETE", "All 7 evaluation suites finished successfully!", start_ts)
+
+# Execution order of the full suite; keys are the `--only` names.
+STEPS = {
+    "deepmimo": run_deepmimo_suite,
+    "phase1": run_phase1b_and_diagnostics,
+    "stage-a": run_stage_a,
+    "stage-c": run_stage_c,
+    "stage-d": run_stage_d,
+    "stage-b": run_stage_b,
+    "additions": run_additions,
+}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--only", choices=list(STEPS),
+                        help="run one step (stage-b reads stage-a and stage-c records; additions reads stage-c and stage-d)")
+    args = parser.parse_args()
+
+    if not EXE.exists():
+        raise FileNotFoundError(f"Expected binary not found: {EXE}")
+    steps = [args.only] if args.only else list(STEPS)
+    if "deepmimo" in steps and not RAY_BANK.exists():
+        if args.only:
+            raise FileNotFoundError(f"The deepmimo step needs the external ray bank: {RAY_BANK}")
+        print(f"WARNING: DeepMIMO step skipped, ray bank not found: {RAY_BANK}", flush=True)
+        steps.remove("deepmimo")
+    missing = [str(p) for p in (PHASE1B_OLD, DIAG_OLD, STAGE_A_OLD, ADD_OLD) if not p.exists()]
+    if missing:
+        print("NOTE: perfect-CSI and iid controls are copied from the first-release records, not regenerated here; "
+              "they will be absent for: " + ", ".join(missing), flush=True)
+
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    start_ts = time.perf_counter()
+    configure_phase2_modules(args.threads)
+    for step in steps:
+        STEPS[step](args.workers, args.threads, start_ts)
+    log_status("COMPLETE", f"Finished: {', '.join(steps)}", start_ts)
 
 
 if __name__ == "__main__":
