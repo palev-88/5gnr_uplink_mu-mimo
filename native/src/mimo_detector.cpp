@@ -945,8 +945,8 @@ std::vector<double> group_app(const Matrix& gram, const std::vector<Complex>& ma
 //    updates stream sequentially at unit stride even on large BS arrays (M = 256+).
 //
 // 2. Wubben Single-Pass Sorted QR Decomposition (`SQRD`, `make_sorted_qr` in
-//    `mimo_advanced.cpp`, shared via `ToneShared::sqrd` for Method 9 `STS-SD`
-//    and Method 11 `FlexCore`):
+//    `mimo_advanced.cpp`, shared via `ToneShared::sqrd` for Method 9 `STS-SD`,
+//    Method 11 `FlexCore`, and the column order of Method 12 `K-best`):
 //    Pivots the remaining column of smallest residual Euclidean norm at step k
 //    during modified Gram-Schmidt orthogonalization, pushing the strongest-SNR
 //    streams toward the tree root (level U - 1) to maximize early radius pruning.
@@ -1506,11 +1506,14 @@ Detector::Detector(Method method, Matrix channel, double noise, Constellation qa
         }
     }
 
-    // 3. Dispatch per-tone preparation by detector family.
+    // 4. Dispatch per-tone preparation by detector family.
     const bool coil = uses_coil_tree(method);
     const bool discrete = uses_discrete_priors(method);
     const bool sic = method == Method::ordered_mmse_sic;
-    const bool advanced = is_advanced(method);
+    // Reduced-precision K-best uses the single-pass SQRD engine and quantized tree
+    // arithmetic of the other tree detectors (`kbest_reduced`), not the FP64 path below.
+    const bool reduced_kbest = method == Method::k_best && options.kbest_sqrd && !exact_fp64;
+    const bool advanced = is_advanced(method) || reduced_kbest;
     const bool qr_search = !discrete && !coil && method != Method::lmmse && !sic && !advanced;
     if (advanced) {
         // Delegate per-tone preprocessing for SUMIS (Method 8), STS-SD (Method 9),
@@ -1704,6 +1707,19 @@ Detector::Detector(Method method, Matrix channel, double noise, Constellation qa
         }
     }
     if (qr_search) {
+        // FP64 K-best in SQRD column order: only the order is taken from the shared
+        // factorization, so the Householder path below is the same in both modes. The
+        // second factorization costs host time only; its factors equal the SQRD factors
+        // up to rounding, and keeping it leaves the published records bit-exact.
+        if (method == Method::k_best && options.kbest_sqrd) {
+            kbest_layer_ = sorted_layer_order((shared && shared->sqrd) ? *shared->sqrd : *make_sorted_qr(channel_));
+            const Matrix natural = channel_;
+            for (std::size_t level = 0; level < natural.columns; ++level) {
+                for (std::size_t row = 0; row < natural.rows; ++row) {
+                    channel_(row, level) = natural(row, kbest_layer_[level]);
+                }
+            }
+        }
         // Orthogonalize H (or [H^T, sqrt(sigma^2) I_U]^T for DARE) via Householder QR.
         prepare_qr(channel_, method == Method::dare ? noise : 0.0, qr_vectors_, qr_upper_, prec);
         // Materialize explicit U x M projection matrix Q^H from the Householder
@@ -2344,6 +2360,15 @@ Detection Detector::process_shared(const std::vector<Complex>& received,
                 packed_upper_.data(), projected.data(), noise_variance_, options_.search_llr_clip,
                 method_ == Method::dare ? 2 : (options_.tree_llr ? 4 + options_.tree_llr : 3), options_.list_width, options_.dare_region,
                 result.llrs.data(), &result.distance_evaluations);
+        }
+    }
+    if (!kbest_layer_.empty()) {
+        // Return LLRs from tree-level order to transmitted UE order.
+        const std::vector<double> by_level = result.llrs;
+        const auto qm = static_cast<std::size_t>(constellation_.bits_per_symbol);
+        for (std::size_t level = 0; level < layers; ++level) {
+            std::copy_n(by_level.begin() + static_cast<std::ptrdiff_t>(level * qm), qm,
+                        result.llrs.begin() + static_cast<std::ptrdiff_t>(kbest_layer_[level] * qm));
         }
     }
     if (soft_input) {

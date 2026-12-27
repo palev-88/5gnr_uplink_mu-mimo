@@ -80,7 +80,9 @@
 ///   - *Method 11 (`Method::flexcore`, `mimo_advanced.cpp`):* Wubben SQRD +
 ///     analytical symbol-rank `erfc` priority queue & parallel prefix paths.
 ///   - *Method 12 (`Method::k_best`, `mimo_detector.cpp` + `mimo_study_kernels.hpp`):*
-///     Phase-rotated Householder QR + breadth-first top-$K$ max-heap selection +
+///     Phase-rotated Householder QR on SQRD-ordered columns (`fp64`) or the shared
+///     rounded SQRD engine (`kbest_reduced` in `mimo_advanced.cpp`, all reduced
+///     precisions) + breadth-first top-$K$ max-heap selection +
 ///     lazy 2-D PAM Young-tableau Schnorr-Euchner child enumeration (alongside
 ///     `dare` and budgeted `nkr` / `adaptive_nkr`).
 ///   - *Soft-List LLR Rules (`DetectorOptions::tree_llr`, `maxstar_lut.hpp`):*
@@ -204,7 +206,7 @@ Constellation nr_constellation(int bits_per_symbol);
 ///        and QR tree-search soft-output MIMO detectors.
 enum class Method {
     lmmse,                    ///< Method 1: Gram-domain unbiased Cholesky LMMSE + separable 1-D PAM max-log LLR.
-    k_best,                   ///< Method 12: Householder QR breadth-first K-best + Young-tableau early break.
+    k_best,                   ///< Method 12: Householder QR (SQRD order by default, optionally natural) breadth-first K-best + Young-tableau early break.
     nkr,                      ///< Budgeted depth-first NKR sphere search with $K=16$ K-best timeout fallback.
     adaptive_nkr,             ///< Budgeted NKR with closed-loop adaptive LLR radius clipping + K-best fallback.
     dare,                     ///< Tikhonov-regularized QR Decision-Aided Region Enumeration (DARE).
@@ -251,6 +253,9 @@ struct DetectorOptions {
     std::uint64_t candidate_limit = 65536;
     /// K-best (`Method::k_best`, $K \in [1, 64]$) and DARE ($K \in [1, 16]$) surviving path width per tree level.
     int list_width = 16;
+    /// K-best column order: true = Wubben SQRD order (strongest residual column at the tree root,
+    /// as in STS-SD and FlexCore), false = natural UE order (ordering ablation only).
+    bool kbest_sqrd = true;
     /// DARE decision-aided acceptance region threshold.
     double dare_region = 0.25;
     /// NKR / Adaptive NKR maximum partial Euclidean distance evaluations per RE before K-best fallback.
@@ -386,6 +391,7 @@ private:
     std::vector<double> hypothesis_energy_;       ///< Precomputed $\mathbf{s}_n^H \mathbf{G} \mathbf{s}_n$ table for `Exact APP`.
     std::vector<std::uint8_t> hypothesis_labels_; ///< Flattened `[n * U + u]` base-$|\mathcal{Q}|$ symbol labels.
     Method method_;                               ///< Active detection algorithm.
+    std::vector<std::size_t> kbest_layer_;        ///< SQRD order (`[k]` = UE index on tree level `k`); empty in natural order.
     Matrix channel_;                              ///< Subcarrier channel $\mathbf{H} \in \mathbb{C}^{M \times U}$.
     Matrix channel_hermitian_;                    ///< Cached $\mathbf{H}^H \in \mathbb{C}^{U \times M}$ (COIL only after setup).
     double noise_variance_;                       ///< Per-antenna complex noise variance $\sigma^2$.

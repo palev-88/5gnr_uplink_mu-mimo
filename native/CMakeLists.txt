@@ -1,3 +1,8 @@
+# Copyright (c) 2026 Panos N. Alevizos
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Licensed under the PolyForm Noncommercial License 1.0.0:
+# https://polyformproject.org/licenses/noncommercial/1.0.0
+
 cmake_minimum_required(VERSION 3.16)
 project(nr_uplink_mu_mimo LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
@@ -5,6 +10,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 enable_testing()
 
 option(NR_MIMO_NATIVE_SIMD "Enable host AVX2/FMA instructions for Release targets" OFF)
+find_package(Threads REQUIRED)
 option(NR_MIMO_FAST_COMPLEX "Enable -fcx-limited-range for Release targets" ON)
 set(NR_MIMO_BUILD_TAG "p7" CACHE STRING "Build provenance tag recorded in simulator JSON")
 
@@ -14,7 +20,7 @@ function(apply_release_flags target_name)
   else()
     target_compile_options(${target_name} PRIVATE -Wall -Wextra -Wpedantic $<$<CONFIG:Release>:-O3>
       $<$<AND:$<CONFIG:Release>,$<BOOL:${NR_MIMO_FAST_COMPLEX}>>:-fcx-limited-range>)
-    if(NR_MIMO_NATIVE_SIMD)
+    if(NR_MIMO_NATIVE_SIMD AND CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|AMD64|amd64|i[3-6]86)$")
       target_compile_options(${target_name} PRIVATE $<$<CONFIG:Release>:-mavx2 -mfma $<$<BOOL:${MINGW}>:-Wa,-muse-unaligned-vector-move>>)
     endif()
   endif()
@@ -46,6 +52,9 @@ apply_release_flags(nr_mimo_simulation)
 add_library(nr_uplink STATIC src/nr_uplink.cpp src/spatial_channel.cpp src/cdl_channel.cpp src/uma_channel.cpp)
 target_include_directories(nr_uplink PUBLIC include)
 target_link_libraries(nr_uplink PUBLIC nr_mimo_simulation)
+if(NOT MINGW)  # MinGW links winpthread statically below
+  target_link_libraries(nr_uplink PUBLIC Threads::Threads)
+endif()
 apply_release_flags(nr_uplink)
 
 # Primary uplink simulator & 3GPP specification dumper
@@ -79,6 +88,8 @@ target_link_libraries(nr_dmrs_pilot_checks PRIVATE nr_mimo)
 apply_mingw_static(nr_dmrs_pilot_checks)
 add_test(NAME native_dmrs_pilots COMMAND nr_dmrs_pilot_checks ${CMAKE_CURRENT_BINARY_DIR}/dmrs_pilot_validation.json)
 
+# Needs the DeepMIMO ray bank, which is not redistributed, so it is not a CTest case:
+#   nr_spatial_checks path_bank.bin record.json
 add_executable(nr_spatial_checks test/spatial_channel_checks.cpp)
 target_link_libraries(nr_spatial_checks PRIVATE nr_uplink)
 apply_mingw_static(nr_spatial_checks)

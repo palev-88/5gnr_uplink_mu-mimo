@@ -1,3 +1,8 @@
+// Copyright (c) 2026 Panos N. Alevizos
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Licensed under the PolyForm Noncommercial License 1.0.0:
+// https://polyformproject.org/licenses/noncommercial/1.0.0
+
 // Algebra and resource-mapping audit of CP-OFDM PUSCH DM-RS cover codes.
 // Source: TS 38.211 V19.1.0, 6.4.1.1.3 and Tables 6.4.1.1.3-1/-2/-5.
 // This checks pilot geometry, not Gold initialization, scheduling or a modem.

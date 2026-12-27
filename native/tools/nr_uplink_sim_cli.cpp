@@ -160,6 +160,8 @@ struct Options {
     std::string noise_control = "estimated";
     /// Pilot channel estimator token (`ls`, `iid_lmmse`, `ls_linear`, `frequency_lmmse`, `uniform_cp`, `cuphy_delay_sinc`, `nonparametric_eb`).
     std::string estimator = "iid_lmmse";
+    /// Give `frequency_lmmse` the exact generating CDL table instead of the pooled LOS/NLOS mixture (control experiment).
+    bool cdl_prior_exact = false;
     /// Spatial propagation model (`iid`, `upa_separated`, `upa_clustered`, `cdl_a`, `cdl_c`, `cdl_d`, `uma_nlos`, `deepmimo_los`, `deepmimo_nlos`).
     std::string channel = "iid";
     /// Binary spatial ray-bank file path for `deepmimo_los` / `deepmimo_nlos`.
@@ -171,7 +173,7 @@ struct Options {
     /// - `"tiled"`: separable UPA row/column local Taylor expansion ($\approx 10^{-15}$ relative error; synthetic CDL/UMa),
     /// - `"auto"`: selects `"tiled"` for synthetic CDL/UMa ray channels.
     std::string channel_backend = "direct";
-    /// Operating SNR normalization convention (Monograph Section 2.4):
+    /// Operating SNR normalization convention (Monograph Section 2):
     /// - `"average"`: nominal SNR is defined against unit ensemble-average path power
     ///   (standard link-level ensemble-average path-power convention; instantaneous slot fading fluctuates),
     /// - `"received"`: each UE's faded slot transfer tensor $H_u[f]$ is rescaled per slot to
@@ -433,7 +435,7 @@ IrcAliasSpec parse_irc_mode_token_base(const std::string& token) {
         return {true, IrcCovarianceSource::dmrs_residual, SpatialShrinkage::rblw, true};
     if (token == "oas_mse" || token == "MMSE-IRC (OAS+MSE)")
         return {true, IrcCovarianceSource::dmrs_residual, SpatialShrinkage::oas, true};
-    // 2. Data-domain spatial covariance & pilot-decontamination extensions (Monograph Section 3.4.3--3.4.4, Modes E1--E3):
+    // 2. Data-domain spatial covariance & pilot-decontamination extensions (Monograph Section 3.4.3, Modes E1--E3):
     //    - sigcov_oas[_mse]: PSD-projected R_yy - R_sig subtraction across T_d data REs per PRB (E1),
     //    - dd_oas[_mse]: two-pass posterior-variance-corrected soft decision-directed data residuals (E3),
     //    - subspace_oas[_mse]: slot-wide top-U eigenspace pilot decontamination + complementary noise covariance (E2).
@@ -577,15 +579,19 @@ Options parse_options(int argc, char** argv) {
                       << "  --ldpc-rule spa|nms|oms --min-sum-factor 0.75 --min-sum-offset 0.5 --decoder-early-stop\n"
                       << "  --calibration --row-trace rows.csv --search-clip 8\n"
                       << "  --sphere-node-budget 128 --fsd-full-levels 1 --flexcore-paths 64 --sumis-subspace 3 --kbest-list 16 --ep-iterations 6\n"
+                      << "  --kbest-ordering natural|sqrd (K-best column order; default sqrd, natural only for the ordering ablation)\n"
                       << "  --linear-iterations 3 (CG-LMMSE, GS-LMMSE) --oamp-iterations 6 (OAMP, AMP)\n"
                       << "  --tree-llr maxlog|logsumexp|maxstar_lut (LFSD, FlexCore, K-best; default maxlog)\n"
                       << "  --detector-precision fp64|fp32|fp16_mixed|bf16|fp16_pure (default fp64)\n"
                       << "  --channel-backend direct|tiled|auto (default direct)\n"
                       << "  --estimator frequency_lmmse|nonparametric_eb|cuphy_delay_sinc|uniform_cp|ls_linear\n"
+                      << "  --cdl-prior pooled|exact (profile given to frequency_lmmse on CDL; default pooled LOS/NLOS mixture)\n"
                       << "  --noise estimated|perfect|dmrs_residual|unused_dmrs|guard_interfered\n"
                       << "  --shrinkage-moments real|complex (default real; RBLW/OAS weight model)\n"
                       << "  --prewhiten none|diag_dmrs|unshrunk|rblw|oas|rblw_mse|oas_mse\n"
+                      << "              sigcov_oas[_mse]|dd_oas[_mse]|subspace_oas[_mse] (data-domain covariance)\n"
                       << "  --external-interferers 0 --interferer-power-db 0 (co-channel directional interferers)\n"
+                      << "  --interferer-pilot-mode random|coherent\n"
                       << "  --ue-power-db 0,-3,-6 --timing-offset-ns 0,100,250 (CDL)\n"
                       << "  --transport-only (omit the independent uncoded branch) --validate --normal-priority\n";
             std::exit(0);
@@ -710,6 +716,14 @@ Options parse_options(int argc, char** argv) {
             options.detector.precision = parse_precision(value);
         } else if (flag == "--kbest-list") {
             options.detector.list_width = integer_argument<int>(flag, value);
+        } else if (flag == "--kbest-ordering") {
+            if (value != "natural" && value != "sqrd")
+                throw std::invalid_argument("--kbest-ordering must be natural or sqrd");
+            options.detector.kbest_sqrd = value == "sqrd";
+        } else if (flag == "--cdl-prior") {
+            if (value != "pooled" && value != "exact")
+                throw std::invalid_argument("--cdl-prior must be pooled or exact");
+            options.cdl_prior_exact = value == "exact";
         } else if (flag == "--sumis-subspace") {
             options.detector.sumis_subspace = integer_argument<std::size_t>(flag, value);
         } else if (flag == "--tb-acceptance") {
@@ -796,6 +810,9 @@ Options parse_options(int argc, char** argv) {
         && (options.noise_control == "dmrs_residual" || options.estimator == "ls_linear"))
         throw std::invalid_argument("dmrs_residual noise and ls_linear need --dmrs-symbols 2");
     const bool rays = dataset || is_cdl(options.channel);
+    if (options.cdl_prior_exact && (options.estimator != "frequency_lmmse" || !is_cdl(options.channel)
+                                    || options.channel == "uma_nlos"))
+        throw std::invalid_argument("--cdl-prior exact needs --estimator frequency_lmmse on cdl_a, cdl_c or cdl_d");
     const bool selective_estimator = options.estimator == "frequency_lmmse" ||
                                      options.estimator == "nonparametric_eb" ||
                                      options.estimator == "cuphy_delay_sinc" ||
@@ -812,7 +829,7 @@ Options parse_options(int argc, char** argv) {
     // and must specify one non-negative excess-delay / relative-power entry per scheduled UE.
     for (const auto* values : {&options.power_db, &options.timing_ns})
         if (!values->empty() && (!is_cdl(options.channel) || values->size() != options.users))
-            throw std::invalid_argument("Power and timing offsets require one entry per CDU user in a CDL slot");
+            throw std::invalid_argument("Power and timing offsets require one entry per user in a CDL slot");
     for (double value : options.timing_ns)
         if (value < 0.0) throw std::invalid_argument("Timing offsets are excess delay from the aligned first arrival");
     // Enforce exact pairing between multipath ray channels and frequency-selective estimators,
@@ -848,7 +865,16 @@ Options parse_options(int argc, char** argv) {
         if (method == Method::coil_exact_pair && options.users != 2) {
             throw std::invalid_argument("Exact-pair COIL requires two users");
         }
+        if (method == Method::k_best && !options.detector.kbest_sqrd
+            && options.detector.precision != NumericPrecision::fp64) {
+            throw std::invalid_argument("Reduced-precision K-best is modeled in SQRD order only");
+        }
         // Exhaustive APP / Max-Log detectors enumerate 2^(Q_m * U) joint symbol vectors per RE; cap at 4,096.
+        if (options.detector.precision != NumericPrecision::fp64
+            && (method == Method::sumis || method == Method::cg_lmmse || method == Method::gs_lmmse
+                || method == Method::amp)) {
+            throw std::invalid_argument("--detector-precision is not modeled for SUMIS, CG-LMMSE, GS-LMMSE or AMP; use fp64");
+        }
         if ((method == Method::exact_app || method == Method::exhaustive_maxlog) && options.qm * options.users > 12) {
             throw std::invalid_argument("Exact APP exceeds the 4,096-hypothesis ceiling (Q^U)");
         }
@@ -1055,7 +1081,9 @@ SpatialRayBank draw_cdl_slot(const Options& options, std::size_t profile, std::u
     const bool uma = options.channel == "uma_nlos";
     auto bank = uma ? make_uma_nlos_bank(options.radio.carrier_hz, seed, options.users)
         : make_cdl_umi_bank(1, options.radio.carrier_hz, options.radio.delay_spread_seconds, seed, options.users,
-                            options.channel == "cdl_a" ? CdlNlosModel::a : CdlNlosModel::c);
+                            options.channel == "cdl_a" ? CdlNlosModel::a : CdlNlosModel::c,
+                            !options.cdl_prior_exact ? CdlDelayPrior::pooled
+                                : options.channel == "cdl_d" ? CdlDelayPrior::los : CdlDelayPrior::nlos);
     // Worst-case end-fire travel time across M half-wavelength antenna spacings:
     // (M - 1) * (lambda / 2) / c = (M - 1) / (2 * f_c).
     // Shortest normal-CP duration (non-0/7-half-subframe symbols, TS 38.211 Section 5.3.1):
@@ -1598,7 +1626,7 @@ void evaluate(const Options& options, const std::vector<CodeBank>& banks, std::v
                 // - `"random"` transmits uncoordinated unit-energy QPSK symbols, producing spatially
                 //   colored interference without biasing the pilot matched filter in expectation;
                 // - `"coherent"` transmits the scheduled Type-1 DM-RS columns `pilots(re, j % U)`,
-                //   creating subspace-aligned inter-cell pilot contamination (Monograph Section 3.4.4).
+                //   creating subspace-aligned inter-cell pilot contamination (Monograph Section 3.4.1).
                 const auto& pilots = pilot_cache[block % pilot_cache.size()];
                 std::vector<Matrix> interferer_channels;
                 const double interferer_power_linear = options.external_interferers > 0
@@ -2183,7 +2211,7 @@ void evaluate(const Options& options, const std::vector<CodeBank>& banks, std::v
                                 for (std::size_t u = 0; u < h.columns; ++u) hx += h(m, u) * raw_symbols(re, u);
                                 score += 2.0 * std::real(std::conj(hx) * raw_received(re, m)) - std::norm(hx);
                             }
-                            stats.joint_information_bits += 4.0 * options.users +
+                            stats.joint_information_bits += static_cast<double>(options.qm) * options.users +
                                 (score / detected_noise[re % detected_noise.size()] - detected.log_partition) / std::log(2.0);
                         }
                     }
@@ -2312,7 +2340,10 @@ void write_results(const Options& options, const std::vector<CodeBank>& banks, c
            << "\"specification_profile\":\"38.211/212/214 V19.1.0, configured subset\",\n"
            << "\"tb_acceptance\":\"" << (options.acceptance == TransportAcceptance::crc_only
                ? "crc_only" : "crc_and_parity") << "\",\n"
-           << "\"dmrs\":\"Enhanced type 1, symbols 2 and 3, two CDM groups without data, literal 3 dB boost\",\n"
+           << "\"dmrs\":\"Enhanced type 1, symbols "
+           << (options.allocation.dmrs_symbols == 8 ? "{2,3} plus three additional pairs"
+               : options.allocation.dmrs_symbols == 4 ? "{2,3} and {10,11}" : "2 and 3")
+           << ", two CDM groups without data, literal 3 dB boost\",\n"
            << "\"channel\":\"" << (options.validation && !rays ? "orthogonal deterministic" : options.channel) << "\",\n"
            << "\"csi\":\"" << options.csi << "\",\n\"noise_control\":\"" << options.noise_control << "\",\n"
            << "\"channel_estimator\":\"" << options.estimator << "\",\n"
@@ -2365,6 +2396,8 @@ void write_results(const Options& options, const std::vector<CodeBank>& banks, c
            << ",\n\"flexcore_paths\":" << options.detector.flexcore_paths
            << ",\n\"sumis_subspace\":" << options.detector.sumis_subspace
            << ",\n\"kbest_list\":" << options.detector.list_width
+           << ",\n\"cdl_prior\":\"" << (options.cdl_prior_exact ? "exact" : "pooled") << "\""
+           << ",\n\"kbest_ordering\":\"" << (options.detector.kbest_sqrd ? "sqrd" : "natural") << "\""
            << ",\n\"ep_iterations\":" << options.detector.ep_iterations
            << ",\n\"linear_iterations\":" << options.detector.linear_iterations
            << ",\n\"oamp_iterations\":" << options.detector.oamp_iterations
@@ -2423,7 +2456,7 @@ void write_results(const Options& options, const std::vector<CodeBank>& banks, c
         //    `samples = slots * N_RE` normalizes cumulative bit-metric cross-entropy loss to bits per complex data RE.
         if (options.measure_calibration) {
             const auto samples = options.slots * static_cast<double>(options.allocation.data_re());
-            output << ",\"raw_bit_metric_rate_s1_bits_per_re\":" << 4.0 * options.users - stats.bit_metric_loss / samples;
+            output << ",\"raw_bit_metric_rate_s1_bits_per_re\":" << static_cast<double>(options.qm) * options.users - stats.bit_metric_loss / samples;
             output << ",\"wrong_abs_llr_above_20\":" << stats.wrong_above_20
                    << ",\"wrong_abs_llr_at_least_50\":" << stats.wrong_at_least_50;
             if (selected_detector(stats.name) == Method::exact_app)

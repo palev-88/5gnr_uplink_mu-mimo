@@ -1,3 +1,8 @@
+// Copyright (c) 2026 Panos N. Alevizos
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Licensed under the PolyForm Noncommercial License 1.0.0:
+// https://polyformproject.org/licenses/noncommercial/1.0.0
+
 // Algebraic and geometry checks, not a link-performance campaign.
 #include "nr_mimo/nr_uplink.hpp"
 #include "nr_mimo/spatial_channel.hpp"

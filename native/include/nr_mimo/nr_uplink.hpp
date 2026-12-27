@@ -17,7 +17,7 @@
 ///   subcarrier spacing) without transform precoding, frequency hopping, UCI multiplexing,
 ///   or PT-RS. Each active single-layer UE transmits one CRC-protected transport block
 ///   across the $N_{\mathrm{RE}}$ data resource elements of the scheduled slot.
-/// - **Enhanced Type-1 DM-RS & Flat-Slot Baseline CSI (TS 38.211 Section 5.2.1 / Section 6.4.1.1; Monograph Section 3.1--3.2):**
+/// - **Enhanced Type-1 DM-RS & Flat-Slot Baseline CSI (TS 38.211 Section 5.2.1 / Section 6.4.1.1; Monograph Section 3.2):**
 ///   Length-31 Gold pseudo-random sequence generation (`gold_sequence`), orthogonal
 ///   comb-2 + length-2 TD-OCC + length-4 FD-OCC double-symbol DM-RS synthesis with
 ///   multi-pair Walsh extension up to 64 ports (`dmrs_pilots`), and pilot-only flat-slot
@@ -27,7 +27,7 @@
 ///   for $A \le 3824$ (`transport_block_size`), UL-SCH BG1/BG2 selection (`ldpc_base_graph`),
 ///   and RV0 rate-matched, bit-interleaved, RNTI-scrambled `CodeBank` construction
 ///   (`make_code_bank`, `make_user_bank`).
-/// - **Information-Theoretic Benchmark (Monograph Section 2.3):**
+/// - **Information-Theoretic Benchmark (Monograph Section 2):**
 ///   Perfect-CSIR Gaussian multiple-access channel sum capacity per complex data RE
 ///   (`gaussian_mac_bits_per_re`).
 ///

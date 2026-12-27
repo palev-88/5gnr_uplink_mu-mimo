@@ -470,7 +470,7 @@ double repeated_dmrs_noise(const Matrix& pilots, const Matrix& received) {
 /// uniform power-delay profile on `[0, support_s]`:
 ///   [R]_{i, j} = \int_0^{T} \frac{1}{T} e^{-j 2\pi (i-j)\Delta f \tau} d\tau
 ///              = e^{-j \pi (i-j)\Delta f T} \operatorname{sinc}(\pi (i-j)\Delta f T),
-/// used for the `uniform_cp` channel-estimator prior ablation (Monograph Section 8.7.1).
+/// used for the `uniform_cp` channel-estimator prior ablation (Monograph Section 8.8.1).
 Matrix uniform_delay_covariance(std::size_t tones, double spacing_hz, double support_s) {
     if (!tones || !(spacing_hz > 0.0) || !(support_s > 0.0)) {
         throw std::invalid_argument("Invalid uniform delay support");
@@ -1286,7 +1286,7 @@ FrequencyChannelEstimate estimate_nonparametric_eb_channel(
 // ============================================================================
 
 /// Fixed-regularizer delay-shifted sinc MMSE pilot channel estimator baseline
-/// (Monograph Section 3.4.2, Remark 3.1, and Section 8.8 single-cell ablation):
+/// (Monograph Section 3.4.2, Remark 3.1, and Section 8.9 single-cell ablation):
 ///   1. Runs a 2-symbol bundle-LS pass (`interpolate_dmrs_ls`) to obtain coarse
 ///      per-tone channel estimates across all `M * U` spatial links.
 ///   2. Computes lag-0 energy `r0` and lag-4 frequency autocorrelation `r1` to

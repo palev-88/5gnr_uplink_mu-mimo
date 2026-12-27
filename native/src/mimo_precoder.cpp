@@ -1,3 +1,8 @@
+// Copyright (c) 2026 Panos N. Alevizos
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Licensed under the PolyForm Noncommercial License 1.0.0:
+// https://polyformproject.org/licenses/noncommercial/1.0.0
+
 #include "nr_mimo/mimo_precoder.hpp"
 #include "nr_mimo/linalg.hpp"
 

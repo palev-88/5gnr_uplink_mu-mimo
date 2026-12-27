@@ -150,7 +150,7 @@ double umi_path_loss_db(double distance_2d, double carrier_hz, bool los) {
 ///   to diffuse rays, while the `CDL-D` specular LOS ray receives deterministic
 ///   propagation phase $-360^\circ \cdot \operatorname{rem}(d_{3\text{D}} f_c / c, 1)$.
 SpatialRayBank make_cdl_umi_bank(std::size_t groups, double carrier_hz, double ds, std::uint64_t seed,
-                                std::size_t users, CdlNlosModel nlos) {
+                                std::size_t users, CdlNlosModel nlos, CdlDelayPrior prior) {
     if (groups < 1 || groups > 256 || users < 1 || users > 64 || !(ds > 0) || ds > 1e-6)
         throw std::invalid_argument("Invalid CDL ensemble size or delay spread");
     SpatialRayBank bank;
@@ -162,14 +162,17 @@ SpatialRayBank make_cdl_umi_bank(std::size_t groups, double carrier_hz, double d
     // Build a non-oracle 50/50 mixture PDP prior over the declared LOS/NLOS CDL
     // tables for DM-RS frequency-domain LMMSE pilot covariance construction
     // (independent of realization phases, shadow fading, and UE drop positions).
+    // `CdlDelayPrior::los` / `nlos` keep only the table that generates the slot.
+    const double weight = prior == CdlDelayPrior::pooled ? .5 : 1.0;
     for (bool los : {true, false}) {
+        if (prior == (los ? CdlDelayPrior::nlos : CdlDelayPrior::los)) continue;
         const auto p = profile(los, nlos);
         double sum = 0;
         for (std::size_t cluster = 0; cluster < p.count; ++cluster) {
             sum += std::pow(10.0, p.powers[cluster] / 10);
         }
         for (std::size_t cluster = 0; cluster < p.count; ++cluster) {
-            bank.delay_prior.emplace_back(.5 * std::pow(10.0, p.powers[cluster] / 10) / sum,
+            bank.delay_prior.emplace_back(weight * std::pow(10.0, p.powers[cluster] / 10) / sum,
                                           p.delays[cluster] * ds);
         }
     }

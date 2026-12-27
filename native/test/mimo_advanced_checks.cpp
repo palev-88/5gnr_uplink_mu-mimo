@@ -1,3 +1,8 @@
+// Copyright (c) 2026 Panos N. Alevizos
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Licensed under the PolyForm Noncommercial License 1.0.0:
+// https://polyformproject.org/licenses/noncommercial/1.0.0
+
 // Exactness and budget checks for the non-iterative nonlinear detectors
 // (src/mimo_advanced.cpp). With their complexity limits removed, each one
 // must reproduce an exhaustive reference on the same RE:
@@ -101,6 +106,11 @@ int main() {
             full_k.list_width = 64;
             const auto app_q = Detector(Method::exact_app, h, noise, qpsk, wide).process(yq).llrs;
             const auto kbest_q = Detector(Method::k_best, h, noise, qpsk, full_k).process(yq).llrs;
+            DetectorOptions full_k_natural = full_k;
+            full_k_natural.kbest_sqrd = false;
+            expect(max_difference(Detector(Method::k_best, h, noise, qpsk, full_k_natural).process(yq).llrs, kbest_q)
+                       < 1e-9 * (1.0 + max_difference(kbest_q, std::vector<double>(kbest_q.size()))),
+                   "full-list K-best is independent of the column order, trial " + std::to_string(trial));
             const double scale_q = 1.0 + max_difference(app_q, std::vector<double>(app_q.size()));
             expect(max_difference(kbest_q, app_q) < 1e-9 * scale_q,
                    "full-list K-best log-sum-exp equals exact APP, trial " + std::to_string(trial));
@@ -658,6 +668,32 @@ int main() {
                            precision_name(pmode) + " emits Q5.3 INT8 grid LLRs on " + method_name(m));
                 }
             }
+        }
+    }
+
+    // Reduced-precision K-best is a separate search: at FP32 it must select the same list
+    // as the FP64 kernel for every constellation and LLR rule.
+    for (int bits : {2, 4, 6}) {
+        const auto alphabet = nr_constellation(bits);
+        std::uniform_int_distribution<int> pick(0, (1 << bits) - 1);
+        for (int trial = 0; trial < 60; ++trial) {
+            Matrix channel(8, 6);
+            for (Complex& value : channel.values) value = Complex{gauss(random), gauss(random)};
+            std::vector<Complex> received(8);
+            const double variance = 0.05;
+            for (std::size_t m = 0; m < 8; ++m) received[m] = std::sqrt(variance) * Complex{gauss(random), gauss(random)};
+            for (std::size_t u = 0; u < 6; ++u) {
+                const Complex sym = alphabet.symbols[pick(random)];
+                for (std::size_t m = 0; m < 8; ++m) received[m] += channel(m, u) * sym;
+            }
+            DetectorOptions option;
+            option.list_width = 32;
+            option.tree_llr = trial % 3;
+            const auto reference = Detector(Method::k_best, channel, variance, alphabet, option).process(received).llrs;
+            option.precision = NumericPrecision::fp32;
+            const auto rounded = Detector(Method::k_best, channel, variance, alphabet, option).process(received).llrs;
+            expect(max_difference(reference, rounded) < 1e-3,
+                   "FP32 K-best equals the FP64 search, " + std::to_string(bits) + " bits, trial " + std::to_string(trial));
         }
     }
 

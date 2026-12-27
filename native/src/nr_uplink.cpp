@@ -15,10 +15,10 @@
 ///   $\mu \in \{1, 2, 3\}$ for $30, 60, 120\text{ kHz}$ SCS) and even-PRB alignment
 ///   so every 8-subcarrier Type-1 FD-OCC bundle (spanning $2/3$ of a PRB, i.e.,
 ///   three bundles per 2 PRBs) aligns cleanly with the grant boundaries.
-/// - **Gaussian MAC Capacity Benchmark (Monograph Section 2.3):**
+/// - **Gaussian MAC Capacity Benchmark (Monograph Section 2):**
 ///   `gaussian_mac_bits_per_re` evaluates $\log_2 \det(I_U + \sigma^{-2} H^H H)$ via
 ///   Sylvester's determinant identity and a $U \times U$ Cholesky factorization.
-/// - **Enhanced Type-1 DM-RS & Flat LS CSI (TS 38.211 Section 5.2.1, Section 6.4.1.1; Monograph Section 3.1--3.2):**
+/// - **Enhanced Type-1 DM-RS & Flat LS CSI (TS 38.211 Section 5.2.1, Section 6.4.1.1; Monograph Section 3.2):**
 ///   `gold_sequence` generates the length-31 Gold sequence; `dmrs_pilots` synthesizes
 ///   up to 64 orthogonal ports using comb-2 CDM groups, length-2 time covers,
 ///   length-4 cyclic-shift frequency covers, and inter-pair Walsh covers with the
@@ -291,7 +291,7 @@ double gaussian_mac_bits_per_re(const Matrix& channel, double noise_variance) {
 
 /// @brief Synthesize the multi-port PUSCH DM-RS matrix $X_{\mathrm{p}} \in \mathbb{C}^{(S_{\mathrm{p}} F) \times U}$.
 ///
-/// ### Detailed Orthogonal Port Multiplexing Architecture (Monograph Section 3.1)
+/// ### Detailed Orthogonal Port Multiplexing Architecture (Monograph Section 3.2.1)
 /// Each double-symbol Type-1 DM-RS pair provides $16$ mutually orthogonal ports across every
 /// 8-subcarrier bundle ($4$ comb-2 pilot tones per CDM group $\times$ $2$ OFDM symbols):
 /// 1. **Gold Sequence Initialization (TS 38.211 Section 6.4.1.1.1):**

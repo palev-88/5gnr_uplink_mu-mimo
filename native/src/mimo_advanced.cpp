@@ -9,7 +9,7 @@
 ///        `LFSD`, `FlexCore`, `SUMIS`, `CG-LMMSE`, `GS-LMMSE`, `SVD-OAMP`, `AMP`).
 ///
 /// See `mimo_advanced.hpp` for algorithmic citations and
-/// `docs/NR_UPLINK_NONLINEAR_DETECTORS.md` for validation against `exact_app`
+/// `test/mimo_advanced_checks.cpp` for validation against `exact_app`
 /// and `exhaustive_maxlog`.
 ///
 /// ### Monograph Detector Taxonomy & Archived Phase-1 Baselines
@@ -1233,6 +1233,108 @@ void flexcore(const TreeModel& tree, const FlexcorePlan& plan,
 
     result.distance_evaluations = static_cast<std::uint32_t>(plan.positions.size() * layer_count);
     result.candidate_vectors = plan.positions.size();
+    result.llrs.assign(layer_count * bits_per_symbol, 0.0);
+    leaf_list.write_llrs(tree, bits_per_symbol, noise, clip, result.llrs);
+}
+
+// =============================================================================
+// 3b. Reduced-Precision Breadth-First K-Best (Guo & Nilsson 2006)
+// =============================================================================
+
+/// @brief Breadth-first `K-best` search whose tree arithmetic runs in `prec`.
+///
+/// The FP64 detector uses `mimo_search` (`mimo_study.cpp`). This version is used only
+/// for reduced precision, so that `K-best` is rounded exactly as `STS-SD`, `LFSD`, and
+/// `FlexCore` are: SQRD factors from `sorted_qr(channel, prec)`, and interference
+/// cancellation, child distances, and path metrics quantized after every operation.
+/// Each parent enumerates its children in ascending order on the 2-D PAM Young tableau
+/// and stops at the current `list_width`-th best metric; ties keep expansion order.
+void kbest_reduced(const TreeModel& tree, const std::vector<Complex>& projected_y,
+                   const Constellation& qam, double noise, double clip, std::size_t list_width,
+                   int llr_rule, Detection& result, NumericPrecision prec) {
+    struct Survivor {
+        std::vector<int> path;
+        double metric;
+    };
+    struct Candidate {
+        double metric;
+        std::size_t parent;
+        int label;
+    };
+    struct Cell {
+        double metric;
+        int col_rank;
+        int row_rank;
+    };
+    const std::size_t layer_count = tree.layers;
+    const int bits_per_symbol = qam.bits_per_symbol;
+    const int side = static_cast<int>(qam.axis_levels.size());
+
+    std::vector<Survivor> parents{{std::vector<int>(layer_count, 0), 0.0}};
+    std::vector<Candidate> children;
+    std::vector<double> best_metrics; // max-heap of the `list_width` smallest child metrics
+    std::vector<Cell> frontier;
+    std::uint32_t evaluations = 0;
+
+    for (std::size_t k = layer_count; k-- > 0;) {
+        const double r_kk = tree.upper[k * layer_count + k].real();
+        children.clear();
+        best_metrics.clear();
+        for (std::size_t p = 0; p < parents.size(); ++p) {
+            const Complex cancelled = cancel_upper_interference(tree, projected_y, parents[p].path, qam, k, prec);
+            const auto inphase = sort_pam_axis(cancelled.real(), r_kk, qam.axis_levels, prec);
+            const auto quadrature = sort_pam_axis(cancelled.imag(), r_kk, qam.axis_levels, prec);
+            const auto push_cell = [&](int col_rank, int row_rank) {
+                if (col_rank < side && row_rank < side) {
+                    const double step = quantize_core_scalar(
+                        inphase.squared_distance[col_rank] + quadrature.squared_distance[row_rank], prec);
+                    frontier.push_back({quantize_core_scalar(parents[p].metric + step, prec), col_rank, row_rank});
+                }
+            };
+            frontier.clear();
+            push_cell(0, 0);
+            while (!frontier.empty()) {
+                const auto best = std::min_element(frontier.begin(), frontier.end(),
+                    [](const Cell& a, const Cell& b) { return a.metric < b.metric; });
+                const Cell cell = *best;
+                frontier.erase(best);
+                ++evaluations;
+                if (best_metrics.size() == list_width) {
+                    if (cell.metric >= best_metrics.front()) {
+                        break;
+                    }
+                    std::pop_heap(best_metrics.begin(), best_metrics.end());
+                    best_metrics.pop_back();
+                }
+                best_metrics.push_back(cell.metric);
+                std::push_heap(best_metrics.begin(), best_metrics.end());
+                children.push_back({cell.metric, p, static_cast<int>(
+                    qam.axis_labels[inphase.pam_index[cell.col_rank] * side + quadrature.pam_index[cell.row_rank]])});
+                push_cell(cell.col_rank, cell.row_rank + 1);
+                if (cell.row_rank == 0) {
+                    push_cell(cell.col_rank + 1, 0);
+                }
+            }
+        }
+        std::stable_sort(children.begin(), children.end(),
+                         [](const Candidate& a, const Candidate& b) { return a.metric < b.metric; });
+        children.resize(std::min(children.size(), list_width));
+        std::vector<Survivor> survivors;
+        survivors.reserve(children.size());
+        for (const Candidate& child : children) {
+            survivors.push_back({parents[child.parent].path, child.metric});
+            survivors.back().path[k] = child.label;
+        }
+        parents = std::move(survivors);
+    }
+
+    ListMinima leaf_list;
+    leaf_list.reset(layer_count * bits_per_symbol, llr_rule, noise);
+    for (const Survivor& leaf : parents) {
+        leaf_list.record_leaf(leaf.path, leaf.metric, bits_per_symbol);
+    }
+    result.distance_evaluations = evaluations;
+    result.candidate_vectors = parents.size();
     result.llrs.assign(layer_count * bits_per_symbol, 0.0);
     leaf_list.write_llrs(tree, bits_per_symbol, noise, clip, result.llrs);
 }
@@ -2976,6 +3078,11 @@ std::shared_ptr<const TreeModel> make_sorted_qr(const Matrix& channel) {
     return std::make_shared<TreeModel>(sorted_qr(channel));
 }
 
+/// @brief Tree-level order of a sorted QR: entry `k` is the original UE index on level `k`.
+std::vector<std::size_t> sorted_layer_order(const TreeModel& tree) {
+    return tree.layer;
+}
+
 /// @brief Compute the orthonormal QR projection $\tilde{\mathbf{y}} = Q^H \mathbf{y} \in \mathbb{C}^U$.
 ///
 /// Traverses `tree.conjugate_q_trans` in layer-major contiguous rows of length $M$,
@@ -3052,6 +3159,13 @@ std::shared_ptr<const AdvancedPrep> prepare_advanced(
         prep->local_tree = fsd_ordered_qr(channel, options.fsd_full_levels,
                                           options.precision == NumericPrecision::fp64 ? precomputed_gram : nullptr,
                                           options.precision);
+        prep->tree = &prep->local_tree;
+    } else if (method == Method::k_best) {
+        // Reduced precision only; the FP64 detector does not use this module.
+        if (options.list_width < 1) {
+            throw std::invalid_argument("K-best list width must be positive");
+        }
+        prep->local_tree = sorted_qr(channel, options.precision);
         prep->tree = &prep->local_tree;
     } else if (method == Method::flexcore) {
         if (options.flexcore_paths < 1 || options.flexcore_paths > options.candidate_limit) {
@@ -3148,6 +3262,8 @@ void detect_advanced(Method method, const AdvancedPrep& prep, const std::vector<
         sts_sphere(*prep.tree, projected_y, qam, noise, clip, options.sphere_node_budget, result, options.precision);
     } else if (method == Method::lfsd) {
         lfsd(*prep.tree, projected_y, qam, noise, clip, options.fsd_full_levels, options.tree_llr, result, options.precision);
+    } else if (method == Method::k_best) {
+        kbest_reduced(*prep.tree, projected_y, qam, noise, clip, options.list_width, options.tree_llr, result, options.precision);
     } else {
         flexcore(*prep.tree, prep.flexcore, projected_y, qam, noise, clip, options.tree_llr, result, options.precision);
     }

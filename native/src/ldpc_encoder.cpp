@@ -22,7 +22,7 @@
 /// in the lower-block-triangular form:
 ///   $$H \begin{bmatrix} \mathbf{u} \\ \mathbf{p}_{\text{core}} \\ \mathbf{p}_{\text{ext}} \end{bmatrix}
 ///     = \begin{bmatrix}
-///         A   & B   & 0 \\
+///         A   & B   & 0 \\[0pt]
 ///         C_1 & C_2 & D_{\text{ext}}
 ///       \end{bmatrix}
 ///       \begin{bmatrix} \mathbf{u} \\ \mathbf{p}_{\text{core}} \\ \mathbf{p}_{\text{ext}} \end{bmatrix}

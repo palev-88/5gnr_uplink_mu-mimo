@@ -1,3 +1,8 @@
+# Copyright (c) 2026 Panos N. Alevizos
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Licensed under the PolyForm Noncommercial License 1.0.0:
+# https://polyformproject.org/licenses/noncommercial/1.0.0
+
 # Exercise the public CLI, including pilot mapping, detection, rate recovery,
 # ten decoder sweeps and transport decisions. Use fresh names on every retry.
 string(RANDOM LENGTH 12 suffix)

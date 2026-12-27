@@ -129,10 +129,13 @@ bool is_advanced(Method method);
 
 /// @brief Build a shared Sorted QR Decomposition (SQRD) tree model $H \Pi = Q R$ on one tone.
 ///
-/// Shared across `Method::sts_sphere`, `Method::flexcore`, and `Method::k_best`
+/// Shared across `Method::sts_sphere` and `Method::flexcore`
 /// via `ToneShared` when multiple tree detectors evaluate the same subcarrier,
 /// amortizing the $O(M U^2)$ modified Gram-Schmidt orthogonalization.
 std::shared_ptr<const TreeModel> make_sorted_qr(const Matrix& channel);
+
+/// @brief Tree-level order of a sorted QR: entry `k` is the original UE index on level `k`.
+std::vector<std::size_t> sorted_layer_order(const TreeModel& tree);
 
 /// @brief Project a received antenna vector $\mathbf{y} \in \mathbb{C}^M$ onto
 ///        the QR orthonormal basis $\tilde{\mathbf{y}} = Q^H \mathbf{y} \in \mathbb{C}^U$

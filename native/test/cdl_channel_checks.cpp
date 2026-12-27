@@ -1,3 +1,8 @@
+// Copyright (c) 2026 Panos N. Alevizos
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Licensed under the PolyForm Noncommercial License 1.0.0:
+// https://polyformproject.org/licenses/noncommercial/1.0.0
+
 // Validate the restricted static co-polarized CDL channel and its fast backend.
 #include "nr_mimo/cdl_channel.hpp"
 #include "nr_mimo/uma_channel.hpp"
@@ -85,6 +90,19 @@ int main(int argc,char** argv) {
                 const double spread = std::sqrt(t2 / p - (t / p) * (t / p));
                 require(std::abs(spread / 100e-9 - 1) < 1e-3, "CDL-A realized RMS delay spread differs");
             }
+            // The exact priors hold one normalized table each; the pooled prior is their equal mixture.
+            const auto pooled = bank.delay_prior;
+            const auto los = make_cdl_umi_bank(1, 3.5e9, 100e-9, 7, 4, CdlNlosModel::a, CdlDelayPrior::los).delay_prior;
+            const auto nlos = make_cdl_umi_bank(1, 3.5e9, 100e-9, 7, 4, CdlNlosModel::a, CdlDelayPrior::nlos).delay_prior;
+            require(nlos.size() == 23 && pooled.size() == los.size() + nlos.size(), "CDL prior table sizes differ");
+            double total = 0;
+            for (std::size_t i = 0; i < pooled.size(); ++i) {
+                const auto& exact = i < los.size() ? los[i] : nlos[i - los.size()];
+                require(exact.second == pooled[i].second && std::abs(exact.first - 2 * pooled[i].first) < 1e-15,
+                        "Pooled CDL prior is not the equal mixture of the exact priors");
+                total += exact.first;
+            }
+            require(std::abs(total - 2) < 1e-12, "Exact CDL priors are not normalized");
         }
         // UMa NLOS: reproducible drops, normalized prior, and population medians of
         // the realized DS and ASD near the TR 38.901 log-normal medians (fc clipped to 6 GHz).
