@@ -28,6 +28,9 @@ report/
 runs/
 matlab/results/
 
+# PNG previews written next to the published PDF figures
+results/figures/*.png
+
 # OS & editor files
 .DS_Store
 Thumbs.db

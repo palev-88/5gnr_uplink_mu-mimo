@@ -1,6 +1,6 @@
 # Setup, Build, and Evaluation Guide
 
-Complete from-scratch instructions for installing the toolchain, compiling the standalone C++17 5G NR uplink MU-MIMO simulator, running simple single-point or small-sweep experiments, executing the full multi-stage evaluation campaigns, and regenerating all figures, tables, VLSI cost models, and the 96-page PDF monograph.
+Complete from-scratch instructions for installing the toolchain, compiling the standalone C++17 5G NR uplink MU-MIMO simulator, running simple single-point or small-sweep experiments, executing the full multi-stage evaluation campaigns, and regenerating all figures, tables, VLSI cost models, and the PDF monograph (the report is released separately).
 
 > **Architecture overview:** The repository has two layers:
 > 1. **Compiled C++17 engine (`nr_uplink_sim`)** — simulates the 3GPP channel, DM-RS pilots, detectors, and QC-LDPC decoder. Build it once with the two CMake commands in Section 2, then invoke it directly or through the Python drivers.
@@ -361,8 +361,7 @@ foreach ($prec in "fp64", "fp32", "fp16_mixed", "bf16", "fp16_pure") {
 
 ```powershell
 python -I scripts/analysis/run_diagnostic_sweeps.py `
-  --exe build_release/nr_uplink_sim.exe `
-  --slots 120 --threads 4
+  --exe build_release/nr_uplink_sim.exe
 ```
 
 ---
@@ -373,19 +372,21 @@ All elaborated Python campaign drivers are **resumable and atomic**: each comple
 
 > **Executable path convention:** All drivers look for the simulator in `build_release/`, then `build_zenodo/`, then `build/`. Set the `NR_UPLINK_SIM_EXE` environment variable to use another binary; `run_uplink_mmse_irc_study.py`, `run_uplink_channel_condition.py`, `run_uplink_complex_shrinkage_study.py`, `run_precision_sensitivity.py`, and `run_diagnostic_sweeps.py` also accept `--exe`.
 
-> **Data not in this repository:** The raw campaign records (`matlab/results/`) and the DeepMIMO ray bank (`path_bank.bin`) are not included. DeepMIMO runs need the ray bank. The channel-conditioning audit, the paired shrinkage study, and the builders in Section 5 read campaign records, so run the corresponding campaigns first.
+> **Data not in this repository:** The raw campaign records (`matlab/results/`) and the DeepMIMO ray bank (`path_bank.bin`) are not included. DeepMIMO runs need the ray bank; without it the full suite, the MMSE-IRC study and the K-best ordering ablation skip their DeepMIMO rows with a warning. The full suite copies its perfect-CSI and i.i.d. controls from first-release records and notes when they are absent. The channel-conditioning audit, the paired shrinkage study, and the builders in Section 5 read campaign records, so run the corresponding campaigns first.
 
 ### 4.1 Campaign Driver Inventory
 
 | Study / Monograph Section | Driver Script | Output Folder | Typical Runtime (8-core CPU) |
 | :--- | :--- | :--- | :--- |
-| **Full Zero-Prior Single-Cell Suite** (Stages A–D, Additions, DeepMIMO, Phase 1; §§8.2–8.6, 8.8) | `scripts/campaigns/run_uplink_full_npeb.py` | `matlab/results/nr_uplink_phase2_*_2026-11-29_npeb/` | Multi-hour (run per stage with `--only`) |
-| **Multi-Cell Interference & Pilot Reuse** (Campaign B: `N1–N6`, `E1–E3`, PreW; §§8.9–8.10) | `scripts/campaigns/run_uplink_mmse_irc_study.py` | `matlab/results/nr_uplink_phase2_interference_2026-12-07_npeb/` | ~1–2 hours |
+| **Full Zero-Prior Single-Cell Suite** (Stages A–D, Additions, DeepMIMO, Phase 1; §§8.2–8.6, 8.8) | `scripts/campaigns/run_uplink_full_npeb.py` | `matlab/results/nr_uplink_phase2_*_2026-11-29_npeb/` | Multi-hour (run per step with `--only`) |
+| **Multi-Cell Interference & Pilot Reuse** (Campaign B: `N1–N6`, `E1–E3`, PreW; §8.10) | `scripts/campaigns/run_uplink_mmse_irc_study.py` | `matlab/results/nr_uplink_phase2_interference_2026-12-07_npeb/` | ~1–2 hours |
 | **Complex-Valued Shrinkage Weights** (Paired real vs. complex OAS/RBLW; §8.10.3) | `scripts/campaigns/run_uplink_complex_shrinkage_study.py` | `matlab/results/nr_uplink_complex_shrinkage_2026-12-11_npeb/` | ~1 hour |
 | **Channel Conditioning Audit** (39 scenarios $\kappa(\mathbf{H}^H\mathbf{H})$ + tercile/quintile join; §8.7) | `scripts/campaigns/run_uplink_channel_condition.py` | `matlab/results/nr_uplink_channel_condition_2026-12-12/` | ~5 min (`records`) + ~25 min (`summary`) |
 | **Reduced-Precision Silicon Sweep** (`FP64/FP32/FP16-SRAM+INT8/BF16/FP16-pure`; §7.5) | `scripts/analysis/run_precision_sensitivity.py` | `results/data/detector_precision_sensitivity.json` | ~15–25 min (`--slots 400`) |
-| **DeepMIMO Known-PDP Control** (Bounded paired control; §8.8.2) | `scripts/campaigns/run_uplink_deepmimo_known_pdp.py` | `matlab/results/nr_uplink_phase2_deepmimo_known_pdp_2026-12-03/` | ~20–30 min |
-| **First-Release Known-PDP Campaigns** (Paired reference for Table 23; §8.8.2) | `scripts/campaigns/run_uplink_phase2*.py` | `matlab/results/nr_uplink_phase2_*` | Multi-hour |
+| **DeepMIMO Known-PDP Control** (Bounded paired control; §8.8.2) | `scripts/campaigns/run_uplink_deepmimo_known_pdp.py` | `matlab/results/nr_uplink_phase2_deepmimo_2026-11-30_known_pdp/` | ~20–30 min |
+| **Exact CDL Delay-Prior Check** (zero prior vs. pooled vs. exact profile; §8.8.2) | `scripts/analysis/run_exact_cdl_prior_check.py` | `results/data/exact_cdl_prior_check.json` | ~1.5–2 hours |
+| **K-best Column-Order Ablation** (natural vs. SQRD order; §8.9.1) | `scripts/campaigns/run_uplink_kbest_ordering.py` | `results/data/kbest_ordering.json` | ~1 hour |
+| **First-Release Known-PDP Campaigns** (Paired reference for the estimator-loss table; §8.8.2) | `scripts/campaigns/run_uplink_phase2*.py` | `matlab/results/nr_uplink_phase2_*` | Multi-hour |
 
 ### 4.2 Running Individual Elaborated Campaigns
 
@@ -396,7 +397,7 @@ Keep `--workers * --threads <= physical_cores` (e.g., `--workers 2 --threads 4` 
    # Full zero-prior campaign (the DeepMIMO stage needs the ray bank)
    python -I scripts/campaigns/run_uplink_full_npeb.py --workers 2 --threads 4
 
-   # Or run a single stage only (e.g., phase1 diagnostics, stage-a, stage-b, stage-c, stage-d, additions, deepmimo):
+   # Or run one step: deepmimo, phase1, stage-a, stage-c, stage-d, stage-b (after a and c) or additions (after c and d):
    python -I scripts/campaigns/run_uplink_full_npeb.py --only phase1 --workers 2 --threads 4
    ```
 
@@ -441,7 +442,7 @@ python -I scripts/analysis/compute_vlsi_cmacs.py
 # 2. Core monograph figures (16 PDF+PNG) and tables (15 .tex), plus curve_sources.json & report_audit.json
 python -I scripts/analysis/build_zenodo_assets.py
 
-# 3. Parametric bootstrap 95% confidence intervals across all 453 bracketed crossings
+# 3. Parametric bootstrap 95% confidence intervals across all 457 bracketed crossings
 python -I scripts/analysis/compute_crossing_cis.py
 
 # 4. Reduced-precision sensitivity table (reuses cached JSONs automatically if present)
@@ -453,7 +454,13 @@ python -I scripts/analysis/build_complex_shrinkage_table.py
 # 6. Channel conditioning tables (tab_channel_condition.tex, tab_condition_terciles.tex) and figures
 python -I scripts/analysis/build_channel_condition_assets.py
 
-# 7. Compile the 96-page LaTeX monograph (3 passes resolve TOC, cross-references, and citations)
+# Optional: exact paired slot bootstrap (needs the Stage C/D per-UE records)
+python -I scripts/analysis/paired_slot_bootstrap.py
+
+# Optional: zero-prior vs. pooled vs. exact CDL delay profile (runs the simulator; finished points are reused)
+python -I scripts/analysis/run_exact_cdl_prior_check.py --workers 2 --threads 4
+
+# 7. Compile the LaTeX monograph (when `report/` is present) (3 passes resolve TOC, cross-references, and citations)
 Push-Location report
 pdflatex -interaction=nonstopmode -halt-on-error report.tex
 pdflatex -interaction=nonstopmode -halt-on-error report.tex
@@ -467,7 +474,7 @@ The compiled monograph is written to `report/report.pdf` (0 Overfull boxes, 0 wa
 
 ## 6. Complete Simulator CLI Reference
 
-Key options accepted by `nr_uplink_sim`:
+Key options accepted by `nr_uplink_sim`. The values shown for detector knobs, estimator and channel are the **study settings**, which the campaign drivers pass explicitly. The binary's own defaults differ for: `--kbest-list 16`, `--flexcore-paths 64`, `--fsd-full-levels 1`, `--sphere-node-budget 128`, `--ep-variance-floor 0`, `--estimator iid_lmmse`, `--channel iid`, `--snr-db -12`, `--methods LMMSE,EP,Reliability partition`. Run `nr_uplink_sim --help` for the full list.
 
 | Category | Flag | Values / Default | Description |
 | :--- | :--- | :--- | :--- |
@@ -483,12 +490,14 @@ Key options accepted by `nr_uplink_sim`:
 | | `--noise` | `estimated`, `perfect`, `unused_dmrs`, `guard_interfered`, `dmrs_residual` | Scalar noise variance source (use `unused_dmrs` or `guard_interfered` under in-band interference) |
 | **Interference & Pre-Whitening** | `--external-interferers`, `--interferer-power-db` | int (default `0`); float [dB] | Number $J$ and per-interferer power of co-channel directional interferers |
 | | `--interferer-pilot-mode` | `random\|coherent` | Uncoordinated collision (`random`) vs. reused Type-1 DM-RS ports (`coherent`) |
-| | `--prewhiten` | `none`, `diag_dmrs`, `unshrunk`, `rblw`, `oas`, `rblw_mse`, `oas_mse`, `dd_oas_mse` | Universal per-PRB Cholesky spatial pre-whitener ahead of all detectors |
+| | `--prewhiten` | `none`, `diag_dmrs`, `unshrunk`, `rblw`, `oas`, `rblw_mse`, `oas_mse`, `sigcov_oas[_mse]`, `dd_oas[_mse]`, `subspace_oas[_mse]` | Universal per-PRB Cholesky spatial pre-whitener ahead of all detectors |
 | | `--shrinkage-moments` | `real\|complex` (default `real`) | Real-Gaussian (Chen et al. 2010) vs. circularly symmetric complex Wishart RBLW/OAS weights |
 | **Detectors & Knobs** | `--methods` | Comma-separated list | Any subset of `LMMSE`, `CG-LMMSE`, `GS-LMMSE`, `MMSE-IRC (RBLW/OAS/OAS+MSE/DD-Data+MSE/...)`, `OAMP`, `AMP`, `EP`, `SUMIS`, `STS-SD`, `LFSD`, `FlexCore`, `K-best`, `Exact APP` |
 | | `--ep-iterations`, `--ep-variance-floor`, `--oamp-iterations`, `--linear-iterations` | `6`, `0.01`, `6`, `3` (or `8`) | Message-passing and Krylov/GS iteration budgets and cavity variance floor |
 | | `--kbest-list`, `--flexcore-paths`, `--fsd-full-levels`, `--sphere-node-budget`, `--search-clip`, `--tree-llr` | `32`, `128`, `2` (`1` for $\ge$64Q), `256`, `8`, `maxlog\|logsumexp\|maxstar_lut` | QR tree search widths, counter-hypothesis LLR clip, and soft-list marginalization rule |
-| | `--detector-precision` | `fp64\|fp32\|fp16_mixed\|bf16\|fp16_pure` | Emulated hardware numerical precision regime (Section 7.5) |
+| | `--kbest-ordering` | `natural\|sqrd` (default `sqrd`) | K-best column order; `sqrd` sorts columns as `STS-SD` and `FlexCore` do and is used in every campaign, `natural` serves the ordering ablation |
+| | `--cdl-prior` | `pooled\|exact` (default `pooled`) | Profile given to `frequency_lmmse` on CDL channels: equal LOS/NLOS mixture, or the exact generating table (control experiment) |
+| | `--detector-precision` | `fp64\|fp32\|fp16_mixed\|bf16\|fp16_pure` | Emulated hardware numerical precision regime (Section 7.5); reduced modes are rejected for `SUMIS`, `CG-/GS-LMMSE` and `AMP`, and for `K-best` with `--kbest-ordering natural` |
 | **LDPC Decoding** | `--ldpc-rule`, `--min-sum-factor`, `--min-sum-offset`, `--decoder-iterations`, `--decoder-early-stop`, `--tb-acceptance` | `nms`, `0.75`, `0.5`, `10`, flag, `crc_only\|crc_and_parity` | 3GPP TS 38.212 row-layered QC-LDPC decoder configuration |
 | **Execution & Logs** | `--slots`, `--first-block`, `--seed`, `--threads`, `--transport-only` | ints; flag | Monte Carlo length, sharding offset, SplitMix64 seed, worker threads, skip uncoded branch |
 | | `--output`, `--user-records`, `--records`, `--condition-records`, `--channel-only` | file paths; flag | Summary JSON, per-UE CSV, per-slot CSV, per-slot $\kappa(\mathbf{H}^H\mathbf{H})$ CSV, and channel-only mode |
