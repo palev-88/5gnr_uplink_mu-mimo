@@ -2363,6 +2363,16 @@
 "folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/iter_t3/cdl_c/16x16_q2",
 "detector": "OAMP",
 "mcs": 4,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 53,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/iter_t3/cdl_c/16x16_q2",
+"detector": "OAMP",
+"mcs": 4,
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
@@ -2613,6 +2623,16 @@
 "folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/iter_t3/cdl_c/16x16_q2",
 "detector": "OAMP",
 "mcs": 6,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 550,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/iter_t3/cdl_c/16x16_q2",
+"detector": "OAMP",
+"mcs": 6,
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
@@ -2857,6 +2877,16 @@
 "kind": "main",
 "file": "main_11dB.json",
 "failed": 3572,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/iter_t3/cdl_c/16x16_q2",
+"detector": "OAMP",
+"mcs": 9,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 3206,
 "blocks": 5000
 },
 {
@@ -12053,6 +12083,16 @@
 "folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/sumis_largeU/cdl_c/16x16_q2",
 "detector": "SUMIS",
 "mcs": 4,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 40,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/sumis_largeU/cdl_c/16x16_q2",
+"detector": "SUMIS",
+"mcs": 4,
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
@@ -12303,6 +12343,16 @@
 "folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/sumis_largeU/cdl_c/16x16_q2",
 "detector": "SUMIS",
 "mcs": 6,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 436,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/sumis_largeU/cdl_c/16x16_q2",
+"detector": "SUMIS",
+"mcs": 6,
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
@@ -12547,6 +12597,16 @@
 "kind": "main",
 "file": "main_11dB.json",
 "failed": 3073,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_additions_2026-11-29_npeb/sumis_largeU/cdl_c/16x16_q2",
+"detector": "SUMIS",
+"mcs": 9,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 2570,
 "blocks": 5000
 },
 {
@@ -18616,7 +18676,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 1120,
+"failed": 1131,
 "blocks": 1152
 },
 {
@@ -18626,7 +18686,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 1045,
+"failed": 1033,
 "blocks": 1152
 },
 {
@@ -18636,7 +18696,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 982,
+"failed": 864,
 "blocks": 1152
 },
 {
@@ -18646,7 +18706,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 869,
+"failed": 611,
 "blocks": 1152
 },
 {
@@ -18656,18 +18716,38 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 752,
+"failed": 256,
 "blocks": 1152
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
 "detector": "K-best",
 "mcs": 4,
+"snr_db": 10.0,
+"kind": "main",
+"file": "main_10dB.json",
+"failed": 712,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 548,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
 "snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 592,
-"blocks": 1152
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 418,
+"blocks": 5760
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
@@ -18676,7 +18756,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 2728,
+"failed": 319,
 "blocks": 5760
 },
 {
@@ -18686,7 +18766,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 2563,
+"failed": 264,
 "blocks": 5760
 },
 {
@@ -18696,7 +18776,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 2358,
+"failed": 206,
 "blocks": 5760
 },
 {
@@ -18706,7 +18786,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 2137,
+"failed": 171,
 "blocks": 5760
 },
 {
@@ -18716,7 +18796,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 1900,
+"failed": 141,
 "blocks": 5760
 },
 {
@@ -18726,7 +18806,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 1678,
+"failed": 112,
 "blocks": 5760
 },
 {
@@ -18736,7 +18816,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 1502,
+"failed": 98,
 "blocks": 5760
 },
 {
@@ -18746,7 +18826,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 1286,
+"failed": 88,
 "blocks": 5760
 },
 {
@@ -18756,7 +18836,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 1067,
+"failed": 82,
 "blocks": 5760
 },
 {
@@ -18766,7 +18846,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 859,
+"failed": 73,
 "blocks": 5760
 },
 {
@@ -18776,7 +18856,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 693,
+"failed": 60,
 "blocks": 5760
 },
 {
@@ -18786,7 +18866,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 569,
+"failed": 50,
 "blocks": 5760
 },
 {
@@ -18796,7 +18876,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 474,
+"failed": 36,
 "blocks": 5760
 },
 {
@@ -18806,7 +18886,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 392,
+"failed": 21,
 "blocks": 5760
 },
 {
@@ -18816,7 +18896,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 339,
+"failed": 19,
 "blocks": 5760
 },
 {
@@ -18826,7 +18906,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 278,
+"failed": 10,
 "blocks": 5760
 },
 {
@@ -18836,7 +18916,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 229,
+"failed": 5,
 "blocks": 5760
 },
 {
@@ -18846,7 +18926,7 @@
 "snr_db": 30.0,
 "kind": "main",
 "file": "main_30dB.json",
-"failed": 180,
+"failed": 1,
 "blocks": 5760
 },
 {
@@ -18856,7 +18936,7 @@
 "snr_db": 31.0,
 "kind": "main",
 "file": "main_31dB.json",
-"failed": 138,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -18866,7 +18946,7 @@
 "snr_db": 32.0,
 "kind": "main",
 "file": "main_32dB.json",
-"failed": 101,
+"failed": 1,
 "blocks": 5760
 },
 {
@@ -18876,7 +18956,7 @@
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 74,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -18886,7 +18966,7 @@
 "snr_db": 34.0,
 "kind": "main",
 "file": "main_34dB.json",
-"failed": 50,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -18896,7 +18976,7 @@
 "snr_db": 35.0,
 "kind": "main",
 "file": "mainx1_35dB.json",
-"failed": 32,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -18906,7 +18986,7 @@
 "snr_db": 36.0,
 "kind": "main",
 "file": "mainx2_36dB.json",
-"failed": 21,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -18956,7 +19036,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 953,
+"failed": 959,
 "blocks": 960
 },
 {
@@ -18966,7 +19046,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 898,
+"failed": 897,
 "blocks": 960
 },
 {
@@ -18976,7 +19056,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 848,
+"failed": 793,
 "blocks": 960
 },
 {
@@ -18986,7 +19066,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 800,
+"failed": 645,
 "blocks": 960
 },
 {
@@ -18996,18 +19076,38 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 726,
+"failed": 364,
 "blocks": 960
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
 "detector": "K-best",
 "mcs": 6,
+"snr_db": 10.0,
+"kind": "main",
+"file": "main_10dB.json",
+"failed": 1083,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 821,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
 "snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 619,
-"blocks": 960
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 615,
+"blocks": 4800
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
@@ -19016,7 +19116,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 2846,
+"failed": 476,
 "blocks": 4800
 },
 {
@@ -19026,7 +19126,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 2667,
+"failed": 363,
 "blocks": 4800
 },
 {
@@ -19036,7 +19136,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 2522,
+"failed": 287,
 "blocks": 4800
 },
 {
@@ -19046,7 +19146,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 2327,
+"failed": 239,
 "blocks": 4800
 },
 {
@@ -19056,7 +19156,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 2121,
+"failed": 207,
 "blocks": 4800
 },
 {
@@ -19066,7 +19166,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 1906,
+"failed": 171,
 "blocks": 4800
 },
 {
@@ -19076,7 +19176,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 1688,
+"failed": 142,
 "blocks": 4800
 },
 {
@@ -19086,7 +19186,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 1469,
+"failed": 125,
 "blocks": 4800
 },
 {
@@ -19096,116 +19196,6 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 1268,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 22.0,
-"kind": "main",
-"file": "main_22dB.json",
-"failed": 1091,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 23.0,
-"kind": "main",
-"file": "main_23dB.json",
-"failed": 946,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 24.0,
-"kind": "main",
-"file": "main_24dB.json",
-"failed": 782,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 25.0,
-"kind": "main",
-"file": "main_25dB.json",
-"failed": 655,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
-"failed": 537,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 27.0,
-"kind": "main",
-"file": "main_27dB.json",
-"failed": 455,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 28.0,
-"kind": "main",
-"file": "main_28dB.json",
-"failed": 366,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 29.0,
-"kind": "main",
-"file": "main_29dB.json",
-"failed": 280,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 30.0,
-"kind": "main",
-"file": "main_30dB.json",
-"failed": 206,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 31.0,
-"kind": "main",
-"file": "main_31dB.json",
-"failed": 135,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 32.0,
-"kind": "main",
-"file": "main_32dB.json",
 "failed": 112,
 "blocks": 4800
 },
@@ -19213,10 +19203,120 @@
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
 "detector": "K-best",
 "mcs": 6,
+"snr_db": 22.0,
+"kind": "main",
+"file": "main_22dB.json",
+"failed": 94,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 23.0,
+"kind": "main",
+"file": "main_23dB.json",
+"failed": 74,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 24.0,
+"kind": "main",
+"file": "main_24dB.json",
+"failed": 63,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 25.0,
+"kind": "main",
+"file": "main_25dB.json",
+"failed": 52,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 47,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 27.0,
+"kind": "main",
+"file": "main_27dB.json",
+"failed": 36,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 28.0,
+"kind": "main",
+"file": "main_28dB.json",
+"failed": 24,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 29.0,
+"kind": "main",
+"file": "main_29dB.json",
+"failed": 12,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 30.0,
+"kind": "main",
+"file": "main_30dB.json",
+"failed": 7,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 31.0,
+"kind": "main",
+"file": "main_31dB.json",
+"failed": 2,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 32.0,
+"kind": "main",
+"file": "main_32dB.json",
+"failed": 1,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 94,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -19226,7 +19326,7 @@
 "snr_db": 34.0,
 "kind": "main",
 "file": "main_34dB.json",
-"failed": 79,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -19236,7 +19336,7 @@
 "snr_db": 35.0,
 "kind": "main",
 "file": "mainx1_35dB.json",
-"failed": 59,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -19246,7 +19346,7 @@
 "snr_db": 36.0,
 "kind": "main",
 "file": "mainx2_36dB.json",
-"failed": 50,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -19306,7 +19406,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 945,
+"failed": 955,
 "blocks": 960
 },
 {
@@ -19316,7 +19416,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 916,
+"failed": 882,
 "blocks": 960
 },
 {
@@ -19326,7 +19426,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 872,
+"failed": 772,
 "blocks": 960
 },
 {
@@ -19336,18 +19436,38 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 831,
+"failed": 619,
 "blocks": 960
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
 "detector": "K-best",
 "mcs": 9,
+"snr_db": 10.0,
+"kind": "main",
+"file": "main_10dB.json",
+"failed": 2422,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 2012,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
 "snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 759,
-"blocks": 960
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 1666,
+"blocks": 4800
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/16x16_q2",
@@ -19356,7 +19476,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 3660,
+"failed": 1347,
 "blocks": 4800
 },
 {
@@ -19366,7 +19486,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 3589,
+"failed": 1141,
 "blocks": 4800
 },
 {
@@ -19376,7 +19496,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 3472,
+"failed": 979,
 "blocks": 4800
 },
 {
@@ -19386,7 +19506,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 3348,
+"failed": 827,
 "blocks": 4800
 },
 {
@@ -19396,7 +19516,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 3195,
+"failed": 703,
 "blocks": 4800
 },
 {
@@ -19406,7 +19526,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 3028,
+"failed": 598,
 "blocks": 4800
 },
 {
@@ -19416,7 +19536,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 2865,
+"failed": 510,
 "blocks": 4800
 },
 {
@@ -19426,7 +19546,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 2690,
+"failed": 439,
 "blocks": 4800
 },
 {
@@ -19436,7 +19556,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 2485,
+"failed": 382,
 "blocks": 4800
 },
 {
@@ -19446,7 +19566,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 2276,
+"failed": 339,
 "blocks": 4800
 },
 {
@@ -19456,7 +19576,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 2044,
+"failed": 302,
 "blocks": 4800
 },
 {
@@ -19466,7 +19586,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 1798,
+"failed": 266,
 "blocks": 4800
 },
 {
@@ -19476,7 +19596,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 1507,
+"failed": 242,
 "blocks": 4800
 },
 {
@@ -19486,7 +19606,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 1313,
+"failed": 208,
 "blocks": 4800
 },
 {
@@ -19496,7 +19616,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 1133,
+"failed": 189,
 "blocks": 4800
 },
 {
@@ -19506,7 +19626,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 989,
+"failed": 164,
 "blocks": 4800
 },
 {
@@ -19516,7 +19636,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 848,
+"failed": 145,
 "blocks": 4800
 },
 {
@@ -19526,7 +19646,7 @@
 "snr_db": 30.0,
 "kind": "main",
 "file": "main_30dB.json",
-"failed": 749,
+"failed": 115,
 "blocks": 4800
 },
 {
@@ -19536,7 +19656,7 @@
 "snr_db": 31.0,
 "kind": "main",
 "file": "main_31dB.json",
-"failed": 655,
+"failed": 94,
 "blocks": 4800
 },
 {
@@ -19546,7 +19666,7 @@
 "snr_db": 32.0,
 "kind": "main",
 "file": "main_32dB.json",
-"failed": 569,
+"failed": 75,
 "blocks": 4800
 },
 {
@@ -19556,7 +19676,7 @@
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 486,
+"failed": 68,
 "blocks": 4800
 },
 {
@@ -19566,7 +19686,7 @@
 "snr_db": 34.0,
 "kind": "main",
 "file": "main_34dB.json",
-"failed": 414,
+"failed": 56,
 "blocks": 4800
 },
 {
@@ -19576,7 +19696,7 @@
 "snr_db": 35.0,
 "kind": "main",
 "file": "mainx1_35dB.json",
-"failed": 365,
+"failed": 41,
 "blocks": 4800
 },
 {
@@ -19586,7 +19706,7 @@
 "snr_db": 36.0,
 "kind": "main",
 "file": "mainx2_36dB.json",
-"failed": 314,
+"failed": 34,
 "blocks": 4800
 },
 {
@@ -29166,7 +29286,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 831,
+"failed": 838,
 "blocks": 1152
 },
 {
@@ -29176,7 +29296,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 595,
+"failed": 588,
 "blocks": 1152
 },
 {
@@ -29186,7 +29306,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 399,
+"failed": 383,
 "blocks": 1152
 },
 {
@@ -29196,7 +29316,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1036,
+"failed": 935,
 "blocks": 5760
 },
 {
@@ -29206,7 +29326,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 836,
+"failed": 733,
 "blocks": 5760
 },
 {
@@ -29216,7 +29336,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 615,
+"failed": 537,
 "blocks": 5760
 },
 {
@@ -29226,7 +29346,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 458,
+"failed": 431,
 "blocks": 5760
 },
 {
@@ -29236,7 +29356,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 379,
+"failed": 357,
 "blocks": 5760
 },
 {
@@ -29246,7 +29366,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 349,
+"failed": 299,
 "blocks": 5760
 },
 {
@@ -29256,7 +29376,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 311,
+"failed": 211,
 "blocks": 5760
 },
 {
@@ -29266,7 +29386,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 234,
+"failed": 97,
 "blocks": 5760
 },
 {
@@ -29276,7 +29396,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 153,
+"failed": 66,
 "blocks": 5760
 },
 {
@@ -29286,7 +29406,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 113,
+"failed": 54,
 "blocks": 5760
 },
 {
@@ -29296,7 +29416,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 80,
+"failed": 38,
 "blocks": 5760
 },
 {
@@ -29306,7 +29426,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 64,
+"failed": 20,
 "blocks": 5760
 },
 {
@@ -29316,7 +29436,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 60,
+"failed": 20,
 "blocks": 5760
 },
 {
@@ -29326,7 +29446,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 53,
+"failed": 20,
 "blocks": 5760
 },
 {
@@ -29346,7 +29466,7 @@
 "snr_db": 24.0,
 "kind": "pilot",
 "file": "pilot_24dB.json",
-"failed": 3,
+"failed": 2,
 "blocks": 1152
 },
 {
@@ -29376,7 +29496,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 931,
+"failed": 939,
 "blocks": 960
 },
 {
@@ -29386,7 +29506,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 626,
+"failed": 628,
 "blocks": 960
 },
 {
@@ -29396,7 +29516,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 433,
+"failed": 421,
 "blocks": 960
 },
 {
@@ -29406,7 +29526,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1163,
+"failed": 1034,
 "blocks": 4800
 },
 {
@@ -29416,7 +29536,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 952,
+"failed": 891,
 "blocks": 4800
 },
 {
@@ -29426,7 +29546,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 782,
+"failed": 703,
 "blocks": 4800
 },
 {
@@ -29436,7 +29556,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 624,
+"failed": 560,
 "blocks": 4800
 },
 {
@@ -29446,7 +29566,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 492,
+"failed": 397,
 "blocks": 4800
 },
 {
@@ -29456,7 +29576,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 373,
+"failed": 252,
 "blocks": 4800
 },
 {
@@ -29466,7 +29586,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 273,
+"failed": 220,
 "blocks": 4800
 },
 {
@@ -29476,7 +29596,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 222,
+"failed": 195,
 "blocks": 4800
 },
 {
@@ -29486,7 +29606,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 189,
+"failed": 118,
 "blocks": 4800
 },
 {
@@ -29496,7 +29616,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 160,
+"failed": 100,
 "blocks": 4800
 },
 {
@@ -29506,7 +29626,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 157,
+"failed": 93,
 "blocks": 4800
 },
 {
@@ -29516,7 +29636,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 109,
+"failed": 70,
 "blocks": 4800
 },
 {
@@ -29526,7 +29646,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 82,
+"failed": 58,
 "blocks": 4800
 },
 {
@@ -29536,7 +29656,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 54,
+"failed": 46,
 "blocks": 4800
 },
 {
@@ -29546,7 +29666,7 @@
 "snr_db": 20.0,
 "kind": "pilot",
 "file": "pilot_20dB.json",
-"failed": 5,
+"failed": 6,
 "blocks": 960
 },
 {
@@ -29556,7 +29676,7 @@
 "snr_db": 24.0,
 "kind": "pilot",
 "file": "pilot_24dB.json",
-"failed": 0,
+"failed": 4,
 "blocks": 960
 },
 {
@@ -29566,7 +29686,7 @@
 "snr_db": 28.0,
 "kind": "pilot",
 "file": "pilot_28dB.json",
-"failed": 0,
+"failed": 4,
 "blocks": 960
 },
 {
@@ -29576,7 +29696,7 @@
 "snr_db": 32.0,
 "kind": "pilot",
 "file": "pilot_32dB.json",
-"failed": 0,
+"failed": 3,
 "blocks": 960
 },
 {
@@ -29596,7 +29716,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 786,
+"failed": 781,
 "blocks": 960
 },
 {
@@ -29606,7 +29726,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 582,
+"failed": 551,
 "blocks": 960
 },
 {
@@ -29616,7 +29736,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1877,
+"failed": 1777,
 "blocks": 4800
 },
 {
@@ -29626,7 +29746,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 1705,
+"failed": 1594,
 "blocks": 4800
 },
 {
@@ -29636,7 +29756,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 1473,
+"failed": 1264,
 "blocks": 4800
 },
 {
@@ -29646,7 +29766,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 1179,
+"failed": 1047,
 "blocks": 4800
 },
 {
@@ -29656,7 +29776,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 937,
+"failed": 820,
 "blocks": 4800
 },
 {
@@ -29666,7 +29786,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 729,
+"failed": 647,
 "blocks": 4800
 },
 {
@@ -29676,7 +29796,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 548,
+"failed": 453,
 "blocks": 4800
 },
 {
@@ -29686,7 +29806,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 408,
+"failed": 320,
 "blocks": 4800
 },
 {
@@ -29696,7 +29816,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 294,
+"failed": 262,
 "blocks": 4800
 },
 {
@@ -29706,7 +29826,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 250,
+"failed": 194,
 "blocks": 4800
 },
 {
@@ -29716,7 +29836,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 213,
+"failed": 138,
 "blocks": 4800
 },
 {
@@ -29726,7 +29846,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 171,
+"failed": 118,
 "blocks": 4800
 },
 {
@@ -29736,7 +29856,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 136,
+"failed": 104,
 "blocks": 4800
 },
 {
@@ -29746,7 +29866,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 110,
+"failed": 91,
 "blocks": 4800
 },
 {
@@ -29756,7 +29876,7 @@
 "snr_db": 20.0,
 "kind": "pilot",
 "file": "pilot_20dB.json",
-"failed": 16,
+"failed": 15,
 "blocks": 960
 },
 {
@@ -38156,7 +38276,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 994,
+"failed": 999,
 "blocks": 1152
 },
 {
@@ -38166,7 +38286,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 829,
+"failed": 807,
 "blocks": 1152
 },
 {
@@ -38176,7 +38296,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 685,
+"failed": 616,
 "blocks": 1152
 },
 {
@@ -38186,7 +38306,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 471,
+"failed": 371,
 "blocks": 1152
 },
 {
@@ -38196,7 +38316,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 1495,
+"failed": 891,
 "blocks": 5760
 },
 {
@@ -38206,7 +38326,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 1288,
+"failed": 699,
 "blocks": 5760
 },
 {
@@ -38216,7 +38336,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1020,
+"failed": 522,
 "blocks": 5760
 },
 {
@@ -38226,7 +38346,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 855,
+"failed": 377,
 "blocks": 5760
 },
 {
@@ -38236,7 +38356,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 698,
+"failed": 261,
 "blocks": 5760
 },
 {
@@ -38246,7 +38366,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 550,
+"failed": 184,
 "blocks": 5760
 },
 {
@@ -38256,7 +38376,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 475,
+"failed": 164,
 "blocks": 5760
 },
 {
@@ -38266,7 +38386,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 400,
+"failed": 143,
 "blocks": 5760
 },
 {
@@ -38276,7 +38396,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 354,
+"failed": 101,
 "blocks": 5760
 },
 {
@@ -38286,7 +38406,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 266,
+"failed": 59,
 "blocks": 5760
 },
 {
@@ -38296,7 +38416,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 230,
+"failed": 35,
 "blocks": 5760
 },
 {
@@ -38306,7 +38426,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 183,
+"failed": 35,
 "blocks": 5760
 },
 {
@@ -38316,7 +38436,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 147,
+"failed": 34,
 "blocks": 5760
 },
 {
@@ -38326,7 +38446,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 119,
+"failed": 32,
 "blocks": 5760
 },
 {
@@ -38336,7 +38456,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 98,
+"failed": 34,
 "blocks": 5760
 },
 {
@@ -38346,7 +38466,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 75,
+"failed": 34,
 "blocks": 5760
 },
 {
@@ -38356,7 +38476,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 57,
+"failed": 35,
 "blocks": 5760
 },
 {
@@ -38366,7 +38486,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 42,
+"failed": 33,
 "blocks": 5760
 },
 {
@@ -38376,7 +38496,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 22,
+"failed": 32,
 "blocks": 5760
 },
 {
@@ -38386,7 +38506,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 10,
+"failed": 31,
 "blocks": 5760
 },
 {
@@ -38396,7 +38516,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 6,
+"failed": 31,
 "blocks": 5760
 },
 {
@@ -38406,7 +38526,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 5,
+"failed": 31,
 "blocks": 5760
 },
 {
@@ -38416,7 +38536,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 7,
+"failed": 31,
 "blocks": 5760
 },
 {
@@ -38446,7 +38566,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 908,
+"failed": 919,
 "blocks": 960
 },
 {
@@ -38456,7 +38576,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 766,
+"failed": 758,
 "blocks": 960
 },
 {
@@ -38466,7 +38586,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 649,
+"failed": 610,
 "blocks": 960
 },
 {
@@ -38476,7 +38596,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 469,
+"failed": 396,
 "blocks": 960
 },
 {
@@ -38486,7 +38606,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 1780,
+"failed": 1120,
 "blocks": 4800
 },
 {
@@ -38496,7 +38616,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 1598,
+"failed": 851,
 "blocks": 4800
 },
 {
@@ -38506,7 +38626,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1325,
+"failed": 642,
 "blocks": 4800
 },
 {
@@ -38516,7 +38636,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1000,
+"failed": 436,
 "blocks": 4800
 },
 {
@@ -38526,7 +38646,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 806,
+"failed": 331,
 "blocks": 4800
 },
 {
@@ -38536,7 +38656,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 627,
+"failed": 235,
 "blocks": 4800
 },
 {
@@ -38546,76 +38666,6 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 532,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 14.0,
-"kind": "main",
-"file": "main_14dB.json",
-"failed": 457,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 15.0,
-"kind": "main",
-"file": "main_15dB.json",
-"failed": 373,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 16.0,
-"kind": "main",
-"file": "main_16dB.json",
-"failed": 297,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 17.0,
-"kind": "main",
-"file": "main_17dB.json",
-"failed": 257,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 18.0,
-"kind": "main",
-"file": "main_18dB.json",
-"failed": 196,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 19.0,
-"kind": "main",
-"file": "main_19dB.json",
-"failed": 152,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 20.0,
-"kind": "main",
-"file": "main_20dB.json",
 "failed": 131,
 "blocks": 4800
 },
@@ -38623,10 +38673,80 @@
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
 "detector": "K-best",
 "mcs": 13,
+"snr_db": 14.0,
+"kind": "main",
+"file": "main_14dB.json",
+"failed": 71,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 15.0,
+"kind": "main",
+"file": "main_15dB.json",
+"failed": 60,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 16.0,
+"kind": "main",
+"file": "main_16dB.json",
+"failed": 39,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 17.0,
+"kind": "main",
+"file": "main_17dB.json",
+"failed": 23,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 18.0,
+"kind": "main",
+"file": "main_18dB.json",
+"failed": 15,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 19.0,
+"kind": "main",
+"file": "main_19dB.json",
+"failed": 3,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 20.0,
+"kind": "main",
+"file": "main_20dB.json",
+"failed": 2,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_los/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 122,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -38636,7 +38756,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 102,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -38646,7 +38766,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 48,
+"failed": 1,
 "blocks": 4800
 },
 {
@@ -38656,7 +38776,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 21,
+"failed": 1,
 "blocks": 4800
 },
 {
@@ -38666,7 +38786,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 18,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -38676,7 +38796,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 9,
+"failed": 1,
 "blocks": 4800
 },
 {
@@ -38686,7 +38806,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 2,
+"failed": 0,
 "blocks": 4800
 },
 {
@@ -38746,7 +38866,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 859,
+"failed": 852,
 "blocks": 960
 },
 {
@@ -38756,7 +38876,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 776,
+"failed": 754,
 "blocks": 960
 },
 {
@@ -38766,7 +38886,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 635,
+"failed": 533,
 "blocks": 960
 },
 {
@@ -38776,7 +38896,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 2342,
+"failed": 1666,
 "blocks": 4800
 },
 {
@@ -38786,7 +38906,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 2092,
+"failed": 1355,
 "blocks": 4800
 },
 {
@@ -38796,7 +38916,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1861,
+"failed": 1079,
 "blocks": 4800
 },
 {
@@ -38806,7 +38926,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1643,
+"failed": 844,
 "blocks": 4800
 },
 {
@@ -38816,7 +38936,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 1439,
+"failed": 640,
 "blocks": 4800
 },
 {
@@ -38826,7 +38946,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 1194,
+"failed": 460,
 "blocks": 4800
 },
 {
@@ -38836,7 +38956,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 972,
+"failed": 358,
 "blocks": 4800
 },
 {
@@ -38846,7 +38966,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 794,
+"failed": 289,
 "blocks": 4800
 },
 {
@@ -38856,7 +38976,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 657,
+"failed": 244,
 "blocks": 4800
 },
 {
@@ -38866,7 +38986,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 557,
+"failed": 221,
 "blocks": 4800
 },
 {
@@ -38876,7 +38996,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 454,
+"failed": 191,
 "blocks": 4800
 },
 {
@@ -38886,7 +39006,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 370,
+"failed": 163,
 "blocks": 4800
 },
 {
@@ -38896,7 +39016,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 318,
+"failed": 128,
 "blocks": 4800
 },
 {
@@ -38906,7 +39026,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 290,
+"failed": 102,
 "blocks": 4800
 },
 {
@@ -38916,7 +39036,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 264,
+"failed": 85,
 "blocks": 4800
 },
 {
@@ -38926,7 +39046,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 229,
+"failed": 73,
 "blocks": 4800
 },
 {
@@ -38936,7 +39056,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 200,
+"failed": 75,
 "blocks": 4800
 },
 {
@@ -38946,7 +39066,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 161,
+"failed": 71,
 "blocks": 4800
 },
 {
@@ -38956,7 +39076,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 122,
+"failed": 71,
 "blocks": 4800
 },
 {
@@ -38966,7 +39086,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 106,
+"failed": 69,
 "blocks": 4800
 },
 {
@@ -38976,7 +39096,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 91,
+"failed": 71,
 "blocks": 4800
 },
 {
@@ -38986,7 +39106,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 80,
+"failed": 69,
 "blocks": 4800
 },
 {
@@ -38996,7 +39116,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 73,
+"failed": 68,
 "blocks": 4800
 },
 {
@@ -48976,7 +49096,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 1143,
+"failed": 1151,
 "blocks": 1152
 },
 {
@@ -48986,7 +49106,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 1126,
+"failed": 1128,
 "blocks": 1152
 },
 {
@@ -48996,7 +49116,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 1097,
+"failed": 1098,
 "blocks": 1152
 },
 {
@@ -49006,7 +49126,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 1065,
+"failed": 1039,
 "blocks": 1152
 },
 {
@@ -49016,7 +49136,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 1010,
+"failed": 952,
 "blocks": 1152
 },
 {
@@ -49026,7 +49146,7 @@
 "snr_db": 12.0,
 "kind": "pilot",
 "file": "pilot_12dB.json",
-"failed": 957,
+"failed": 763,
 "blocks": 1152
 },
 {
@@ -49036,7 +49156,7 @@
 "snr_db": 16.0,
 "kind": "pilot",
 "file": "pilot_16dB.json",
-"failed": 875,
+"failed": 451,
 "blocks": 1152
 },
 {
@@ -49046,7 +49166,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 4053,
+"failed": 932,
 "blocks": 5760
 },
 {
@@ -49056,7 +49176,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 3956,
+"failed": 767,
 "blocks": 5760
 },
 {
@@ -49066,7 +49186,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 3867,
+"failed": 626,
 "blocks": 5760
 },
 {
@@ -49076,7 +49196,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 3796,
+"failed": 509,
 "blocks": 5760
 },
 {
@@ -49086,7 +49206,7 @@
 "snr_db": 24.0,
 "kind": "pilot",
 "file": "pilot_24dB.json",
-"failed": 743,
+"failed": 76,
 "blocks": 1152
 },
 {
@@ -49096,7 +49216,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 3501,
+"failed": 281,
 "blocks": 5760
 },
 {
@@ -49106,7 +49226,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 3347,
+"failed": 227,
 "blocks": 5760
 },
 {
@@ -49116,7 +49236,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 3188,
+"failed": 162,
 "blocks": 5760
 },
 {
@@ -49126,7 +49246,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 3008,
+"failed": 112,
 "blocks": 5760
 },
 {
@@ -49136,7 +49256,7 @@
 "snr_db": 32.0,
 "kind": "pilot",
 "file": "pilot_32dB.json",
-"failed": 484,
+"failed": 3,
 "blocks": 1152
 },
 {
@@ -49146,7 +49266,7 @@
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 2243,
+"failed": 14,
 "blocks": 5760
 },
 {
@@ -49156,7 +49276,7 @@
 "snr_db": 34.0,
 "kind": "main",
 "file": "main_34dB.json",
-"failed": 2072,
+"failed": 6,
 "blocks": 5760
 },
 {
@@ -49166,7 +49286,7 @@
 "snr_db": 35.0,
 "kind": "main",
 "file": "main_35dB.json",
-"failed": 1904,
+"failed": 3,
 "blocks": 5760
 },
 {
@@ -49176,7 +49296,7 @@
 "snr_db": 36.0,
 "kind": "main",
 "file": "main_36dB.json",
-"failed": 1747,
+"failed": 2,
 "blocks": 5760
 },
 {
@@ -49186,7 +49306,7 @@
 "snr_db": 37.0,
 "kind": "main",
 "file": "main_37dB.json",
-"failed": 1609,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -49196,7 +49316,7 @@
 "snr_db": 38.0,
 "kind": "main",
 "file": "mainx1_38dB.json",
-"failed": 1515,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -49206,7 +49326,7 @@
 "snr_db": 39.0,
 "kind": "main",
 "file": "mainx2_39dB.json",
-"failed": 1400,
+"failed": 0,
 "blocks": 5760
 },
 {
@@ -49256,7 +49376,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 958,
+"failed": 960,
 "blocks": 960
 },
 {
@@ -49266,7 +49386,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 947,
+"failed": 950,
 "blocks": 960
 },
 {
@@ -49276,7 +49396,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 936,
+"failed": 939,
 "blocks": 960
 },
 {
@@ -49286,7 +49406,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 925,
+"failed": 913,
 "blocks": 960
 },
 {
@@ -49296,7 +49416,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 905,
+"failed": 871,
 "blocks": 960
 },
 {
@@ -49306,7 +49426,7 @@
 "snr_db": 12.0,
 "kind": "pilot",
 "file": "pilot_12dB.json",
-"failed": 879,
+"failed": 803,
 "blocks": 960
 },
 {
@@ -49316,7 +49436,7 @@
 "snr_db": 16.0,
 "kind": "pilot",
 "file": "pilot_16dB.json",
-"failed": 835,
+"failed": 573,
 "blocks": 960
 },
 {
@@ -49326,7 +49446,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 3932,
+"failed": 1639,
 "blocks": 4800
 },
 {
@@ -49336,7 +49456,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 3849,
+"failed": 1352,
 "blocks": 4800
 },
 {
@@ -49346,7 +49466,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 3753,
+"failed": 1114,
 "blocks": 4800
 },
 {
@@ -49356,227 +49476,227 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 3666,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 24.0,
-"kind": "pilot",
-"file": "pilot_24dB.json",
-"failed": 717,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
-"failed": 3454,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 27.0,
-"kind": "main",
-"file": "main_27dB.json",
-"failed": 3383,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 28.0,
-"kind": "main",
-"file": "main_28dB.json",
-"failed": 3275,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 29.0,
-"kind": "main",
-"file": "main_29dB.json",
-"failed": 3180,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 32.0,
-"kind": "pilot",
-"file": "pilot_32dB.json",
-"failed": 571,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 33.0,
-"kind": "main",
-"file": "main_33dB.json",
-"failed": 2735,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 34.0,
-"kind": "main",
-"file": "main_34dB.json",
-"failed": 2597,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 35.0,
-"kind": "main",
-"file": "main_35dB.json",
-"failed": 2485,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 36.0,
-"kind": "main",
-"file": "main_36dB.json",
-"failed": 2356,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 37.0,
-"kind": "main",
-"file": "main_37dB.json",
-"failed": 2221,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 38.0,
-"kind": "main",
-"file": "mainx1_38dB.json",
-"failed": 2083,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 39.0,
-"kind": "main",
-"file": "mainx2_39dB.json",
-"failed": 1935,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -24.0,
-"kind": "pilot",
-"file": "pilot_-24dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -20.0,
-"kind": "pilot",
-"file": "pilot_-20dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -16.0,
-"kind": "pilot",
-"file": "pilot_-16dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -12.0,
-"kind": "pilot",
-"file": "pilot_-12dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -8.0,
-"kind": "pilot",
-"file": "pilot_-8dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": -4.0,
-"kind": "pilot",
-"file": "pilot_-4dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": 0.0,
-"kind": "pilot",
-"file": "pilot_0dB.json",
-"failed": 958,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": 4.0,
-"kind": "pilot",
-"file": "pilot_4dB.json",
-"failed": 946,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
-"detector": "K-best",
-"mcs": 9,
-"snr_db": 8.0,
-"kind": "pilot",
-"file": "pilot_8dB.json",
 "failed": 928,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 24.0,
+"kind": "pilot",
+"file": "pilot_24dB.json",
+"failed": 146,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 574,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 27.0,
+"kind": "main",
+"file": "main_27dB.json",
+"failed": 504,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 28.0,
+"kind": "main",
+"file": "main_28dB.json",
+"failed": 434,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 29.0,
+"kind": "main",
+"file": "main_29dB.json",
+"failed": 383,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 32.0,
+"kind": "pilot",
+"file": "pilot_32dB.json",
+"failed": 59,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 33.0,
+"kind": "main",
+"file": "main_33dB.json",
+"failed": 244,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 34.0,
+"kind": "main",
+"file": "main_34dB.json",
+"failed": 214,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 35.0,
+"kind": "main",
+"file": "main_35dB.json",
+"failed": 189,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 36.0,
+"kind": "main",
+"file": "main_36dB.json",
+"failed": 169,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 37.0,
+"kind": "main",
+"file": "main_37dB.json",
+"failed": 147,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 38.0,
+"kind": "main",
+"file": "mainx1_38dB.json",
+"failed": 131,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 39.0,
+"kind": "main",
+"file": "mainx2_39dB.json",
+"failed": 128,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -24.0,
+"kind": "pilot",
+"file": "pilot_-24dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -20.0,
+"kind": "pilot",
+"file": "pilot_-20dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -16.0,
+"kind": "pilot",
+"file": "pilot_-16dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -12.0,
+"kind": "pilot",
+"file": "pilot_-12dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -8.0,
+"kind": "pilot",
+"file": "pilot_-8dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": -4.0,
+"kind": "pilot",
+"file": "pilot_-4dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 0.0,
+"kind": "pilot",
+"file": "pilot_0dB.json",
+"failed": 955,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 4.0,
+"kind": "pilot",
+"file": "pilot_4dB.json",
+"failed": 937,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 8.0,
+"kind": "pilot",
+"file": "pilot_8dB.json",
+"failed": 916,
 "blocks": 960
 },
 {
@@ -49586,7 +49706,7 @@
 "snr_db": 12.0,
 "kind": "pilot",
 "file": "pilot_12dB.json",
-"failed": 911,
+"failed": 881,
 "blocks": 960
 },
 {
@@ -49596,7 +49716,7 @@
 "snr_db": 16.0,
 "kind": "pilot",
 "file": "pilot_16dB.json",
-"failed": 890,
+"failed": 800,
 "blocks": 960
 },
 {
@@ -49606,7 +49726,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 4316,
+"failed": 3059,
 "blocks": 4800
 },
 {
@@ -49616,7 +49736,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 4284,
+"failed": 2799,
 "blocks": 4800
 },
 {
@@ -49626,7 +49746,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 4252,
+"failed": 2510,
 "blocks": 4800
 },
 {
@@ -49636,7 +49756,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 4219,
+"failed": 2199,
 "blocks": 4800
 },
 {
@@ -49646,7 +49766,7 @@
 "snr_db": 24.0,
 "kind": "pilot",
 "file": "pilot_24dB.json",
-"failed": 837,
+"failed": 385,
 "blocks": 960
 },
 {
@@ -49656,7 +49776,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 4091,
+"failed": 1401,
 "blocks": 4800
 },
 {
@@ -49666,7 +49786,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 3991,
+"failed": 1232,
 "blocks": 4800
 },
 {
@@ -49676,7 +49796,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 3917,
+"failed": 1090,
 "blocks": 4800
 },
 {
@@ -49686,7 +49806,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 3822,
+"failed": 995,
 "blocks": 4800
 },
 {
@@ -49696,7 +49816,7 @@
 "snr_db": 32.0,
 "kind": "pilot",
 "file": "pilot_32dB.json",
-"failed": 715,
+"failed": 134,
 "blocks": 960
 },
 {
@@ -49706,7 +49826,7 @@
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 3492,
+"failed": 626,
 "blocks": 4800
 },
 {
@@ -49716,7 +49836,7 @@
 "snr_db": 34.0,
 "kind": "main",
 "file": "main_34dB.json",
-"failed": 3347,
+"failed": 576,
 "blocks": 4800
 },
 {
@@ -49726,7 +49846,7 @@
 "snr_db": 35.0,
 "kind": "main",
 "file": "main_35dB.json",
-"failed": 3221,
+"failed": 517,
 "blocks": 4800
 },
 {
@@ -49736,7 +49856,7 @@
 "snr_db": 36.0,
 "kind": "main",
 "file": "main_36dB.json",
-"failed": 3097,
+"failed": 465,
 "blocks": 4800
 },
 {
@@ -49746,7 +49866,7 @@
 "snr_db": 37.0,
 "kind": "main",
 "file": "main_37dB.json",
-"failed": 2964,
+"failed": 423,
 "blocks": 4800
 },
 {
@@ -49756,7 +49876,7 @@
 "snr_db": 38.0,
 "kind": "main",
 "file": "mainx1_38dB.json",
-"failed": 2834,
+"failed": 401,
 "blocks": 4800
 },
 {
@@ -49766,7 +49886,7 @@
 "snr_db": 39.0,
 "kind": "main",
 "file": "mainx2_39dB.json",
-"failed": 2730,
+"failed": 386,
 "blocks": 4800
 },
 {
@@ -57906,7 +58026,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 1059,
+"failed": 1072,
 "blocks": 1152
 },
 {
@@ -57916,7 +58036,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 842,
+"failed": 826,
 "blocks": 1152
 },
 {
@@ -57926,7 +58046,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 621,
+"failed": 595,
 "blocks": 1152
 },
 {
@@ -57936,7 +58056,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 394,
+"failed": 317,
 "blocks": 1152
 },
 {
@@ -57946,7 +58066,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 1177,
+"failed": 878,
 "blocks": 5760
 },
 {
@@ -57956,7 +58076,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 910,
+"failed": 659,
 "blocks": 5760
 },
 {
@@ -57966,7 +58086,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 794,
+"failed": 393,
 "blocks": 5760
 },
 {
@@ -57976,7 +58096,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 621,
+"failed": 287,
 "blocks": 5760
 },
 {
@@ -57986,7 +58106,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 499,
+"failed": 200,
 "blocks": 5760
 },
 {
@@ -57996,7 +58116,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 362,
+"failed": 171,
 "blocks": 5760
 },
 {
@@ -58006,7 +58126,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 245,
+"failed": 115,
 "blocks": 5760
 },
 {
@@ -58016,7 +58136,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 182,
+"failed": 66,
 "blocks": 5760
 },
 {
@@ -58026,7 +58146,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 166,
+"failed": 33,
 "blocks": 5760
 },
 {
@@ -58036,7 +58156,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 93,
+"failed": 21,
 "blocks": 5760
 },
 {
@@ -58046,7 +58166,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 45,
+"failed": 20,
 "blocks": 5760
 },
 {
@@ -58056,7 +58176,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 22,
+"failed": 20,
 "blocks": 5760
 },
 {
@@ -58096,7 +58216,7 @@
 "snr_db": 28.0,
 "kind": "pilot",
 "file": "pilot_28dB.json",
-"failed": 3,
+"failed": 4,
 "blocks": 1152
 },
 {
@@ -58106,7 +58226,7 @@
 "snr_db": 32.0,
 "kind": "pilot",
 "file": "pilot_32dB.json",
-"failed": 3,
+"failed": 4,
 "blocks": 1152
 },
 {
@@ -58116,7 +58236,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 956,
+"failed": 958,
 "blocks": 960
 },
 {
@@ -58136,7 +58256,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 665,
+"failed": 642,
 "blocks": 960
 },
 {
@@ -58146,7 +58266,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 475,
+"failed": 425,
 "blocks": 960
 },
 {
@@ -58156,7 +58276,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 1632,
+"failed": 1249,
 "blocks": 4800
 },
 {
@@ -58166,7 +58286,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 1309,
+"failed": 927,
 "blocks": 4800
 },
 {
@@ -58176,7 +58296,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 988,
+"failed": 697,
 "blocks": 4800
 },
 {
@@ -58186,7 +58306,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 784,
+"failed": 534,
 "blocks": 4800
 },
 {
@@ -58196,7 +58316,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 684,
+"failed": 304,
 "blocks": 4800
 },
 {
@@ -58206,7 +58326,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 505,
+"failed": 204,
 "blocks": 4800
 },
 {
@@ -58216,7 +58336,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 375,
+"failed": 125,
 "blocks": 4800
 },
 {
@@ -58226,7 +58346,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 236,
+"failed": 99,
 "blocks": 4800
 },
 {
@@ -58236,7 +58356,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 146,
+"failed": 81,
 "blocks": 4800
 },
 {
@@ -58246,7 +58366,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 106,
+"failed": 58,
 "blocks": 4800
 },
 {
@@ -58256,7 +58376,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 57,
+"failed": 44,
 "blocks": 4800
 },
 {
@@ -58266,7 +58386,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 42,
+"failed": 41,
 "blocks": 4800
 },
 {
@@ -58306,7 +58426,7 @@
 "snr_db": 28.0,
 "kind": "pilot",
 "file": "pilot_28dB.json",
-"failed": 5,
+"failed": 2,
 "blocks": 960
 },
 {
@@ -58316,7 +58436,7 @@
 "snr_db": 32.0,
 "kind": "pilot",
 "file": "pilot_32dB.json",
-"failed": 3,
+"failed": 0,
 "blocks": 960
 },
 {
@@ -58336,7 +58456,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 901,
+"failed": 904,
 "blocks": 960
 },
 {
@@ -58346,7 +58466,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 793,
+"failed": 786,
 "blocks": 960
 },
 {
@@ -58356,7 +58476,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 617,
+"failed": 577,
 "blocks": 960
 },
 {
@@ -58366,7 +58486,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 2336,
+"failed": 1831,
 "blocks": 4800
 },
 {
@@ -58376,7 +58496,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 1886,
+"failed": 1466,
 "blocks": 4800
 },
 {
@@ -58386,7 +58506,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 1525,
+"failed": 1125,
 "blocks": 4800
 },
 {
@@ -58396,7 +58516,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1239,
+"failed": 879,
 "blocks": 4800
 },
 {
@@ -58406,7 +58526,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 992,
+"failed": 688,
 "blocks": 4800
 },
 {
@@ -58416,7 +58536,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 780,
+"failed": 508,
 "blocks": 4800
 },
 {
@@ -58426,7 +58546,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 609,
+"failed": 385,
 "blocks": 4800
 },
 {
@@ -58436,7 +58556,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 476,
+"failed": 277,
 "blocks": 4800
 },
 {
@@ -58446,7 +58566,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 373,
+"failed": 179,
 "blocks": 4800
 },
 {
@@ -58456,7 +58576,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 272,
+"failed": 125,
 "blocks": 4800
 },
 {
@@ -58466,7 +58586,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 192,
+"failed": 86,
 "blocks": 4800
 },
 {
@@ -58476,7 +58596,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 115,
+"failed": 56,
 "blocks": 4800
 },
 {
@@ -58486,7 +58606,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 59,
+"failed": 41,
 "blocks": 4800
 },
 {
@@ -67136,7 +67256,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 1112,
+"failed": 1119,
 "blocks": 1152
 },
 {
@@ -67146,7 +67266,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 1020,
+"failed": 1019,
 "blocks": 1152
 },
 {
@@ -67156,7 +67276,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 891,
+"failed": 869,
 "blocks": 1152
 },
 {
@@ -67166,7 +67286,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 746,
+"failed": 679,
 "blocks": 1152
 },
 {
@@ -67176,7 +67296,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 618,
+"failed": 413,
 "blocks": 1152
 },
 {
@@ -67186,7 +67306,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 2150,
+"failed": 829,
 "blocks": 5760
 },
 {
@@ -67196,7 +67316,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 1944,
+"failed": 616,
 "blocks": 5760
 },
 {
@@ -67206,7 +67326,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 1691,
+"failed": 479,
 "blocks": 5760
 },
 {
@@ -67216,7 +67336,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 1437,
+"failed": 376,
 "blocks": 5760
 },
 {
@@ -67226,7 +67346,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 1241,
+"failed": 292,
 "blocks": 5760
 },
 {
@@ -67236,7 +67356,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 1085,
+"failed": 209,
 "blocks": 5760
 },
 {
@@ -67246,7 +67366,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 962,
+"failed": 141,
 "blocks": 5760
 },
 {
@@ -67256,116 +67376,6 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 853,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 20.0,
-"kind": "main",
-"file": "main_20dB.json",
-"failed": 755,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 21.0,
-"kind": "main",
-"file": "main_21dB.json",
-"failed": 662,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 22.0,
-"kind": "main",
-"file": "main_22dB.json",
-"failed": 566,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 23.0,
-"kind": "main",
-"file": "main_23dB.json",
-"failed": 453,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 24.0,
-"kind": "main",
-"file": "main_24dB.json",
-"failed": 369,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 25.0,
-"kind": "main",
-"file": "main_25dB.json",
-"failed": 298,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
-"failed": 211,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 27.0,
-"kind": "main",
-"file": "main_27dB.json",
-"failed": 123,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 28.0,
-"kind": "main",
-"file": "main_28dB.json",
-"failed": 77,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 29.0,
-"kind": "main",
-"file": "main_29dB.json",
-"failed": 62,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 30.0,
-"kind": "main",
-"file": "main_30dB.json",
 "failed": 55,
 "blocks": 5760
 },
@@ -67373,350 +67383,460 @@
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
 "detector": "K-best",
 "mcs": 10,
-"snr_db": 31.0,
-"kind": "main",
-"file": "main_31dB.json",
-"failed": 51,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 32.0,
-"kind": "main",
-"file": "main_32dB.json",
-"failed": 51,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 33.0,
-"kind": "main",
-"file": "main_33dB.json",
-"failed": 50,
-"blocks": 5760
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 36.0,
-"kind": "pilot",
-"file": "pilot_36dB.json",
-"failed": 4,
-"blocks": 1152
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 10,
-"snr_db": 40.0,
-"kind": "pilot",
-"file": "pilot_40dB.json",
-"failed": 1,
-"blocks": 1152
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": -16.0,
-"kind": "pilot",
-"file": "pilot_-16dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": -12.0,
-"kind": "pilot",
-"file": "pilot_-12dB.json",
-"failed": 960,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": -8.0,
-"kind": "pilot",
-"file": "pilot_-8dB.json",
-"failed": 953,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": -4.0,
-"kind": "pilot",
-"file": "pilot_-4dB.json",
-"failed": 895,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 0.0,
-"kind": "pilot",
-"file": "pilot_0dB.json",
-"failed": 861,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 4.0,
-"kind": "pilot",
-"file": "pilot_4dB.json",
-"failed": 774,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 8.0,
-"kind": "pilot",
-"file": "pilot_8dB.json",
-"failed": 634,
-"blocks": 960
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 12.0,
-"kind": "main",
-"file": "main_12dB.json",
-"failed": 2495,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 13.0,
-"kind": "main",
-"file": "main_13dB.json",
-"failed": 2146,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 14.0,
-"kind": "main",
-"file": "main_14dB.json",
-"failed": 1922,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 15.0,
-"kind": "main",
-"file": "main_15dB.json",
-"failed": 1750,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 16.0,
-"kind": "main",
-"file": "main_16dB.json",
-"failed": 1595,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 17.0,
-"kind": "main",
-"file": "main_17dB.json",
-"failed": 1445,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 18.0,
-"kind": "main",
-"file": "main_18dB.json",
-"failed": 1247,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 19.0,
-"kind": "main",
-"file": "main_19dB.json",
-"failed": 1098,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 958,
-"blocks": 4800
+"failed": 18,
+"blocks": 5760
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
 "detector": "K-best",
-"mcs": 13,
+"mcs": 10,
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 815,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 22.0,
-"kind": "main",
-"file": "main_22dB.json",
-"failed": 678,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 23.0,
-"kind": "main",
-"file": "main_23dB.json",
-"failed": 542,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 24.0,
-"kind": "main",
-"file": "main_24dB.json",
-"failed": 439,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 25.0,
-"kind": "main",
-"file": "main_25dB.json",
-"failed": 372,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
-"failed": 300,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 27.0,
-"kind": "main",
-"file": "main_27dB.json",
-"failed": 226,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 28.0,
-"kind": "main",
-"file": "main_28dB.json",
-"failed": 150,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 29.0,
-"kind": "main",
-"file": "main_29dB.json",
-"failed": 102,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 30.0,
-"kind": "main",
-"file": "main_30dB.json",
-"failed": 80,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 31.0,
-"kind": "main",
-"file": "main_31dB.json",
-"failed": 72,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 32.0,
-"kind": "main",
-"file": "main_32dB.json",
-"failed": 67,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 33.0,
-"kind": "main",
-"file": "main_33dB.json",
-"failed": 59,
-"blocks": 4800
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
-"detector": "K-best",
-"mcs": 13,
-"snr_db": 36.0,
-"kind": "pilot",
-"file": "pilot_36dB.json",
 "failed": 9,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 22.0,
+"kind": "main",
+"file": "main_22dB.json",
+"failed": 7,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 23.0,
+"kind": "main",
+"file": "main_23dB.json",
+"failed": 2,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 24.0,
+"kind": "main",
+"file": "main_24dB.json",
+"failed": 1,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 25.0,
+"kind": "main",
+"file": "main_25dB.json",
+"failed": 1,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 27.0,
+"kind": "main",
+"file": "main_27dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 28.0,
+"kind": "main",
+"file": "main_28dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 29.0,
+"kind": "main",
+"file": "main_29dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 30.0,
+"kind": "main",
+"file": "main_30dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 31.0,
+"kind": "main",
+"file": "main_31dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 32.0,
+"kind": "main",
+"file": "main_32dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 33.0,
+"kind": "main",
+"file": "main_33dB.json",
+"failed": 0,
+"blocks": 5760
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 36.0,
+"kind": "pilot",
+"file": "pilot_36dB.json",
+"failed": 0,
+"blocks": 1152
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 10,
+"snr_db": 40.0,
+"kind": "pilot",
+"file": "pilot_40dB.json",
+"failed": 0,
+"blocks": 1152
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": -16.0,
+"kind": "pilot",
+"file": "pilot_-16dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": -12.0,
+"kind": "pilot",
+"file": "pilot_-12dB.json",
+"failed": 960,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": -8.0,
+"kind": "pilot",
+"file": "pilot_-8dB.json",
+"failed": 957,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": -4.0,
+"kind": "pilot",
+"file": "pilot_-4dB.json",
+"failed": 893,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 0.0,
+"kind": "pilot",
+"file": "pilot_0dB.json",
+"failed": 850,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 4.0,
+"kind": "pilot",
+"file": "pilot_4dB.json",
+"failed": 691,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 8.0,
+"kind": "pilot",
+"file": "pilot_8dB.json",
+"failed": 516,
+"blocks": 960
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 1148,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 13.0,
+"kind": "main",
+"file": "main_13dB.json",
+"failed": 953,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 14.0,
+"kind": "main",
+"file": "main_14dB.json",
+"failed": 760,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 15.0,
+"kind": "main",
+"file": "main_15dB.json",
+"failed": 623,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 16.0,
+"kind": "main",
+"file": "main_16dB.json",
+"failed": 446,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 17.0,
+"kind": "main",
+"file": "main_17dB.json",
+"failed": 297,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 18.0,
+"kind": "main",
+"file": "main_18dB.json",
+"failed": 224,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 19.0,
+"kind": "main",
+"file": "main_19dB.json",
+"failed": 166,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 20.0,
+"kind": "main",
+"file": "main_20dB.json",
+"failed": 112,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 21.0,
+"kind": "main",
+"file": "main_21dB.json",
+"failed": 56,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 22.0,
+"kind": "main",
+"file": "main_22dB.json",
+"failed": 30,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 23.0,
+"kind": "main",
+"file": "main_23dB.json",
+"failed": 14,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 24.0,
+"kind": "main",
+"file": "main_24dB.json",
+"failed": 1,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 25.0,
+"kind": "main",
+"file": "main_25dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 27.0,
+"kind": "main",
+"file": "main_27dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 28.0,
+"kind": "main",
+"file": "main_28dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 29.0,
+"kind": "main",
+"file": "main_29dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 30.0,
+"kind": "main",
+"file": "main_30dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 31.0,
+"kind": "main",
+"file": "main_31dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 32.0,
+"kind": "main",
+"file": "main_32dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 33.0,
+"kind": "main",
+"file": "main_33dB.json",
+"failed": 0,
+"blocks": 4800
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_deepmimo_2026-11-29_npeb/deepmimo_nlos/64x16_q4",
+"detector": "K-best",
+"mcs": 13,
+"snr_db": 36.0,
+"kind": "pilot",
+"file": "pilot_36dB.json",
+"failed": 0,
 "blocks": 960
 },
 {
@@ -67726,7 +67846,7 @@
 "snr_db": 40.0,
 "kind": "pilot",
 "file": "pilot_40dB.json",
-"failed": 5,
+"failed": 0,
 "blocks": 960
 },
 {
@@ -67766,7 +67886,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 945,
+"failed": 944,
 "blocks": 960
 },
 {
@@ -67776,7 +67896,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 882,
+"failed": 872,
 "blocks": 960
 },
 {
@@ -67786,7 +67906,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 832,
+"failed": 795,
 "blocks": 960
 },
 {
@@ -67796,7 +67916,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 736,
+"failed": 607,
 "blocks": 960
 },
 {
@@ -67806,7 +67926,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 2892,
+"failed": 1526,
 "blocks": 4800
 },
 {
@@ -67816,7 +67936,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 2735,
+"failed": 1380,
 "blocks": 4800
 },
 {
@@ -67826,7 +67946,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 2577,
+"failed": 1209,
 "blocks": 4800
 },
 {
@@ -67836,7 +67956,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 2324,
+"failed": 1025,
 "blocks": 4800
 },
 {
@@ -67846,7 +67966,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 2017,
+"failed": 841,
 "blocks": 4800
 },
 {
@@ -67856,7 +67976,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 1807,
+"failed": 672,
 "blocks": 4800
 },
 {
@@ -67866,7 +67986,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 1655,
+"failed": 550,
 "blocks": 4800
 },
 {
@@ -67876,7 +67996,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 1530,
+"failed": 456,
 "blocks": 4800
 },
 {
@@ -67886,7 +68006,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 1398,
+"failed": 335,
 "blocks": 4800
 },
 {
@@ -67896,7 +68016,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 1214,
+"failed": 245,
 "blocks": 4800
 },
 {
@@ -67906,7 +68026,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 1098,
+"failed": 170,
 "blocks": 4800
 },
 {
@@ -67916,7 +68036,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 975,
+"failed": 117,
 "blocks": 4800
 },
 {
@@ -67926,7 +68046,7 @@
 "snr_db": 24.0,
 "kind": "main",
 "file": "main_24dB.json",
-"failed": 800,
+"failed": 92,
 "blocks": 4800
 },
 {
@@ -67936,7 +68056,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 622,
+"failed": 63,
 "blocks": 4800
 },
 {
@@ -67946,7 +68066,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 481,
+"failed": 46,
 "blocks": 4800
 },
 {
@@ -67956,7 +68076,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 387,
+"failed": 35,
 "blocks": 4800
 },
 {
@@ -67966,7 +68086,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 328,
+"failed": 34,
 "blocks": 4800
 },
 {
@@ -67976,7 +68096,7 @@
 "snr_db": 29.0,
 "kind": "main",
 "file": "main_29dB.json",
-"failed": 292,
+"failed": 30,
 "blocks": 4800
 },
 {
@@ -67986,7 +68106,7 @@
 "snr_db": 30.0,
 "kind": "main",
 "file": "main_30dB.json",
-"failed": 246,
+"failed": 25,
 "blocks": 4800
 },
 {
@@ -67996,7 +68116,7 @@
 "snr_db": 31.0,
 "kind": "main",
 "file": "main_31dB.json",
-"failed": 209,
+"failed": 26,
 "blocks": 4800
 },
 {
@@ -68006,7 +68126,7 @@
 "snr_db": 32.0,
 "kind": "main",
 "file": "main_32dB.json",
-"failed": 185,
+"failed": 29,
 "blocks": 4800
 },
 {
@@ -68016,7 +68136,7 @@
 "snr_db": 33.0,
 "kind": "main",
 "file": "main_33dB.json",
-"failed": 172,
+"failed": 28,
 "blocks": 4800
 },
 {
@@ -68026,7 +68146,7 @@
 "snr_db": 36.0,
 "kind": "pilot",
 "file": "pilot_36dB.json",
-"failed": 25,
+"failed": 6,
 "blocks": 960
 },
 {
@@ -68036,7 +68156,7 @@
 "snr_db": 40.0,
 "kind": "pilot",
 "file": "pilot_40dB.json",
-"failed": 26,
+"failed": 6,
 "blocks": 960
 },
 {
@@ -75406,7 +75526,7 @@
 "snr_db": -8.0,
 "kind": "pilot",
 "file": "pilot_-8dB.json",
-"failed": 1198,
+"failed": 1200,
 "blocks": 1200
 },
 {
@@ -75416,7 +75536,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 1189,
+"failed": 1196,
 "blocks": 1200
 },
 {
@@ -75426,7 +75546,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 1164,
+"failed": 1170,
 "blocks": 1200
 },
 {
@@ -75436,7 +75556,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 1110,
+"failed": 1052,
 "blocks": 1200
 },
 {
@@ -75446,357 +75566,437 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 1014,
+"failed": 560,
 "blocks": 1200
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 757,
+"blocks": 6000
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
 "detector": "K-best",
 "mcs": 4,
 "snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 712,
-"blocks": 1200
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 16.0,
 "kind": "main",
-"file": "main_16dB.json",
-"failed": 1453,
+"file": "main_12dB.json",
+"failed": 347,
 "blocks": 6000
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
 "detector": "K-best",
 "mcs": 4,
-"snr_db": 17.0,
+"snr_db": 13.0,
 "kind": "main",
-"file": "main_17dB.json",
-"failed": 978,
+"file": "main_13dB.json",
+"failed": 135,
 "blocks": 6000
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
 "detector": "K-best",
 "mcs": 4,
-"snr_db": 18.0,
+"snr_db": 14.0,
 "kind": "main",
-"file": "main_18dB.json",
-"failed": 631,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 19.0,
-"kind": "main",
-"file": "main_19dB.json",
-"failed": 345,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 20.0,
-"kind": "main",
-"file": "main_20dB.json",
-"failed": 211,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 21.0,
-"kind": "main",
-"file": "main_21dB.json",
-"failed": 118,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 22.0,
-"kind": "main",
-"file": "main_22dB.json",
-"failed": 74,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 23.0,
-"kind": "main",
-"file": "main_23dB.json",
-"failed": 39,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 24.0,
-"kind": "pilot",
-"file": "pilot_24dB.json",
-"failed": 8,
-"blocks": 1200
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 25.0,
-"kind": "main",
-"file": "main_25dB.json",
-"failed": 11,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
-"failed": 2,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 27.0,
-"kind": "main",
-"file": "main_27dB.json",
-"failed": 0,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 4,
-"snr_db": 28.0,
-"kind": "main",
-"file": "main_28dB.json",
-"failed": 0,
-"blocks": 6000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -24.0,
-"kind": "pilot",
-"file": "pilot_-24dB.json",
-"failed": 1000,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -20.0,
-"kind": "pilot",
-"file": "pilot_-20dB.json",
-"failed": 1000,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -16.0,
-"kind": "pilot",
-"file": "pilot_-16dB.json",
-"failed": 1000,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -12.0,
-"kind": "pilot",
-"file": "pilot_-12dB.json",
-"failed": 1000,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -8.0,
-"kind": "pilot",
-"file": "pilot_-8dB.json",
-"failed": 1000,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": -4.0,
-"kind": "pilot",
-"file": "pilot_-4dB.json",
-"failed": 999,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 0.0,
-"kind": "pilot",
-"file": "pilot_0dB.json",
-"failed": 995,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 4.0,
-"kind": "pilot",
-"file": "pilot_4dB.json",
-"failed": 986,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 8.0,
-"kind": "pilot",
-"file": "pilot_8dB.json",
-"failed": 965,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 883,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 16.0,
-"kind": "main",
-"file": "main_16dB.json",
-"failed": 2875,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 17.0,
-"kind": "main",
-"file": "main_17dB.json",
-"failed": 2271,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 18.0,
-"kind": "main",
-"file": "main_18dB.json",
-"failed": 1776,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 19.0,
-"kind": "main",
-"file": "main_19dB.json",
-"failed": 1316,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 20.0,
-"kind": "main",
-"file": "main_20dB.json",
-"failed": 906,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 21.0,
-"kind": "main",
-"file": "main_21dB.json",
-"failed": 591,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 22.0,
-"kind": "main",
-"file": "main_22dB.json",
-"failed": 373,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 23.0,
-"kind": "main",
-"file": "main_23dB.json",
-"failed": 237,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 24.0,
-"kind": "pilot",
-"file": "pilot_24dB.json",
-"failed": 38,
-"blocks": 1000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 25.0,
-"kind": "main",
-"file": "main_25dB.json",
-"failed": 85,
-"blocks": 5000
-},
-{
-"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
-"detector": "K-best",
-"mcs": 6,
-"snr_db": 26.0,
-"kind": "main",
-"file": "main_26dB.json",
+"file": "main_14dB.json",
 "failed": 53,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 15.0,
+"kind": "main",
+"file": "main_15dB.json",
+"failed": 13,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 16.0,
+"kind": "main",
+"file": "main_16dB.json",
+"failed": 4,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 17.0,
+"kind": "main",
+"file": "main_17dB.json",
+"failed": 1,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 18.0,
+"kind": "main",
+"file": "main_18dB.json",
+"failed": 1,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 19.0,
+"kind": "main",
+"file": "main_19dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 20.0,
+"kind": "main",
+"file": "main_20dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 21.0,
+"kind": "main",
+"file": "main_21dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 22.0,
+"kind": "main",
+"file": "main_22dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 23.0,
+"kind": "main",
+"file": "main_23dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 24.0,
+"kind": "pilot",
+"file": "pilot_24dB.json",
+"failed": 0,
+"blocks": 1200
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 25.0,
+"kind": "main",
+"file": "main_25dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 27.0,
+"kind": "main",
+"file": "main_27dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 4,
+"snr_db": 28.0,
+"kind": "main",
+"file": "main_28dB.json",
+"failed": 0,
+"blocks": 6000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -24.0,
+"kind": "pilot",
+"file": "pilot_-24dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -20.0,
+"kind": "pilot",
+"file": "pilot_-20dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -16.0,
+"kind": "pilot",
+"file": "pilot_-16dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -12.0,
+"kind": "pilot",
+"file": "pilot_-12dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -8.0,
+"kind": "pilot",
+"file": "pilot_-8dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": -4.0,
+"kind": "pilot",
+"file": "pilot_-4dB.json",
+"failed": 1000,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 0.0,
+"kind": "pilot",
+"file": "pilot_0dB.json",
+"failed": 999,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 4.0,
+"kind": "pilot",
+"file": "pilot_4dB.json",
+"failed": 977,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 8.0,
+"kind": "pilot",
+"file": "pilot_8dB.json",
+"failed": 863,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 2585,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 12.0,
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 1813,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 13.0,
+"kind": "main",
+"file": "main_13dB.json",
+"failed": 1193,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 14.0,
+"kind": "main",
+"file": "main_14dB.json",
+"failed": 673,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 15.0,
+"kind": "main",
+"file": "main_15dB.json",
+"failed": 314,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 16.0,
+"kind": "main",
+"file": "main_16dB.json",
+"failed": 133,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 17.0,
+"kind": "main",
+"file": "main_17dB.json",
+"failed": 55,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 18.0,
+"kind": "main",
+"file": "main_18dB.json",
+"failed": 20,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 19.0,
+"kind": "main",
+"file": "main_19dB.json",
+"failed": 7,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 20.0,
+"kind": "main",
+"file": "main_20dB.json",
+"failed": 1,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 21.0,
+"kind": "main",
+"file": "main_21dB.json",
+"failed": 0,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 22.0,
+"kind": "main",
+"file": "main_22dB.json",
+"failed": 0,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 23.0,
+"kind": "main",
+"file": "main_23dB.json",
+"failed": 0,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 24.0,
+"kind": "pilot",
+"file": "pilot_24dB.json",
+"failed": 0,
+"blocks": 1000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 25.0,
+"kind": "main",
+"file": "main_25dB.json",
+"failed": 0,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 6,
+"snr_db": 26.0,
+"kind": "main",
+"file": "main_26dB.json",
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -75806,7 +76006,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 31,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -75816,7 +76016,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 17,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -75896,7 +76096,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 999,
+"failed": 997,
 "blocks": 1000
 },
 {
@@ -75906,18 +76106,58 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 992,
+"failed": 985,
 "blocks": 1000
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
 "detector": "K-best",
 "mcs": 9,
+"snr_db": 11.0,
+"kind": "main",
+"file": "main_11dB.json",
+"failed": 4566,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
 "snr_db": 12.0,
-"kind": "pilot",
-"file": "pilot_12dB.json",
-"failed": 974,
-"blocks": 1000
+"kind": "main",
+"file": "main_12dB.json",
+"failed": 4278,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 13.0,
+"kind": "main",
+"file": "main_13dB.json",
+"failed": 3842,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 14.0,
+"kind": "main",
+"file": "main_14dB.json",
+"failed": 3244,
+"blocks": 5000
+},
+{
+"folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
+"detector": "K-best",
+"mcs": 9,
+"snr_db": 15.0,
+"kind": "main",
+"file": "main_15dB.json",
+"failed": 2582,
+"blocks": 5000
 },
 {
 "folder": "matlab/results/nr_uplink_phase2_stageC_2026-11-29_npeb/cdl_c/16x16_q2",
@@ -75926,7 +76166,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 4505,
+"failed": 1873,
 "blocks": 5000
 },
 {
@@ -75936,7 +76176,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 4294,
+"failed": 1229,
 "blocks": 5000
 },
 {
@@ -75946,7 +76186,7 @@
 "snr_db": 18.0,
 "kind": "main",
 "file": "main_18dB.json",
-"failed": 3977,
+"failed": 753,
 "blocks": 5000
 },
 {
@@ -75956,7 +76196,7 @@
 "snr_db": 19.0,
 "kind": "main",
 "file": "main_19dB.json",
-"failed": 3635,
+"failed": 403,
 "blocks": 5000
 },
 {
@@ -75966,7 +76206,7 @@
 "snr_db": 20.0,
 "kind": "main",
 "file": "main_20dB.json",
-"failed": 3197,
+"failed": 202,
 "blocks": 5000
 },
 {
@@ -75976,7 +76216,7 @@
 "snr_db": 21.0,
 "kind": "main",
 "file": "main_21dB.json",
-"failed": 2694,
+"failed": 104,
 "blocks": 5000
 },
 {
@@ -75986,7 +76226,7 @@
 "snr_db": 22.0,
 "kind": "main",
 "file": "main_22dB.json",
-"failed": 2184,
+"failed": 47,
 "blocks": 5000
 },
 {
@@ -75996,7 +76236,7 @@
 "snr_db": 23.0,
 "kind": "main",
 "file": "main_23dB.json",
-"failed": 1723,
+"failed": 15,
 "blocks": 5000
 },
 {
@@ -76006,7 +76246,7 @@
 "snr_db": 24.0,
 "kind": "pilot",
 "file": "pilot_24dB.json",
-"failed": 269,
+"failed": 0,
 "blocks": 1000
 },
 {
@@ -76016,7 +76256,7 @@
 "snr_db": 25.0,
 "kind": "main",
 "file": "main_25dB.json",
-"failed": 936,
+"failed": 1,
 "blocks": 5000
 },
 {
@@ -76026,7 +76266,7 @@
 "snr_db": 26.0,
 "kind": "main",
 "file": "main_26dB.json",
-"failed": 664,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -76036,7 +76276,7 @@
 "snr_db": 27.0,
 "kind": "main",
 "file": "main_27dB.json",
-"failed": 429,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -76046,7 +76286,7 @@
 "snr_db": 28.0,
 "kind": "main",
 "file": "main_28dB.json",
-"failed": 263,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -78826,7 +79066,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 521,
+"failed": 511,
 "blocks": 600
 },
 {
@@ -78836,7 +79076,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1035,
+"failed": 889,
 "blocks": 3000
 },
 {
@@ -78846,7 +79086,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 564,
+"failed": 405,
 "blocks": 3000
 },
 {
@@ -78856,7 +79096,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 235,
+"failed": 143,
 "blocks": 3000
 },
 {
@@ -78866,7 +79106,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 82,
+"failed": 36,
 "blocks": 3000
 },
 {
@@ -78876,7 +79116,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 18,
+"failed": 4,
 "blocks": 3000
 },
 {
@@ -78886,7 +79126,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 7,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -78896,7 +79136,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -78986,7 +79226,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 597,
+"failed": 598,
 "blocks": 600
 },
 {
@@ -78996,7 +79236,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 2119,
+"failed": 2003,
 "blocks": 3000
 },
 {
@@ -79006,7 +79246,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 1537,
+"failed": 1326,
 "blocks": 3000
 },
 {
@@ -79016,7 +79256,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 874,
+"failed": 608,
 "blocks": 3000
 },
 {
@@ -79026,7 +79266,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 366,
+"failed": 202,
 "blocks": 3000
 },
 {
@@ -79036,7 +79276,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 137,
+"failed": 48,
 "blocks": 3000
 },
 {
@@ -79046,7 +79286,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 44,
+"failed": 5,
 "blocks": 3000
 },
 {
@@ -79056,7 +79296,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 13,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -79146,7 +79386,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 400,
+"failed": 399,
 "blocks": 400
 },
 {
@@ -79156,7 +79396,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1891,
+"failed": 1869,
 "blocks": 2000
 },
 {
@@ -79166,7 +79406,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 1680,
+"failed": 1603,
 "blocks": 2000
 },
 {
@@ -79176,7 +79416,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 1275,
+"failed": 1099,
 "blocks": 2000
 },
 {
@@ -79186,7 +79426,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 738,
+"failed": 487,
 "blocks": 2000
 },
 {
@@ -79196,7 +79436,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 315,
+"failed": 157,
 "blocks": 2000
 },
 {
@@ -79206,7 +79446,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 122,
+"failed": 40,
 "blocks": 2000
 },
 {
@@ -79216,7 +79456,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 42,
+"failed": 6,
 "blocks": 2000
 },
 {
@@ -79226,7 +79466,7 @@
 "snr_db": 12.0,
 "kind": "pilot",
 "file": "pilot_12dB.json",
-"failed": 3,
+"failed": 0,
 "blocks": 400
 },
 {
@@ -82386,7 +82626,7 @@
 "snr_db": -8.0,
 "kind": "main",
 "file": "main_-8dB.json",
-"failed": 5001,
+"failed": 5080,
 "blocks": 8000
 },
 {
@@ -82396,7 +82636,7 @@
 "snr_db": -7.0,
 "kind": "main",
 "file": "main_-7dB.json",
-"failed": 2812,
+"failed": 2699,
 "blocks": 8000
 },
 {
@@ -82406,7 +82646,7 @@
 "snr_db": -6.0,
 "kind": "main",
 "file": "main_-6dB.json",
-"failed": 1256,
+"failed": 1115,
 "blocks": 8000
 },
 {
@@ -82416,7 +82656,7 @@
 "snr_db": -5.0,
 "kind": "main",
 "file": "main_-5dB.json",
-"failed": 422,
+"failed": 361,
 "blocks": 8000
 },
 {
@@ -82426,7 +82666,7 @@
 "snr_db": -4.0,
 "kind": "main",
 "file": "main_-4dB.json",
-"failed": 109,
+"failed": 77,
 "blocks": 8000
 },
 {
@@ -82436,7 +82676,7 @@
 "snr_db": -3.0,
 "kind": "main",
 "file": "main_-3dB.json",
-"failed": 18,
+"failed": 10,
 "blocks": 8000
 },
 {
@@ -82566,7 +82806,7 @@
 "snr_db": -8.0,
 "kind": "main",
 "file": "main_-8dB.json",
-"failed": 7966,
+"failed": 7972,
 "blocks": 8000
 },
 {
@@ -82576,7 +82816,7 @@
 "snr_db": -7.0,
 "kind": "main",
 "file": "main_-7dB.json",
-"failed": 7509,
+"failed": 7599,
 "blocks": 8000
 },
 {
@@ -82586,7 +82826,7 @@
 "snr_db": -6.0,
 "kind": "main",
 "file": "main_-6dB.json",
-"failed": 5847,
+"failed": 5945,
 "blocks": 8000
 },
 {
@@ -82596,7 +82836,7 @@
 "snr_db": -5.0,
 "kind": "main",
 "file": "main_-5dB.json",
-"failed": 3417,
+"failed": 3276,
 "blocks": 8000
 },
 {
@@ -82606,7 +82846,7 @@
 "snr_db": -4.0,
 "kind": "main",
 "file": "main_-4dB.json",
-"failed": 1509,
+"failed": 1271,
 "blocks": 8000
 },
 {
@@ -82616,7 +82856,7 @@
 "snr_db": -3.0,
 "kind": "main",
 "file": "main_-3dB.json",
-"failed": 463,
+"failed": 350,
 "blocks": 8000
 },
 {
@@ -82626,7 +82866,7 @@
 "snr_db": -2.0,
 "kind": "main",
 "file": "main_-2dB.json",
-"failed": 77,
+"failed": 56,
 "blocks": 8000
 },
 {
@@ -82636,7 +82876,7 @@
 "snr_db": -1.0,
 "kind": "main",
 "file": "main_-1dB.json",
-"failed": 6,
+"failed": 3,
 "blocks": 8000
 },
 {
@@ -82766,7 +83006,7 @@
 "snr_db": -6.0,
 "kind": "main",
 "file": "main_-6dB.json",
-"failed": 7995,
+"failed": 7997,
 "blocks": 8000
 },
 {
@@ -82776,7 +83016,7 @@
 "snr_db": -5.0,
 "kind": "main",
 "file": "main_-5dB.json",
-"failed": 7827,
+"failed": 7847,
 "blocks": 8000
 },
 {
@@ -82786,7 +83026,7 @@
 "snr_db": -4.0,
 "kind": "main",
 "file": "main_-4dB.json",
-"failed": 6685,
+"failed": 6642,
 "blocks": 8000
 },
 {
@@ -82796,7 +83036,7 @@
 "snr_db": -3.0,
 "kind": "main",
 "file": "main_-3dB.json",
-"failed": 3879,
+"failed": 3596,
 "blocks": 8000
 },
 {
@@ -82806,7 +83046,7 @@
 "snr_db": -2.0,
 "kind": "main",
 "file": "main_-2dB.json",
-"failed": 1432,
+"failed": 1174,
 "blocks": 8000
 },
 {
@@ -82816,7 +83056,7 @@
 "snr_db": -1.0,
 "kind": "main",
 "file": "main_-1dB.json",
-"failed": 284,
+"failed": 205,
 "blocks": 8000
 },
 {
@@ -82826,7 +83066,7 @@
 "snr_db": 0.0,
 "kind": "main",
 "file": "main_0dB.json",
-"failed": 28,
+"failed": 10,
 "blocks": 8000
 },
 {
@@ -86236,7 +86476,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 199,
+"failed": 198,
 "blocks": 200
 },
 {
@@ -86256,7 +86496,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "mainx1_8dB.json",
-"failed": 177,
+"failed": 178,
 "blocks": 1000
 },
 {
@@ -86296,7 +86536,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 3,
+"failed": 2,
 "blocks": 1000
 },
 {
@@ -86426,7 +86666,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 361,
+"failed": 360,
 "blocks": 1000
 },
 {
@@ -86436,7 +86676,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 180,
+"failed": 181,
 "blocks": 1000
 },
 {
@@ -86446,7 +86686,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 58,
+"failed": 59,
 "blocks": 1000
 },
 {
@@ -86576,7 +86816,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "mainx1_8dB.json",
-"failed": 828,
+"failed": 827,
 "blocks": 1000
 },
 {
@@ -86586,7 +86826,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 709,
+"failed": 705,
 "blocks": 1000
 },
 {
@@ -86596,7 +86836,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 514,
+"failed": 511,
 "blocks": 1000
 },
 {
@@ -86606,7 +86846,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 318,
+"failed": 319,
 "blocks": 1000
 },
 {
@@ -86616,7 +86856,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 144,
+"failed": 143,
 "blocks": 1000
 },
 {
@@ -86626,7 +86866,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 55,
+"failed": 54,
 "blocks": 1000
 },
 {
@@ -86646,7 +86886,7 @@
 "snr_db": 16.0,
 "kind": "pilot",
 "file": "pilot_16dB.json",
-"failed": 1,
+"failed": 0,
 "blocks": 200
 },
 {
@@ -89956,7 +90196,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 1199,
+"failed": 1200,
 "blocks": 1200
 },
 {
@@ -89966,7 +90206,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 1072,
+"failed": 1083,
 "blocks": 1200
 },
 {
@@ -89976,7 +90216,7 @@
 "snr_db": 3.0,
 "kind": "main",
 "file": "main_3dB.json",
-"failed": 2872,
+"failed": 2728,
 "blocks": 6000
 },
 {
@@ -89986,7 +90226,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 1886,
+"failed": 1698,
 "blocks": 6000
 },
 {
@@ -89996,7 +90236,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 1038,
+"failed": 861,
 "blocks": 6000
 },
 {
@@ -90006,7 +90246,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 455,
+"failed": 297,
 "blocks": 6000
 },
 {
@@ -90016,7 +90256,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 133,
+"failed": 65,
 "blocks": 6000
 },
 {
@@ -90026,7 +90266,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 27,
+"failed": 6,
 "blocks": 6000
 },
 {
@@ -90036,7 +90276,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 6,
+"failed": 0,
 "blocks": 6000
 },
 {
@@ -90046,7 +90286,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1,
+"failed": 0,
 "blocks": 6000
 },
 {
@@ -90166,7 +90406,7 @@
 "snr_db": 3.0,
 "kind": "main",
 "file": "main_3dB.json",
-"failed": 4419,
+"failed": 4411,
 "blocks": 5000
 },
 {
@@ -90176,7 +90416,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 3788,
+"failed": 3701,
 "blocks": 5000
 },
 {
@@ -90186,7 +90426,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 2843,
+"failed": 2630,
 "blocks": 5000
 },
 {
@@ -90196,7 +90436,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 1646,
+"failed": 1331,
 "blocks": 5000
 },
 {
@@ -90206,7 +90446,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 662,
+"failed": 392,
 "blocks": 5000
 },
 {
@@ -90216,7 +90456,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 179,
+"failed": 47,
 "blocks": 5000
 },
 {
@@ -90226,7 +90466,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 34,
+"failed": 3,
 "blocks": 5000
 },
 {
@@ -90236,7 +90476,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 4,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -90356,7 +90596,7 @@
 "snr_db": 3.0,
 "kind": "main",
 "file": "main_3dB.json",
-"failed": 4954,
+"failed": 4956,
 "blocks": 5000
 },
 {
@@ -90366,7 +90606,7 @@
 "snr_db": 4.0,
 "kind": "main",
 "file": "main_4dB.json",
-"failed": 4866,
+"failed": 4856,
 "blocks": 5000
 },
 {
@@ -90376,7 +90616,7 @@
 "snr_db": 5.0,
 "kind": "main",
 "file": "main_5dB.json",
-"failed": 4603,
+"failed": 4550,
 "blocks": 5000
 },
 {
@@ -90386,7 +90626,7 @@
 "snr_db": 6.0,
 "kind": "main",
 "file": "main_6dB.json",
-"failed": 3865,
+"failed": 3558,
 "blocks": 5000
 },
 {
@@ -90396,7 +90636,7 @@
 "snr_db": 7.0,
 "kind": "main",
 "file": "main_7dB.json",
-"failed": 2436,
+"failed": 1879,
 "blocks": 5000
 },
 {
@@ -90406,7 +90646,7 @@
 "snr_db": 8.0,
 "kind": "main",
 "file": "main_8dB.json",
-"failed": 1046,
+"failed": 548,
 "blocks": 5000
 },
 {
@@ -90416,7 +90656,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 301,
+"failed": 86,
 "blocks": 5000
 },
 {
@@ -90426,7 +90666,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 71,
+"failed": 10,
 "blocks": 5000
 },
 {
@@ -90436,7 +90676,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 13,
+"failed": 0,
 "blocks": 5000
 },
 {
@@ -93276,7 +93516,7 @@
 "snr_db": -4.0,
 "kind": "pilot",
 "file": "pilot_-4dB.json",
-"failed": 593,
+"failed": 594,
 "blocks": 600
 },
 {
@@ -93286,7 +93526,7 @@
 "snr_db": 0.0,
 "kind": "pilot",
 "file": "pilot_0dB.json",
-"failed": 544,
+"failed": 533,
 "blocks": 600
 },
 {
@@ -93296,7 +93536,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 466,
+"failed": 437,
 "blocks": 600
 },
 {
@@ -93306,7 +93546,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 271,
+"failed": 150,
 "blocks": 600
 },
 {
@@ -93316,7 +93556,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 964,
+"failed": 392,
 "blocks": 3000
 },
 {
@@ -93326,7 +93566,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 639,
+"failed": 169,
 "blocks": 3000
 },
 {
@@ -93336,7 +93576,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 393,
+"failed": 72,
 "blocks": 3000
 },
 {
@@ -93346,7 +93586,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 220,
+"failed": 24,
 "blocks": 3000
 },
 {
@@ -93356,7 +93596,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 106,
+"failed": 6,
 "blocks": 3000
 },
 {
@@ -93366,7 +93606,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 45,
+"failed": 2,
 "blocks": 3000
 },
 {
@@ -93376,7 +93616,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 24,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -93386,7 +93626,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 12,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -93396,7 +93636,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 7,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -93486,7 +93726,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 544,
+"failed": 529,
 "blocks": 600
 },
 {
@@ -93496,7 +93736,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 417,
+"failed": 305,
 "blocks": 600
 },
 {
@@ -93506,7 +93746,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1685,
+"failed": 984,
 "blocks": 3000
 },
 {
@@ -93516,7 +93756,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1311,
+"failed": 545,
 "blocks": 3000
 },
 {
@@ -93526,7 +93766,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 946,
+"failed": 239,
 "blocks": 3000
 },
 {
@@ -93536,7 +93776,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 635,
+"failed": 101,
 "blocks": 3000
 },
 {
@@ -93546,7 +93786,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 392,
+"failed": 40,
 "blocks": 3000
 },
 {
@@ -93556,7 +93796,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 212,
+"failed": 11,
 "blocks": 3000
 },
 {
@@ -93566,7 +93806,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 123,
+"failed": 2,
 "blocks": 3000
 },
 {
@@ -93576,7 +93816,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 56,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -93586,7 +93826,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 24,
+"failed": 0,
 "blocks": 3000
 },
 {
@@ -93596,7 +93836,7 @@
 "snr_db": 20.0,
 "kind": "pilot",
 "file": "pilot_20dB.json",
-"failed": 1,
+"failed": 0,
 "blocks": 600
 },
 {
@@ -93676,7 +93916,7 @@
 "snr_db": 4.0,
 "kind": "pilot",
 "file": "pilot_4dB.json",
-"failed": 389,
+"failed": 387,
 "blocks": 400
 },
 {
@@ -93686,7 +93926,7 @@
 "snr_db": 8.0,
 "kind": "pilot",
 "file": "pilot_8dB.json",
-"failed": 341,
+"failed": 285,
 "blocks": 400
 },
 {
@@ -93696,7 +93936,7 @@
 "snr_db": 9.0,
 "kind": "main",
 "file": "main_9dB.json",
-"failed": 1493,
+"failed": 1134,
 "blocks": 2000
 },
 {
@@ -93706,7 +93946,7 @@
 "snr_db": 10.0,
 "kind": "main",
 "file": "main_10dB.json",
-"failed": 1287,
+"failed": 766,
 "blocks": 2000
 },
 {
@@ -93716,7 +93956,7 @@
 "snr_db": 11.0,
 "kind": "main",
 "file": "main_11dB.json",
-"failed": 1056,
+"failed": 431,
 "blocks": 2000
 },
 {
@@ -93726,7 +93966,7 @@
 "snr_db": 12.0,
 "kind": "main",
 "file": "main_12dB.json",
-"failed": 790,
+"failed": 215,
 "blocks": 2000
 },
 {
@@ -93736,7 +93976,7 @@
 "snr_db": 13.0,
 "kind": "main",
 "file": "main_13dB.json",
-"failed": 549,
+"failed": 90,
 "blocks": 2000
 },
 {
@@ -93746,7 +93986,7 @@
 "snr_db": 14.0,
 "kind": "main",
 "file": "main_14dB.json",
-"failed": 365,
+"failed": 36,
 "blocks": 2000
 },
 {
@@ -93756,7 +93996,7 @@
 "snr_db": 15.0,
 "kind": "main",
 "file": "main_15dB.json",
-"failed": 199,
+"failed": 9,
 "blocks": 2000
 },
 {
@@ -93766,7 +94006,7 @@
 "snr_db": 16.0,
 "kind": "main",
 "file": "main_16dB.json",
-"failed": 113,
+"failed": 1,
 "blocks": 2000
 },
 {
@@ -93776,7 +94016,7 @@
 "snr_db": 17.0,
 "kind": "main",
 "file": "main_17dB.json",
-"failed": 52,
+"failed": 0,
 "blocks": 2000
 },
 {
@@ -93786,7 +94026,7 @@
 "snr_db": 20.0,
 "kind": "pilot",
 "file": "pilot_20dB.json",
-"failed": 2,
+"failed": 0,
 "blocks": 400
 },
 {

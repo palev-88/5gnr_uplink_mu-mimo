@@ -1,0 +1,5837 @@
+{
+ "description": "Required SNR at 10% BLER with the zero-prior estimator (nonparametric_eb), the pooled LOS/NLOS CDL profile (frequency_lmmse) and the exact generating CDL profile (frequency_lmmse --cdl-prior exact) on identical slots, with the Stage C/D settings.",
+ "seed": 19047623,
+ "slots": 1000,
+ "thresholds": 54,
+ "bracketed": 54,
+ "delta_db": {
+  "zero_prior_minus_exact": {
+   "min": -0.049,
+   "p10": 0.035,
+   "median": 0.104,
+   "p90": 0.201,
+   "max": 0.269
+  },
+  "pooled_minus_exact": {
+   "min": -0.021,
+   "p10": 0.026,
+   "median": 0.073,
+   "p90": 0.128,
+   "max": 0.165
+  },
+  "zero_prior_minus_pooled": {
+   "min": -0.154,
+   "p10": -0.062,
+   "median": 0.05,
+   "p90": 0.128,
+   "max": 0.238
+  }
+ },
+ "curves": [
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 13.5232,
+   "pooled_snr_10pct_db": 13.5232,
+   "exact_snr_10pct_db": 13.496,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 382,
+     "pooled_failed": 378,
+     "exact_failed": 377
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 314,
+     "pooled_failed": 310,
+     "exact_failed": 310
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 257,
+     "pooled_failed": 247,
+     "exact_failed": 250
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 203,
+     "pooled_failed": 199,
+     "exact_failed": 195
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 158,
+     "pooled_failed": 156,
+     "exact_failed": 156
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 118,
+     "pooled_failed": 118,
+     "exact_failed": 116
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 86,
+     "pooled_failed": 86,
+     "exact_failed": 86
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 58,
+     "pooled_failed": 56,
+     "exact_failed": 52
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 38,
+     "pooled_failed": 38,
+     "exact_failed": 36
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 22,
+     "pooled_failed": 22,
+     "exact_failed": 20
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 15,
+     "pooled_failed": 15,
+     "exact_failed": 16
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 11,
+     "pooled_failed": 11,
+     "exact_failed": 10
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 6,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 3,
+     "exact_failed": 3
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 17.2786,
+   "pooled_snr_10pct_db": 17.2675,
+   "exact_snr_10pct_db": 17.19,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 705,
+     "pooled_failed": 703,
+     "exact_failed": 698
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 633,
+     "pooled_failed": 627,
+     "exact_failed": 631
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 553,
+     "pooled_failed": 548,
+     "exact_failed": 545
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 482,
+     "pooled_failed": 477,
+     "exact_failed": 473
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 413,
+     "pooled_failed": 401,
+     "exact_failed": 399
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 332,
+     "pooled_failed": 324,
+     "exact_failed": 328
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 259,
+     "pooled_failed": 259,
+     "exact_failed": 258
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 202,
+     "pooled_failed": 200,
+     "exact_failed": 195
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 153,
+     "pooled_failed": 148,
+     "exact_failed": 148
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 109,
+     "pooled_failed": 108,
+     "exact_failed": 106
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 80,
+     "pooled_failed": 81,
+     "exact_failed": 78
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 54,
+     "pooled_failed": 51,
+     "exact_failed": 49
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 33,
+     "pooled_failed": 34,
+     "exact_failed": 32
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 22,
+     "pooled_failed": 22,
+     "exact_failed": 21
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 20.7207,
+   "pooled_snr_10pct_db": 20.6537,
+   "exact_snr_10pct_db": 20.6712,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 892,
+     "pooled_failed": 889,
+     "exact_failed": 888
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 847,
+     "pooled_failed": 843,
+     "exact_failed": 844
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 791,
+     "pooled_failed": 789,
+     "exact_failed": 788
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 730,
+     "pooled_failed": 729,
+     "exact_failed": 725
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 655,
+     "pooled_failed": 647,
+     "exact_failed": 646
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 580,
+     "pooled_failed": 575,
+     "exact_failed": 575
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 509,
+     "pooled_failed": 502,
+     "exact_failed": 502
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 438,
+     "pooled_failed": 432,
+     "exact_failed": 425
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 354,
+     "pooled_failed": 353,
+     "exact_failed": 346
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 265,
+     "pooled_failed": 263,
+     "exact_failed": 262
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 216,
+     "pooled_failed": 212,
+     "exact_failed": 211
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 161,
+     "pooled_failed": 163,
+     "exact_failed": 155
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 124,
+     "pooled_failed": 122,
+     "exact_failed": 124
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 92,
+     "pooled_failed": 90,
+     "exact_failed": 90
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 10.4279,
+   "pooled_snr_10pct_db": 10.19,
+   "exact_snr_10pct_db": 10.2111,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 241,
+     "pooled_failed": 225,
+     "exact_failed": 235
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 176,
+     "pooled_failed": 166,
+     "exact_failed": 168
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 116,
+     "pooled_failed": 106,
+     "exact_failed": 108
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 82,
+     "pooled_failed": 78,
+     "exact_failed": 75
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 49,
+     "pooled_failed": 52,
+     "exact_failed": 49
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 29,
+     "pooled_failed": 29,
+     "exact_failed": 29
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 20,
+     "pooled_failed": 17,
+     "exact_failed": 18
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 12,
+     "pooled_failed": 10,
+     "exact_failed": 11
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 8,
+     "pooled_failed": 7,
+     "exact_failed": 7
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 6,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 2,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 1,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 1
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 14.4125,
+   "pooled_snr_10pct_db": 14.3368,
+   "exact_snr_10pct_db": 14.2985,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 603,
+     "pooled_failed": 596,
+     "exact_failed": 588
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 513,
+     "pooled_failed": 506,
+     "exact_failed": 510
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 425,
+     "pooled_failed": 413,
+     "exact_failed": 414
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 346,
+     "pooled_failed": 337,
+     "exact_failed": 332
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 254,
+     "pooled_failed": 246,
+     "exact_failed": 246
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 167,
+     "pooled_failed": 169,
+     "exact_failed": 167
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 118,
+     "pooled_failed": 119,
+     "exact_failed": 115
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 79,
+     "pooled_failed": 71,
+     "exact_failed": 72
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 53,
+     "pooled_failed": 47,
+     "exact_failed": 50
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 35,
+     "pooled_failed": 36,
+     "exact_failed": 37
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 21,
+     "pooled_failed": 17,
+     "exact_failed": 16
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 10,
+     "pooled_failed": 11,
+     "exact_failed": 9
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 10,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 18.8541,
+   "pooled_snr_10pct_db": 18.7056,
+   "exact_snr_10pct_db": 18.5848,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 866,
+     "pooled_failed": 863,
+     "exact_failed": 861
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 797,
+     "pooled_failed": 790,
+     "exact_failed": 792
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 719,
+     "pooled_failed": 718,
+     "exact_failed": 717
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 638,
+     "pooled_failed": 633,
+     "exact_failed": 634
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 539,
+     "pooled_failed": 537,
+     "exact_failed": 537
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 467,
+     "pooled_failed": 460,
+     "exact_failed": 459
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 379,
+     "pooled_failed": 370,
+     "exact_failed": 375
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 289,
+     "pooled_failed": 279,
+     "exact_failed": 276
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 216,
+     "pooled_failed": 210,
+     "exact_failed": 209
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 171,
+     "pooled_failed": 172,
+     "exact_failed": 160
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 127,
+     "pooled_failed": 119,
+     "exact_failed": 116
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 96,
+     "pooled_failed": 93,
+     "exact_failed": 90
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 63,
+     "pooled_failed": 63,
+     "exact_failed": 62
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 47,
+     "pooled_failed": 49,
+     "exact_failed": 48
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 8.6274,
+   "pooled_snr_10pct_db": 8.5764,
+   "exact_snr_10pct_db": 8.5146,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 178,
+     "pooled_failed": 169,
+     "exact_failed": 166
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 71,
+     "pooled_failed": 68,
+     "exact_failed": 62
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 20,
+     "pooled_failed": 19,
+     "exact_failed": 19
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 8,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 10.527,
+   "pooled_snr_10pct_db": 10.479,
+   "exact_snr_10pct_db": 10.451,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 522,
+     "pooled_failed": 513,
+     "exact_failed": 509
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 358,
+     "pooled_failed": 352,
+     "exact_failed": 350
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 180,
+     "pooled_failed": 165,
+     "exact_failed": 161
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 59,
+     "pooled_failed": 58,
+     "exact_failed": 56
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 21,
+     "pooled_failed": 19,
+     "exact_failed": 19
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 4,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 4,
+   "U": 3,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 12.3762,
+   "pooled_snr_10pct_db": 12.3205,
+   "exact_snr_10pct_db": 12.2742,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 828,
+     "pooled_failed": 833,
+     "exact_failed": 830
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 707,
+     "pooled_failed": 708,
+     "exact_failed": 703
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 511,
+     "pooled_failed": 509,
+     "exact_failed": 508
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 318,
+     "pooled_failed": 310,
+     "exact_failed": 301
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 145,
+     "pooled_failed": 140,
+     "exact_failed": 133
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 54,
+     "pooled_failed": 49,
+     "exact_failed": 47
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 22,
+     "pooled_failed": 21,
+     "exact_failed": 20
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 1000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 8.5211,
+   "pooled_snr_10pct_db": 8.404,
+   "exact_snr_10pct_db": 8.3691,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1310,
+     "pooled_failed": 1286,
+     "exact_failed": 1284
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1072,
+     "pooled_failed": 1044,
+     "exact_failed": 1044
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 840,
+     "pooled_failed": 816,
+     "exact_failed": 818
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 648,
+     "pooled_failed": 625,
+     "exact_failed": 617
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 480,
+     "pooled_failed": 462,
+     "exact_failed": 459
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 355,
+     "pooled_failed": 349,
+     "exact_failed": 341
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 257,
+     "pooled_failed": 240,
+     "exact_failed": 241
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 193,
+     "pooled_failed": 184,
+     "exact_failed": 178
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 132,
+     "pooled_failed": 128,
+     "exact_failed": 123
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 86,
+     "pooled_failed": 81,
+     "exact_failed": 81
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 61,
+     "pooled_failed": 58,
+     "exact_failed": 56
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 41,
+     "pooled_failed": 37,
+     "exact_failed": 37
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 23,
+     "pooled_failed": 23,
+     "exact_failed": 23
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 14,
+     "pooled_failed": 16,
+     "exact_failed": 14
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 4,
+     "pooled_failed": 4,
+     "exact_failed": 4
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 13.0432,
+   "pooled_snr_10pct_db": 12.9594,
+   "exact_snr_10pct_db": 12.8836,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2409,
+     "pooled_failed": 2398,
+     "exact_failed": 2393
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2178,
+     "pooled_failed": 2139,
+     "exact_failed": 2139
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1908,
+     "pooled_failed": 1892,
+     "exact_failed": 1881
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1661,
+     "pooled_failed": 1639,
+     "exact_failed": 1635
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1387,
+     "pooled_failed": 1361,
+     "exact_failed": 1359
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1119,
+     "pooled_failed": 1094,
+     "exact_failed": 1085
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 897,
+     "pooled_failed": 885,
+     "exact_failed": 882
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 715,
+     "pooled_failed": 693,
+     "exact_failed": 690
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 550,
+     "pooled_failed": 536,
+     "exact_failed": 536
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 428,
+     "pooled_failed": 412,
+     "exact_failed": 409
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 305,
+     "pooled_failed": 296,
+     "exact_failed": 288
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 208,
+     "pooled_failed": 204,
+     "exact_failed": 191
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 131,
+     "pooled_failed": 119,
+     "exact_failed": 115
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 83,
+     "pooled_failed": 80,
+     "exact_failed": 75
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 49,
+     "pooled_failed": 49,
+     "exact_failed": 43
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 30,
+     "pooled_failed": 31,
+     "exact_failed": 29
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 16.5167,
+   "pooled_snr_10pct_db": 16.4208,
+   "exact_snr_10pct_db": 16.2677,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1940,
+     "pooled_failed": 1936,
+     "exact_failed": 1934
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1898,
+     "pooled_failed": 1896,
+     "exact_failed": 1892
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1821,
+     "pooled_failed": 1818,
+     "exact_failed": 1812
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1710,
+     "pooled_failed": 1696,
+     "exact_failed": 1699
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1557,
+     "pooled_failed": 1545,
+     "exact_failed": 1546
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1392,
+     "pooled_failed": 1369,
+     "exact_failed": 1368
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1236,
+     "pooled_failed": 1216,
+     "exact_failed": 1214
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1039,
+     "pooled_failed": 1018,
+     "exact_failed": 1019
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 857,
+     "pooled_failed": 836,
+     "exact_failed": 833
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 686,
+     "pooled_failed": 671,
+     "exact_failed": 662
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 538,
+     "pooled_failed": 519,
+     "exact_failed": 511
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 418,
+     "pooled_failed": 402,
+     "exact_failed": 400
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 312,
+     "pooled_failed": 308,
+     "exact_failed": 300
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 235,
+     "pooled_failed": 228,
+     "exact_failed": 217
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 172,
+     "pooled_failed": 167,
+     "exact_failed": 160
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 118,
+     "pooled_failed": 116,
+     "exact_failed": 110
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 5.5889,
+   "pooled_snr_10pct_db": 5.5243,
+   "exact_snr_10pct_db": 5.4936,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 913,
+     "pooled_failed": 897,
+     "exact_failed": 882
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 640,
+     "pooled_failed": 628,
+     "exact_failed": 606
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 413,
+     "pooled_failed": 404,
+     "exact_failed": 392
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 240,
+     "pooled_failed": 229,
+     "exact_failed": 228
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 128,
+     "pooled_failed": 119,
+     "exact_failed": 122
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 56,
+     "pooled_failed": 54,
+     "exact_failed": 53
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 21,
+     "pooled_failed": 17,
+     "exact_failed": 16
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 8,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 8.5597,
+   "pooled_snr_10pct_db": 8.4934,
+   "exact_snr_10pct_db": 8.4545,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2155,
+     "pooled_failed": 2132,
+     "exact_failed": 2123
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1807,
+     "pooled_failed": 1776,
+     "exact_failed": 1776
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1428,
+     "pooled_failed": 1406,
+     "exact_failed": 1389
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1074,
+     "pooled_failed": 1038,
+     "exact_failed": 1030
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 708,
+     "pooled_failed": 685,
+     "exact_failed": 675
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 430,
+     "pooled_failed": 415,
+     "exact_failed": 412
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 226,
+     "pooled_failed": 215,
+     "exact_failed": 205
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 97,
+     "pooled_failed": 88,
+     "exact_failed": 86
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 32,
+     "pooled_failed": 22,
+     "exact_failed": 24
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 10,
+     "pooled_failed": 6,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 4,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 1,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 11.1318,
+   "pooled_snr_10pct_db": 11.1233,
+   "exact_snr_10pct_db": 11.0286,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1908,
+     "pooled_failed": 1906,
+     "exact_failed": 1904
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1842,
+     "pooled_failed": 1838,
+     "exact_failed": 1828
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1690,
+     "pooled_failed": 1676,
+     "exact_failed": 1675
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1486,
+     "pooled_failed": 1480,
+     "exact_failed": 1469
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1223,
+     "pooled_failed": 1215,
+     "exact_failed": 1204
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 951,
+     "pooled_failed": 934,
+     "exact_failed": 935
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 625,
+     "pooled_failed": 611,
+     "exact_failed": 600
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 394,
+     "pooled_failed": 374,
+     "exact_failed": 374
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 219,
+     "pooled_failed": 217,
+     "exact_failed": 204
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 110,
+     "pooled_failed": 112,
+     "exact_failed": 102
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 59,
+     "pooled_failed": 56,
+     "exact_failed": 52
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 28,
+     "pooled_failed": 30,
+     "exact_failed": 33
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 19,
+     "pooled_failed": 18,
+     "exact_failed": 18
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 8,
+     "pooled_failed": 9,
+     "exact_failed": 9
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 3,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 5.3226,
+   "pooled_snr_10pct_db": 5.3158,
+   "exact_snr_10pct_db": 5.2697,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1401,
+     "pooled_failed": 1382,
+     "exact_failed": 1363
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 884,
+     "pooled_failed": 895,
+     "exact_failed": 881
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 420,
+     "pooled_failed": 417,
+     "exact_failed": 404
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 148,
+     "pooled_failed": 147,
+     "exact_failed": 134
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 36,
+     "pooled_failed": 38,
+     "exact_failed": 37
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 4,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 6.6927,
+   "pooled_snr_10pct_db": 6.7263,
+   "exact_snr_10pct_db": 6.6661,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2457,
+     "pooled_failed": 2464,
+     "exact_failed": 2459
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1995,
+     "pooled_failed": 1995,
+     "exact_failed": 1976
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1351,
+     "pooled_failed": 1365,
+     "exact_failed": 1331
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 629,
+     "pooled_failed": 659,
+     "exact_failed": 623
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 216,
+     "pooled_failed": 223,
+     "exact_failed": 208
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 56,
+     "pooled_failed": 57,
+     "exact_failed": 46
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 6,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 7.8568,
+   "pooled_snr_10pct_db": 7.8696,
+   "exact_snr_10pct_db": 7.8054,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1963,
+     "pooled_failed": 1960,
+     "exact_failed": 1962
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1875,
+     "pooled_failed": 1883,
+     "exact_failed": 1877
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1635,
+     "pooled_failed": 1638,
+     "exact_failed": 1621
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1125,
+     "pooled_failed": 1156,
+     "exact_failed": 1122
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 529,
+     "pooled_failed": 547,
+     "exact_failed": 517
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 170,
+     "pooled_failed": 172,
+     "exact_failed": 159
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 40,
+     "pooled_failed": 44,
+     "exact_failed": 42
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 9,
+     "pooled_failed": 5,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -1.4708,
+   "pooled_snr_10pct_db": -1.593,
+   "exact_snr_10pct_db": -1.6262,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2510,
+     "pooled_failed": 2408,
+     "exact_failed": 2378
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1772,
+     "pooled_failed": 1714,
+     "exact_failed": 1680
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1211,
+     "pooled_failed": 1153,
+     "exact_failed": 1126
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 782,
+     "pooled_failed": 740,
+     "exact_failed": 732
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 474,
+     "pooled_failed": 442,
+     "exact_failed": 430
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 250,
+     "pooled_failed": 239,
+     "exact_failed": 236
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 142,
+     "pooled_failed": 136,
+     "exact_failed": 130
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 78,
+     "pooled_failed": 71,
+     "exact_failed": 69
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 33,
+     "pooled_failed": 31,
+     "exact_failed": 33
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 13,
+     "pooled_failed": 15,
+     "exact_failed": 13
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 8,
+     "pooled_failed": 6,
+     "exact_failed": 7
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 4,
+     "pooled_failed": 3,
+     "exact_failed": 3
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 1.7795,
+   "pooled_snr_10pct_db": 1.6627,
+   "exact_snr_10pct_db": 1.6457,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4302,
+     "pooled_failed": 4237,
+     "exact_failed": 4221
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3720,
+     "pooled_failed": 3684,
+     "exact_failed": 3645
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3087,
+     "pooled_failed": 3008,
+     "exact_failed": 2963
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2371,
+     "pooled_failed": 2288,
+     "exact_failed": 2269
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1720,
+     "pooled_failed": 1643,
+     "exact_failed": 1619
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1170,
+     "pooled_failed": 1128,
+     "exact_failed": 1081
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 743,
+     "pooled_failed": 701,
+     "exact_failed": 693
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 447,
+     "pooled_failed": 421,
+     "exact_failed": 418
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 260,
+     "pooled_failed": 240,
+     "exact_failed": 233
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 119,
+     "pooled_failed": 112,
+     "exact_failed": 111
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 59,
+     "pooled_failed": 56,
+     "exact_failed": 53
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 21,
+     "pooled_failed": 20,
+     "exact_failed": 18
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 5.1787,
+   "pooled_snr_10pct_db": 5.0648,
+   "exact_snr_10pct_db": 5.0399,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4958,
+     "pooled_failed": 4952,
+     "exact_failed": 4951
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4883,
+     "pooled_failed": 4868,
+     "exact_failed": 4866
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4717,
+     "pooled_failed": 4706,
+     "exact_failed": 4688
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4431,
+     "pooled_failed": 4396,
+     "exact_failed": 4372
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3900,
+     "pooled_failed": 3850,
+     "exact_failed": 3810
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3259,
+     "pooled_failed": 3214,
+     "exact_failed": 3175
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2605,
+     "pooled_failed": 2565,
+     "exact_failed": 2512
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1947,
+     "pooled_failed": 1880,
+     "exact_failed": 1861
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1363,
+     "pooled_failed": 1316,
+     "exact_failed": 1294
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 898,
+     "pooled_failed": 850,
+     "exact_failed": 839
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 551,
+     "pooled_failed": 519,
+     "exact_failed": 511
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 320,
+     "pooled_failed": 292,
+     "exact_failed": 296
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -2.7151,
+   "pooled_snr_10pct_db": -2.7933,
+   "exact_snr_10pct_db": -2.8694,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1945,
+     "pooled_failed": 1860,
+     "exact_failed": 1816
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1233,
+     "pooled_failed": 1161,
+     "exact_failed": 1128
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 719,
+     "pooled_failed": 681,
+     "exact_failed": 652
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 381,
+     "pooled_failed": 369,
+     "exact_failed": 345
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 168,
+     "pooled_failed": 161,
+     "exact_failed": 157
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 67,
+     "pooled_failed": 66,
+     "exact_failed": 63
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 12,
+     "pooled_failed": 13,
+     "exact_failed": 14
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 4,
+     "pooled_failed": 3,
+     "exact_failed": 3
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 1,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 0.0036,
+   "pooled_snr_10pct_db": -0.0621,
+   "exact_snr_10pct_db": -0.1372,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4001,
+     "pooled_failed": 3930,
+     "exact_failed": 3883
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3275,
+     "pooled_failed": 3183,
+     "exact_failed": 3149
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2431,
+     "pooled_failed": 2368,
+     "exact_failed": 2319
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1628,
+     "pooled_failed": 1571,
+     "exact_failed": 1535
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 978,
+     "pooled_failed": 956,
+     "exact_failed": 905
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 502,
+     "pooled_failed": 479,
+     "exact_failed": 455
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 168,
+     "pooled_failed": 175,
+     "exact_failed": 167
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 39,
+     "pooled_failed": 48,
+     "exact_failed": 32
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 4,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 2.1086,
+   "pooled_snr_10pct_db": 2.1763,
+   "exact_snr_10pct_db": 2.0955,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4938,
+     "pooled_failed": 4938,
+     "exact_failed": 4934
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4827,
+     "pooled_failed": 4817,
+     "exact_failed": 4805
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4564,
+     "pooled_failed": 4554,
+     "exact_failed": 4522
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4026,
+     "pooled_failed": 4041,
+     "exact_failed": 3979
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3205,
+     "pooled_failed": 3225,
+     "exact_failed": 3149
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2296,
+     "pooled_failed": 2308,
+     "exact_failed": 2235
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1319,
+     "pooled_failed": 1345,
+     "exact_failed": 1266
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 569,
+     "pooled_failed": 599,
+     "exact_failed": 555
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 173,
+     "pooled_failed": 215,
+     "exact_failed": 186
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 42,
+     "pooled_failed": 46,
+     "exact_failed": 43
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 8,
+     "pooled_failed": 9,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -1.868,
+   "pooled_snr_10pct_db": -1.8821,
+   "exact_snr_10pct_db": -1.9462,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 3111,
+     "pooled_failed": 3038,
+     "exact_failed": 2965
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2156,
+     "pooled_failed": 2116,
+     "exact_failed": 2058
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1310,
+     "pooled_failed": 1298,
+     "exact_failed": 1256
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 681,
+     "pooled_failed": 672,
+     "exact_failed": 633
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 261,
+     "pooled_failed": 257,
+     "exact_failed": 234
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 69,
+     "pooled_failed": 70,
+     "exact_failed": 61
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 9,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": -0.2925,
+   "pooled_snr_10pct_db": -0.2222,
+   "exact_snr_10pct_db": -0.3216,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4593,
+     "pooled_failed": 4577,
+     "exact_failed": 4559
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4043,
+     "pooled_failed": 4015,
+     "exact_failed": 3971
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3207,
+     "pooled_failed": 3215,
+     "exact_failed": 3166
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2155,
+     "pooled_failed": 2182,
+     "exact_failed": 2093
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1092,
+     "pooled_failed": 1151,
+     "exact_failed": 1074
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 362,
+     "pooled_failed": 394,
+     "exact_failed": 348
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 58,
+     "pooled_failed": 63,
+     "exact_failed": 59
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 6,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 1.0796,
+   "pooled_snr_10pct_db": 1.2335,
+   "exact_snr_10pct_db": 1.109,
+   "points": [
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4993,
+     "pooled_failed": 4985,
+     "exact_failed": 4985
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4945,
+     "pooled_failed": 4948,
+     "exact_failed": 4940
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4803,
+     "pooled_failed": 4827,
+     "exact_failed": 4804
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4415,
+     "pooled_failed": 4435,
+     "exact_failed": 4358
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3352,
+     "pooled_failed": 3446,
+     "exact_failed": 3308
+    },
+    {
+     "snr_db": 0,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1789,
+     "pooled_failed": 1952,
+     "exact_failed": 1759
+    },
+    {
+     "snr_db": 1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 570,
+     "pooled_failed": 713,
+     "exact_failed": 596
+    },
+    {
+     "snr_db": 2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 110,
+     "pooled_failed": 156,
+     "exact_failed": 119
+    },
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 9,
+     "pooled_failed": 19,
+     "exact_failed": 15
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 3,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "LMMSE",
+   "mcs": 17,
+   "zero_prior_snr_10pct_db": 5.7008,
+   "pooled_snr_10pct_db": 5.5774,
+   "exact_snr_10pct_db": 5.5335,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2019,
+     "pooled_failed": 1976,
+     "exact_failed": 1933
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1397,
+     "pooled_failed": 1335,
+     "exact_failed": 1308
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 878,
+     "pooled_failed": 828,
+     "exact_failed": 807
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 510,
+     "pooled_failed": 474,
+     "exact_failed": 463
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 294,
+     "pooled_failed": 276,
+     "exact_failed": 274
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 148,
+     "pooled_failed": 127,
+     "exact_failed": 123
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 59,
+     "pooled_failed": 46,
+     "exact_failed": 48
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 27,
+     "pooled_failed": 27,
+     "exact_failed": 26
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 10,
+     "pooled_failed": 8,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 5,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "LMMSE",
+   "mcs": 20,
+   "zero_prior_snr_10pct_db": 8.8468,
+   "pooled_snr_10pct_db": 8.6348,
+   "exact_snr_10pct_db": 8.6179,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3945,
+     "pooled_failed": 3926,
+     "exact_failed": 3883
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3335,
+     "pooled_failed": 3283,
+     "exact_failed": 3231
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2609,
+     "pooled_failed": 2536,
+     "exact_failed": 2506
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1910,
+     "pooled_failed": 1810,
+     "exact_failed": 1786
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1245,
+     "pooled_failed": 1187,
+     "exact_failed": 1173
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 774,
+     "pooled_failed": 715,
+     "exact_failed": 703
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 462,
+     "pooled_failed": 407,
+     "exact_failed": 405
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 237,
+     "pooled_failed": 202,
+     "exact_failed": 198
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 108,
+     "pooled_failed": 84,
+     "exact_failed": 79
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 45,
+     "pooled_failed": 38,
+     "exact_failed": 36
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 20,
+     "pooled_failed": 11,
+     "exact_failed": 11
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "LMMSE",
+   "mcs": 23,
+   "zero_prior_snr_10pct_db": 11.9795,
+   "pooled_snr_10pct_db": 11.7509,
+   "exact_snr_10pct_db": 11.7295,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4899,
+     "pooled_failed": 4899,
+     "exact_failed": 4889
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4755,
+     "pooled_failed": 4743,
+     "exact_failed": 4728
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4498,
+     "pooled_failed": 4473,
+     "exact_failed": 4460
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4023,
+     "pooled_failed": 3972,
+     "exact_failed": 3924
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3340,
+     "pooled_failed": 3265,
+     "exact_failed": 3222
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2632,
+     "pooled_failed": 2531,
+     "exact_failed": 2489
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1929,
+     "pooled_failed": 1819,
+     "exact_failed": 1796
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1312,
+     "pooled_failed": 1191,
+     "exact_failed": 1163
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 808,
+     "pooled_failed": 735,
+     "exact_failed": 719
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 495,
+     "pooled_failed": 440,
+     "exact_failed": 437
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 278,
+     "pooled_failed": 237,
+     "exact_failed": 229
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "EP",
+   "mcs": 17,
+   "zero_prior_snr_10pct_db": 4.4757,
+   "pooled_snr_10pct_db": 4.3978,
+   "exact_snr_10pct_db": 4.3209,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1349,
+     "pooled_failed": 1320,
+     "exact_failed": 1270
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 795,
+     "pooled_failed": 763,
+     "exact_failed": 725
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 440,
+     "pooled_failed": 417,
+     "exact_failed": 402
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 219,
+     "pooled_failed": 205,
+     "exact_failed": 195
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 68,
+     "pooled_failed": 65,
+     "exact_failed": 62
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 24,
+     "pooled_failed": 24,
+     "exact_failed": 21
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 7,
+     "exact_failed": 5
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 4,
+     "pooled_failed": 4,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "EP",
+   "mcs": 20,
+   "zero_prior_snr_10pct_db": 7.1789,
+   "pooled_snr_10pct_db": 7.1269,
+   "exact_snr_10pct_db": 7.0717,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3466,
+     "pooled_failed": 3449,
+     "exact_failed": 3398
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2692,
+     "pooled_failed": 2650,
+     "exact_failed": 2593
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1841,
+     "pooled_failed": 1807,
+     "exact_failed": 1757
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1148,
+     "pooled_failed": 1129,
+     "exact_failed": 1076
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 579,
+     "pooled_failed": 558,
+     "exact_failed": 532
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 255,
+     "pooled_failed": 235,
+     "exact_failed": 224
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 88,
+     "pooled_failed": 91,
+     "exact_failed": 77
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 22,
+     "pooled_failed": 24,
+     "exact_failed": 27
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 3,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 3,
+     "exact_failed": 3
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "EP",
+   "mcs": 23,
+   "zero_prior_snr_10pct_db": 9.6414,
+   "pooled_snr_10pct_db": 9.7609,
+   "exact_snr_10pct_db": 9.69,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4837,
+     "pooled_failed": 4840,
+     "exact_failed": 4821
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4612,
+     "pooled_failed": 4615,
+     "exact_failed": 4595
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4153,
+     "pooled_failed": 4163,
+     "exact_failed": 4104
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3386,
+     "pooled_failed": 3365,
+     "exact_failed": 3298
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2444,
+     "pooled_failed": 2436,
+     "exact_failed": 2363
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1570,
+     "pooled_failed": 1530,
+     "exact_failed": 1477
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 813,
+     "pooled_failed": 845,
+     "exact_failed": 817
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 381,
+     "pooled_failed": 424,
+     "exact_failed": 401
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 176,
+     "pooled_failed": 205,
+     "exact_failed": 208
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 73,
+     "pooled_failed": 98,
+     "exact_failed": 101
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 33,
+     "pooled_failed": 49,
+     "exact_failed": 50
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "FlexCore",
+   "mcs": 17,
+   "zero_prior_snr_10pct_db": 5.2649,
+   "pooled_snr_10pct_db": 5.2897,
+   "exact_snr_10pct_db": 5.2124,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2229,
+     "pooled_failed": 2261,
+     "exact_failed": 2194
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1416,
+     "pooled_failed": 1450,
+     "exact_failed": 1415
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 774,
+     "pooled_failed": 795,
+     "exact_failed": 742
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 296,
+     "pooled_failed": 301,
+     "exact_failed": 273
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 70,
+     "pooled_failed": 69,
+     "exact_failed": 60
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 9,
+     "pooled_failed": 13,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "FlexCore",
+   "mcs": 20,
+   "zero_prior_snr_10pct_db": 6.8493,
+   "pooled_snr_10pct_db": 6.8983,
+   "exact_snr_10pct_db": 6.7683,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4133,
+     "pooled_failed": 4206,
+     "exact_failed": 4132
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3446,
+     "pooled_failed": 3495,
+     "exact_failed": 3426
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2469,
+     "pooled_failed": 2490,
+     "exact_failed": 2414
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1318,
+     "pooled_failed": 1345,
+     "exact_failed": 1264
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 421,
+     "pooled_failed": 447,
+     "exact_failed": 378
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 68,
+     "pooled_failed": 73,
+     "exact_failed": 55
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 5,
+     "exact_failed": 3
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_c",
+   "M": 64,
+   "U": 16,
+   "qm": 6,
+   "detector": "FlexCore",
+   "mcs": 23,
+   "zero_prior_snr_10pct_db": 8.1672,
+   "pooled_snr_10pct_db": 8.2479,
+   "exact_snr_10pct_db": 8.106,
+   "points": [
+    {
+     "snr_db": 3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4952,
+     "pooled_failed": 4957,
+     "exact_failed": 4946
+    },
+    {
+     "snr_db": 4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4832,
+     "pooled_failed": 4842,
+     "exact_failed": 4822
+    },
+    {
+     "snr_db": 5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4468,
+     "pooled_failed": 4529,
+     "exact_failed": 4455
+    },
+    {
+     "snr_db": 6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3532,
+     "pooled_failed": 3615,
+     "exact_failed": 3491
+    },
+    {
+     "snr_db": 7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1986,
+     "pooled_failed": 2100,
+     "exact_failed": 1888
+    },
+    {
+     "snr_db": 8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 667,
+     "pooled_failed": 734,
+     "exact_failed": 603
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 119,
+     "pooled_failed": 156,
+     "exact_failed": 103
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 14,
+     "pooled_failed": 17,
+     "exact_failed": 8
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -7.4252,
+   "pooled_snr_10pct_db": -7.5351,
+   "exact_snr_10pct_db": -7.6128,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2275,
+     "pooled_failed": 2106,
+     "exact_failed": 1985
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1014,
+     "pooled_failed": 924,
+     "exact_failed": 859
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 407,
+     "pooled_failed": 365,
+     "exact_failed": 340
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 141,
+     "pooled_failed": 120,
+     "exact_failed": 116
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 41,
+     "pooled_failed": 40,
+     "exact_failed": 39
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 15,
+     "pooled_failed": 16,
+     "exact_failed": 15
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 3,
+     "exact_failed": 3
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": -4.7564,
+   "pooled_snr_10pct_db": -4.7854,
+   "exact_snr_10pct_db": -4.8914,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4828,
+     "pooled_failed": 4759,
+     "exact_failed": 4727
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3973,
+     "pooled_failed": 3875,
+     "exact_failed": 3740
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2638,
+     "pooled_failed": 2601,
+     "exact_failed": 2446
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1395,
+     "pooled_failed": 1361,
+     "exact_failed": 1262
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 635,
+     "pooled_failed": 611,
+     "exact_failed": 552
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 238,
+     "pooled_failed": 240,
+     "exact_failed": 222
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 82,
+     "pooled_failed": 81,
+     "exact_failed": 72
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 20,
+     "pooled_failed": 21,
+     "exact_failed": 18
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 6,
+     "exact_failed": 6
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": -2.0864,
+   "pooled_snr_10pct_db": -2.0648,
+   "exact_snr_10pct_db": -2.1881,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 5000
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 4999
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4945,
+     "pooled_failed": 4926,
+     "exact_failed": 4910
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4510,
+     "pooled_failed": 4509,
+     "exact_failed": 4408
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3420,
+     "pooled_failed": 3470,
+     "exact_failed": 3303
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2124,
+     "pooled_failed": 2203,
+     "exact_failed": 2001
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1102,
+     "pooled_failed": 1149,
+     "exact_failed": 1029
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 464,
+     "pooled_failed": 472,
+     "exact_failed": 423
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 163,
+     "pooled_failed": 167,
+     "exact_failed": 146
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -7.8143,
+   "pooled_snr_10pct_db": -7.9442,
+   "exact_snr_10pct_db": -8.0,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1906,
+     "pooled_failed": 1715,
+     "exact_failed": 1595
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 736,
+     "pooled_failed": 637,
+     "exact_failed": 600
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 245,
+     "pooled_failed": 218,
+     "exact_failed": 193
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 74,
+     "pooled_failed": 56,
+     "exact_failed": 51
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 23,
+     "pooled_failed": 21,
+     "exact_failed": 17
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 4,
+     "pooled_failed": 3,
+     "exact_failed": 4
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": -5.2781,
+   "pooled_snr_10pct_db": -5.3323,
+   "exact_snr_10pct_db": -5.4385,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4786,
+     "pooled_failed": 4717,
+     "exact_failed": 4657
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3723,
+     "pooled_failed": 3623,
+     "exact_failed": 3477
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2224,
+     "pooled_failed": 2161,
+     "exact_failed": 1987
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 999,
+     "pooled_failed": 973,
+     "exact_failed": 875
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 383,
+     "pooled_failed": 359,
+     "exact_failed": 323
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 106,
+     "pooled_failed": 110,
+     "exact_failed": 96
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 24,
+     "pooled_failed": 24,
+     "exact_failed": 16
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5,
+     "pooled_failed": 2,
+     "exact_failed": 3
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": -2.9661,
+   "pooled_snr_10pct_db": -2.9303,
+   "exact_snr_10pct_db": -3.0882,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 5000
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 4999
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4928,
+     "pooled_failed": 4911,
+     "exact_failed": 4883
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4348,
+     "pooled_failed": 4321,
+     "exact_failed": 4197
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 2962,
+     "pooled_failed": 3040,
+     "exact_failed": 2775
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1478,
+     "pooled_failed": 1567,
+     "exact_failed": 1387
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 523,
+     "pooled_failed": 548,
+     "exact_failed": 453
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 139,
+     "pooled_failed": 147,
+     "exact_failed": 116
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 28,
+     "pooled_failed": 29,
+     "exact_failed": 20
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": -6.9773,
+   "pooled_snr_10pct_db": -7.1081,
+   "exact_snr_10pct_db": -7.1839,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 3621,
+     "pooled_failed": 3283,
+     "exact_failed": 3132
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1666,
+     "pooled_failed": 1475,
+     "exact_failed": 1384
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 616,
+     "pooled_failed": 538,
+     "exact_failed": 497
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 193,
+     "pooled_failed": 155,
+     "exact_failed": 132
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 40,
+     "pooled_failed": 40,
+     "exact_failed": 32
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 8,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 6000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": -4.8718,
+   "pooled_snr_10pct_db": -4.8736,
+   "exact_snr_10pct_db": -4.9603,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4989,
+     "pooled_failed": 4964,
+     "exact_failed": 4963
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4619,
+     "pooled_failed": 4477,
+     "exact_failed": 4411
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3215,
+     "pooled_failed": 3080,
+     "exact_failed": 2912
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1589,
+     "pooled_failed": 1578,
+     "exact_failed": 1427
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 594,
+     "pooled_failed": 583,
+     "exact_failed": 527
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 155,
+     "pooled_failed": 173,
+     "exact_failed": 140
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 25,
+     "pooled_failed": 22,
+     "exact_failed": 17
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_a",
+   "M": 64,
+   "U": 16,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": -2.9934,
+   "pooled_snr_10pct_db": -2.914,
+   "exact_snr_10pct_db": -3.0794,
+   "points": [
+    {
+     "snr_db": -9,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 5000
+    },
+    {
+     "snr_db": -8,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 5000,
+     "pooled_failed": 5000,
+     "exact_failed": 5000
+    },
+    {
+     "snr_db": -7,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4996,
+     "pooled_failed": 4991,
+     "exact_failed": 4989
+    },
+    {
+     "snr_db": -6,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 4797,
+     "pooled_failed": 4760,
+     "exact_failed": 4663
+    },
+    {
+     "snr_db": -5,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 3570,
+     "pooled_failed": 3626,
+     "exact_failed": 3391
+    },
+    {
+     "snr_db": -4,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 1809,
+     "pooled_failed": 1916,
+     "exact_failed": 1654
+    },
+    {
+     "snr_db": -3,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 506,
+     "pooled_failed": 584,
+     "exact_failed": 451
+    },
+    {
+     "snr_db": -2,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 84,
+     "pooled_failed": 96,
+     "exact_failed": 71
+    },
+    {
+     "snr_db": -1,
+     "transport_blocks": 5000,
+     "zero_prior_failed": 12,
+     "pooled_failed": 10,
+     "exact_failed": 9
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 16.7816,
+   "pooled_snr_10pct_db": 16.7701,
+   "exact_snr_10pct_db": 16.6871,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1597,
+     "pooled_failed": 1582,
+     "exact_failed": 1570
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1460,
+     "pooled_failed": 1450,
+     "exact_failed": 1433
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1279,
+     "pooled_failed": 1276,
+     "exact_failed": 1250
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1131,
+     "pooled_failed": 1125,
+     "exact_failed": 1118
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 959,
+     "pooled_failed": 955,
+     "exact_failed": 940
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 802,
+     "pooled_failed": 795,
+     "exact_failed": 773
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 651,
+     "pooled_failed": 641,
+     "exact_failed": 633
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 527,
+     "pooled_failed": 505,
+     "exact_failed": 494
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 384,
+     "pooled_failed": 378,
+     "exact_failed": 372
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 280,
+     "pooled_failed": 280,
+     "exact_failed": 272
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 203,
+     "pooled_failed": 194,
+     "exact_failed": 193
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 146,
+     "pooled_failed": 142,
+     "exact_failed": 139
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 109,
+     "pooled_failed": 105,
+     "exact_failed": 104
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 70,
+     "pooled_failed": 66,
+     "exact_failed": 66
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 45,
+     "pooled_failed": 41,
+     "exact_failed": 41
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 26,
+     "pooled_failed": 28,
+     "exact_failed": 27
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 20,
+     "pooled_failed": 20,
+     "exact_failed": 20
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 11,
+     "pooled_failed": 10,
+     "exact_failed": 10
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 6,
+     "exact_failed": 7
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 21.1173,
+   "pooled_snr_10pct_db": 21.0679,
+   "exact_snr_10pct_db": 21.0378,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2208,
+     "pooled_failed": 2197,
+     "exact_failed": 2188
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2110,
+     "pooled_failed": 2108,
+     "exact_failed": 2100
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1985,
+     "pooled_failed": 1985,
+     "exact_failed": 1972
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1867,
+     "pooled_failed": 1859,
+     "exact_failed": 1846
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1728,
+     "pooled_failed": 1715,
+     "exact_failed": 1701
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1589,
+     "pooled_failed": 1579,
+     "exact_failed": 1567
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1414,
+     "pooled_failed": 1404,
+     "exact_failed": 1391
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1239,
+     "pooled_failed": 1234,
+     "exact_failed": 1210
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1057,
+     "pooled_failed": 1059,
+     "exact_failed": 1040
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 898,
+     "pooled_failed": 895,
+     "exact_failed": 881
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 730,
+     "pooled_failed": 723,
+     "exact_failed": 711
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 570,
+     "pooled_failed": 580,
+     "exact_failed": 560
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 438,
+     "pooled_failed": 431,
+     "exact_failed": 420
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 313,
+     "pooled_failed": 309,
+     "exact_failed": 305
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 218,
+     "pooled_failed": 200,
+     "exact_failed": 197
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 148,
+     "pooled_failed": 140,
+     "exact_failed": 140
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 86,
+     "pooled_failed": 83,
+     "exact_failed": 84
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 52,
+     "pooled_failed": 48,
+     "exact_failed": 45
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 24,
+     "pooled_failed": 25,
+     "exact_failed": 25
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "LMMSE",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 24.4803,
+   "pooled_snr_10pct_db": 24.4118,
+   "exact_snr_10pct_db": 24.3468,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1736,
+     "pooled_failed": 1732,
+     "exact_failed": 1731
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1680,
+     "pooled_failed": 1683,
+     "exact_failed": 1681
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1627,
+     "pooled_failed": 1625,
+     "exact_failed": 1619
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1570,
+     "pooled_failed": 1571,
+     "exact_failed": 1563
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1511,
+     "pooled_failed": 1502,
+     "exact_failed": 1502
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1442,
+     "pooled_failed": 1442,
+     "exact_failed": 1433
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1361,
+     "pooled_failed": 1359,
+     "exact_failed": 1356
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1264,
+     "pooled_failed": 1252,
+     "exact_failed": 1249
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1162,
+     "pooled_failed": 1147,
+     "exact_failed": 1138
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1048,
+     "pooled_failed": 1046,
+     "exact_failed": 1034
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 930,
+     "pooled_failed": 935,
+     "exact_failed": 923
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 796,
+     "pooled_failed": 787,
+     "exact_failed": 781
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 670,
+     "pooled_failed": 667,
+     "exact_failed": 666
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 559,
+     "pooled_failed": 552,
+     "exact_failed": 546
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 443,
+     "pooled_failed": 435,
+     "exact_failed": 426
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 335,
+     "pooled_failed": 331,
+     "exact_failed": 325
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 243,
+     "pooled_failed": 238,
+     "exact_failed": 233
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 162,
+     "pooled_failed": 156,
+     "exact_failed": 150
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 105,
+     "pooled_failed": 100,
+     "exact_failed": 100
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 11.8112,
+   "pooled_snr_10pct_db": 11.8,
+   "exact_snr_10pct_db": 11.6815,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1185,
+     "pooled_failed": 1176,
+     "exact_failed": 1158
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 936,
+     "pooled_failed": 927,
+     "exact_failed": 901
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 655,
+     "pooled_failed": 651,
+     "exact_failed": 630
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 457,
+     "pooled_failed": 444,
+     "exact_failed": 432
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 272,
+     "pooled_failed": 272,
+     "exact_failed": 253
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 152,
+     "pooled_failed": 153,
+     "exact_failed": 138
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 68,
+     "pooled_failed": 75,
+     "exact_failed": 70
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 39,
+     "pooled_failed": 35,
+     "exact_failed": 34
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 17,
+     "pooled_failed": 22,
+     "exact_failed": 19
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 9,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 3,
+     "pooled_failed": 2,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 14.9851,
+   "pooled_snr_10pct_db": 14.9267,
+   "exact_snr_10pct_db": 14.8624,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1955,
+     "pooled_failed": 1962,
+     "exact_failed": 1947
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1776,
+     "pooled_failed": 1766,
+     "exact_failed": 1756
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1550,
+     "pooled_failed": 1546,
+     "exact_failed": 1525
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1291,
+     "pooled_failed": 1290,
+     "exact_failed": 1259
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 993,
+     "pooled_failed": 993,
+     "exact_failed": 963
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 719,
+     "pooled_failed": 718,
+     "exact_failed": 691
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 467,
+     "pooled_failed": 481,
+     "exact_failed": 452
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 298,
+     "pooled_failed": 289,
+     "exact_failed": 281
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 166,
+     "pooled_failed": 160,
+     "exact_failed": 149
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 82,
+     "pooled_failed": 74,
+     "exact_failed": 66
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 37,
+     "pooled_failed": 33,
+     "exact_failed": 28
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 15,
+     "pooled_failed": 13,
+     "exact_failed": 13
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 6,
+     "pooled_failed": 7,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 1,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 0,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "EP",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 17.9779,
+   "pooled_snr_10pct_db": 17.9698,
+   "exact_snr_10pct_db": 17.8849,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1646,
+     "pooled_failed": 1644,
+     "exact_failed": 1637
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1567,
+     "pooled_failed": 1561,
+     "exact_failed": 1556
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1484,
+     "pooled_failed": 1487,
+     "exact_failed": 1472
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1364,
+     "pooled_failed": 1369,
+     "exact_failed": 1358
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1218,
+     "pooled_failed": 1233,
+     "exact_failed": 1205
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1063,
+     "pooled_failed": 1064,
+     "exact_failed": 1046
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 867,
+     "pooled_failed": 868,
+     "exact_failed": 845
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 651,
+     "pooled_failed": 669,
+     "exact_failed": 647
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 477,
+     "pooled_failed": 500,
+     "exact_failed": 462
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 312,
+     "pooled_failed": 325,
+     "exact_failed": 309
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 198,
+     "pooled_failed": 197,
+     "exact_failed": 189
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 114,
+     "pooled_failed": 118,
+     "exact_failed": 109
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 80,
+     "pooled_failed": 74,
+     "exact_failed": 72
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 43,
+     "pooled_failed": 45,
+     "exact_failed": 43
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 27,
+     "pooled_failed": 29,
+     "exact_failed": 24
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 17,
+     "pooled_failed": 19,
+     "exact_failed": 16
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 11,
+     "exact_failed": 9
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 2,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 10,
+   "zero_prior_snr_10pct_db": 9.808,
+   "pooled_snr_10pct_db": 9.8132,
+   "exact_snr_10pct_db": 9.754,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 929,
+     "pooled_failed": 954,
+     "exact_failed": 933
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 522,
+     "pooled_failed": 532,
+     "exact_failed": 512
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 263,
+     "pooled_failed": 263,
+     "exact_failed": 252
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 100,
+     "pooled_failed": 96,
+     "exact_failed": 92
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 32,
+     "pooled_failed": 35,
+     "exact_failed": 31
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 7,
+     "pooled_failed": 8,
+     "exact_failed": 6
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 1,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 13,
+   "zero_prior_snr_10pct_db": 11.1027,
+   "pooled_snr_10pct_db": 11.1451,
+   "exact_snr_10pct_db": 11.0392,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1705,
+     "pooled_failed": 1685,
+     "exact_failed": 1689
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1177,
+     "pooled_failed": 1182,
+     "exact_failed": 1162
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 698,
+     "pooled_failed": 714,
+     "exact_failed": 684
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 329,
+     "pooled_failed": 341,
+     "exact_failed": 311
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 134,
+     "pooled_failed": 141,
+     "exact_failed": 124
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 46,
+     "pooled_failed": 49,
+     "exact_failed": 45
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 15,
+     "pooled_failed": 16,
+     "exact_failed": 15
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 2,
+     "exact_failed": 2
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 3000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  },
+  {
+   "channel": "cdl_d",
+   "M": 16,
+   "U": 8,
+   "qm": 4,
+   "detector": "FlexCore",
+   "mcs": 16,
+   "zero_prior_snr_10pct_db": 12.3562,
+   "pooled_snr_10pct_db": 12.3932,
+   "exact_snr_10pct_db": 12.262,
+   "points": [
+    {
+     "snr_db": 8,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1536,
+     "pooled_failed": 1534,
+     "exact_failed": 1530
+    },
+    {
+     "snr_db": 9,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1264,
+     "pooled_failed": 1270,
+     "exact_failed": 1250
+    },
+    {
+     "snr_db": 10,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 894,
+     "pooled_failed": 916,
+     "exact_failed": 891
+    },
+    {
+     "snr_db": 11,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 536,
+     "pooled_failed": 565,
+     "exact_failed": 540
+    },
+    {
+     "snr_db": 12,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 277,
+     "pooled_failed": 277,
+     "exact_failed": 254
+    },
+    {
+     "snr_db": 13,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 111,
+     "pooled_failed": 121,
+     "exact_failed": 102
+    },
+    {
+     "snr_db": 14,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 42,
+     "pooled_failed": 42,
+     "exact_failed": 37
+    },
+    {
+     "snr_db": 15,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 14,
+     "pooled_failed": 18,
+     "exact_failed": 14
+    },
+    {
+     "snr_db": 16,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 1,
+     "pooled_failed": 0,
+     "exact_failed": 1
+    },
+    {
+     "snr_db": 17,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 18,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 19,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 20,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 21,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 22,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 23,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 24,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 25,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    },
+    {
+     "snr_db": 26,
+     "transport_blocks": 2000,
+     "zero_prior_failed": 0,
+     "pooled_failed": 0,
+     "exact_failed": 0
+    }
+   ]
+  }
+ ]
+}

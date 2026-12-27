@@ -141,39 +141,39 @@
         },
         "K-best": {
           "fp64": {
-            "snr_10pct_db": 7.305,
+            "snr_10pct_db": 6.708,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 14
+            "min_bler_snr_db": 12
           },
           "fp32": {
-            "snr_10pct_db": 7.305,
+            "snr_10pct_db": 6.708,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 14
+            "min_bler_snr_db": 12
           },
           "fp16_mixed": {
-            "snr_10pct_db": 7.305,
-            "delta_vs_fp64_db": 0.0,
+            "snr_10pct_db": 6.701,
+            "delta_vs_fp64_db": -0.007,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 14
+            "min_bler_snr_db": 10
           },
           "bf16": {
-            "snr_10pct_db": 7.296,
-            "delta_vs_fp64_db": -0.009,
+            "snr_10pct_db": 7.203,
+            "delta_vs_fp64_db": 0.495,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 14
+            "min_bler_snr_db": 22
           },
           "fp16_pure": {
-            "snr_10pct_db": 7.301,
-            "delta_vs_fp64_db": -0.004,
+            "snr_10pct_db": 6.722,
+            "delta_vs_fp64_db": 0.015,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 14
+            "min_bler_snr_db": 10
           }
         },
         "FlexCore": {
@@ -291,8 +291,8 @@
       "paired_slot_statistics": {
         "slots": 400,
         "users_on_target_mcs_per_slot": 3,
-        "intra_slot_correlation_rho_median": 0.131,
-        "intra_slot_design_effect_median": 1.261,
+        "intra_slot_correlation_rho_median": 0.126,
+        "intra_slot_design_effect_median": 1.252,
         "paired_vs_flexcore": {
           "LMMSE": {
             "marginal_slot_ci95_halfwidth_db": 0.63,
@@ -306,11 +306,17 @@
             "paired_diff_ci95_halfwidth_db": 0.222,
             "unpaired_diff_ci95_halfwidth_db": 0.366
           },
+          "SVD-OAMP": {
+            "marginal_slot_ci95_halfwidth_db": 0.319,
+            "paired_diff_vs_flexcore_median_db": 3.118,
+            "paired_diff_ci95_halfwidth_db": 0.236,
+            "unpaired_diff_ci95_halfwidth_db": 0.376
+          },
           "K-best": {
-            "marginal_slot_ci95_halfwidth_db": 0.198,
-            "paired_diff_vs_flexcore_median_db": 0.464,
-            "paired_diff_ci95_halfwidth_db": 0.09,
-            "unpaired_diff_ci95_halfwidth_db": 0.28
+            "marginal_slot_ci95_halfwidth_db": 0.18,
+            "paired_diff_vs_flexcore_median_db": -0.13,
+            "paired_diff_ci95_halfwidth_db": 0.072,
+            "unpaired_diff_ci95_halfwidth_db": 0.268
           },
           "FlexCore": {
             "marginal_slot_ci95_halfwidth_db": 0.198,
@@ -451,39 +457,39 @@
         },
         "K-best": {
           "fp64": {
-            "snr_10pct_db": 13.114,
+            "snr_10pct_db": 10.572,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
             "min_bler_snr_db": 20
           },
           "fp32": {
-            "snr_10pct_db": 13.114,
+            "snr_10pct_db": 10.572,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
             "min_bler_snr_db": 20
           },
           "fp16_mixed": {
-            "snr_10pct_db": 13.119,
-            "delta_vs_fp64_db": 0.005,
+            "snr_10pct_db": 10.574,
+            "delta_vs_fp64_db": 0.001,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
             "min_bler_snr_db": 20
           },
           "bf16": {
-            "snr_10pct_db": 13.2,
-            "delta_vs_fp64_db": 0.085,
-            "high_snr_bler": 0.0,
-            "min_bler": 0.0,
-            "min_bler_snr_db": 23
+            "snr_10pct_db": null,
+            "delta_vs_fp64_db": null,
+            "high_snr_bler": 0.2275,
+            "min_bler": 0.18167,
+            "min_bler_snr_db": 17
           },
           "fp16_pure": {
-            "snr_10pct_db": 13.135,
-            "delta_vs_fp64_db": 0.02,
+            "snr_10pct_db": 10.627,
+            "delta_vs_fp64_db": 0.055,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 23
+            "min_bler_snr_db": 20
           }
         },
         "FlexCore": {
@@ -718,39 +724,39 @@
         },
         "K-best": {
           "fp64": {
-            "snr_10pct_db": 7.494,
+            "snr_10pct_db": 7.109,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 12
+            "min_bler_snr_db": 10
           },
           "fp32": {
-            "snr_10pct_db": 7.494,
+            "snr_10pct_db": 7.109,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 12
+            "min_bler_snr_db": 10
           },
           "fp16_mixed": {
-            "snr_10pct_db": 7.475,
-            "delta_vs_fp64_db": -0.019,
+            "snr_10pct_db": 7.1,
+            "delta_vs_fp64_db": -0.008,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 12
+            "min_bler_snr_db": 10
           },
           "bf16": {
-            "snr_10pct_db": 7.638,
-            "delta_vs_fp64_db": 0.144,
-            "high_snr_bler": 0.0,
-            "min_bler": 0.0,
-            "min_bler_snr_db": 12
+            "snr_10pct_db": 8.948,
+            "delta_vs_fp64_db": 1.84,
+            "high_snr_bler": 0.004,
+            "min_bler": 0.004,
+            "min_bler_snr_db": 24
           },
           "fp16_pure": {
-            "snr_10pct_db": 7.492,
-            "delta_vs_fp64_db": -0.002,
+            "snr_10pct_db": 7.098,
+            "delta_vs_fp64_db": -0.011,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 12
+            "min_bler_snr_db": 10
           }
         },
         "FlexCore": {
@@ -905,8 +911,8 @@
             "snr_10pct_db": null,
             "delta_vs_fp64_db": null,
             "high_snr_bler": 1.0,
-            "min_bler": 0.5575,
-            "min_bler_snr_db": 16
+            "min_bler": 0.528,
+            "min_bler_snr_db": 14
           }
         },
         "EP": {
@@ -942,28 +948,28 @@
             "snr_10pct_db": 10.646,
             "delta_vs_fp64_db": 0.541,
             "high_snr_bler": 1.0,
-            "min_bler": 0.0525,
-            "min_bler_snr_db": 12
+            "min_bler": 0.0495,
+            "min_bler_snr_db": 14
           }
         },
         "SVD-OAMP": {
           "fp64": {
-            "snr_10pct_db": 12.307,
+            "snr_10pct_db": 12.317,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
             "min_bler_snr_db": 22
           },
           "fp32": {
-            "snr_10pct_db": 12.312,
+            "snr_10pct_db": 12.322,
             "delta_vs_fp64_db": 0.005,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
             "min_bler_snr_db": 22
           },
           "fp16_mixed": {
-            "snr_10pct_db": 12.204,
-            "delta_vs_fp64_db": -0.103,
+            "snr_10pct_db": 12.192,
+            "delta_vs_fp64_db": -0.125,
             "high_snr_bler": 0.0205,
             "min_bler": 0.0025,
             "min_bler_snr_db": 20
@@ -976,8 +982,8 @@
             "min_bler_snr_db": 8
           },
           "fp16_pure": {
-            "snr_10pct_db": 14.465,
-            "delta_vs_fp64_db": 2.158,
+            "snr_10pct_db": 13.499,
+            "delta_vs_fp64_db": 1.181,
             "high_snr_bler": 0.5685,
             "min_bler": 0.0755,
             "min_bler_snr_db": 16
@@ -985,39 +991,39 @@
         },
         "K-best": {
           "fp64": {
-            "snr_10pct_db": 21.323,
+            "snr_10pct_db": 14.431,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 30
+            "min_bler_snr_db": 22
           },
           "fp32": {
-            "snr_10pct_db": 21.323,
+            "snr_10pct_db": 14.431,
             "delta_vs_fp64_db": 0.0,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 30
+            "min_bler_snr_db": 22
           },
           "fp16_mixed": {
-            "snr_10pct_db": 21.312,
-            "delta_vs_fp64_db": -0.011,
-            "high_snr_bler": 0.0005,
-            "min_bler": 0.0005,
-            "min_bler_snr_db": 30
-          },
-          "bf16": {
-            "snr_10pct_db": 21.686,
-            "delta_vs_fp64_db": 0.363,
-            "high_snr_bler": 0.003,
-            "min_bler": 0.003,
-            "min_bler_snr_db": 30
-          },
-          "fp16_pure": {
-            "snr_10pct_db": 21.274,
-            "delta_vs_fp64_db": -0.049,
+            "snr_10pct_db": 14.409,
+            "delta_vs_fp64_db": -0.023,
             "high_snr_bler": 0.0,
             "min_bler": 0.0,
-            "min_bler_snr_db": 30
+            "min_bler_snr_db": 22
+          },
+          "bf16": {
+            "snr_10pct_db": null,
+            "delta_vs_fp64_db": null,
+            "high_snr_bler": 1.0,
+            "min_bler": 0.9985,
+            "min_bler_snr_db": 8
+          },
+          "fp16_pure": {
+            "snr_10pct_db": null,
+            "delta_vs_fp64_db": null,
+            "high_snr_bler": 0.998,
+            "min_bler": 0.534,
+            "min_bler_snr_db": 14
           }
         },
         "FlexCore": {
@@ -1053,8 +1059,8 @@
             "snr_10pct_db": null,
             "delta_vs_fp64_db": null,
             "high_snr_bler": 0.9995,
-            "min_bler": 0.9775,
-            "min_bler_snr_db": 16
+            "min_bler": 0.9765,
+            "min_bler_snr_db": 14
           }
         },
         "LFSD": {
@@ -1090,8 +1096,8 @@
             "snr_10pct_db": null,
             "delta_vs_fp64_db": null,
             "high_snr_bler": 0.9905,
-            "min_bler": 0.983,
-            "min_bler_snr_db": 16
+            "min_bler": 0.9825,
+            "min_bler_snr_db": 14
           }
         },
         "STS-SD": {

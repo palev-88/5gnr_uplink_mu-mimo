@@ -721,32 +721,30 @@
         "real_reference": "preserved",
         "mcs10": {
           "real": {
-            "snr_db": 13.23
+            "snr_db": 12.29
           },
           "complex": {
-            "snr_db": 12.67
+            "snr_db": 11.93
           },
-          "delta_db": -0.56
+          "delta_db": -0.36
         },
         "mcs13": {
           "real": {
-            "snr_db": 18.2
+            "snr_db": 15.53
           },
           "complex": {
-            "snr_db": 16.22
+            "snr_db": 14.52
           },
-          "delta_db": -1.98
+          "delta_db": -1.01
         },
         "mcs16": {
           "real": {
-            "snr_db": null,
-            "lowest_bler": 0.169,
-            "lowest_snr": 24
+            "snr_db": 21.91
           },
           "complex": {
-            "snr_db": 21.64
+            "snr_db": 18.06
           },
-          "delta_db": null
+          "delta_db": -3.85
         }
       },
       "prewhitened_all_methods :: LFSD": {
@@ -1523,28 +1521,28 @@
         "real_reference": "real_rerun",
         "mcs10": {
           "real": {
-            "snr_db": 2.8
+            "snr_db": 2.59
           },
           "complex": {
-            "snr_db": 2.67
+            "snr_db": 2.43
           },
-          "delta_db": -0.13
+          "delta_db": -0.16
         },
         "mcs13": {
           "real": {
             "snr_db": 5.77
           },
           "complex": {
-            "snr_db": 5.47
+            "snr_db": 5.4
           },
-          "delta_db": -0.3
+          "delta_db": -0.37
         },
         "mcs16": {
           "real": {
-            "snr_db": 10.05
+            "snr_db": 10.21
           },
           "complex": {
-            "snr_db": 9.31
+            "snr_db": 9.47
           },
           "delta_db": -0.74
         }
@@ -2055,30 +2053,30 @@
         "real_reference": "preserved",
         "mcs10": {
           "real": {
-            "snr_db": 2.46
+            "snr_db": 2.04
           },
           "complex": {
-            "snr_db": 2.57
+            "snr_db": 2.18
           },
-          "delta_db": 0.11
+          "delta_db": 0.14
         },
         "mcs13": {
           "real": {
-            "snr_db": 4.76
+            "snr_db": 4.34
           },
           "complex": {
-            "snr_db": 4.92
+            "snr_db": 4.51
           },
-          "delta_db": 0.16
+          "delta_db": 0.17
         },
         "mcs16": {
           "real": {
-            "snr_db": 7.34
+            "snr_db": 6.74
           },
           "complex": {
-            "snr_db": 7.41
+            "snr_db": 6.88
           },
-          "delta_db": 0.07
+          "delta_db": 0.14
         }
       },
       "prewhitened_all_methods :: LFSD": {
@@ -3171,36 +3169,36 @@
           "mcs10": {
             "preserved": {
               "snr_db": null,
-              "lowest_bler": 0.1323,
-              "lowest_snr": 20
+              "lowest_bler": 0.1433,
+              "lowest_snr": 16
             },
             "real_rerun": {
               "snr_db": null,
-              "lowest_bler": 0.1323,
-              "lowest_snr": 20
+              "lowest_bler": 0.1433,
+              "lowest_snr": 16
             }
           },
           "mcs13": {
             "preserved": {
               "snr_db": null,
-              "lowest_bler": 0.2804,
+              "lowest_bler": 0.3062,
               "lowest_snr": 20
             },
             "real_rerun": {
               "snr_db": null,
-              "lowest_bler": 0.2804,
+              "lowest_bler": 0.3062,
               "lowest_snr": 20
             }
           },
           "mcs16": {
             "preserved": {
               "snr_db": null,
-              "lowest_bler": 0.4276,
+              "lowest_bler": 0.483,
               "lowest_snr": 20
             },
             "real_rerun": {
               "snr_db": null,
-              "lowest_bler": 0.4276,
+              "lowest_bler": 0.483,
               "lowest_snr": 20
             }
           }
@@ -3208,12 +3206,12 @@
         "mcs10": {
           "real": {
             "snr_db": null,
-            "lowest_bler": 0.1323,
-            "lowest_snr": 20
+            "lowest_bler": 0.1433,
+            "lowest_snr": 16
           },
           "complex": {
             "snr_db": null,
-            "lowest_bler": 0.1313,
+            "lowest_bler": 0.142,
             "lowest_snr": 20
           },
           "delta_db": null
@@ -3221,25 +3219,25 @@
         "mcs13": {
           "real": {
             "snr_db": null,
-            "lowest_bler": 0.2804,
+            "lowest_bler": 0.3062,
             "lowest_snr": 20
           },
           "complex": {
             "snr_db": null,
-            "lowest_bler": 0.2808,
-            "lowest_snr": 20
+            "lowest_bler": 0.3104,
+            "lowest_snr": 16
           },
           "delta_db": null
         },
         "mcs16": {
           "real": {
             "snr_db": null,
-            "lowest_bler": 0.4276,
+            "lowest_bler": 0.483,
             "lowest_snr": 20
           },
           "complex": {
             "snr_db": null,
-            "lowest_bler": 0.4256,
+            "lowest_bler": 0.4854,
             "lowest_snr": 20
           },
           "delta_db": null

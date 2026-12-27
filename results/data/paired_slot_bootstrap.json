@@ -1,0 +1,90 @@
+{
+ "scope": "Stage C/D zero-prior campaigns; joint resampling of slot indices across SNR points and detectors",
+ "draws": 2000,
+ "seed": 1,
+ "marginal": {
+  "thresholds": 114,
+  "halfwidth_db": {
+   "p10": 0.076,
+   "p25": 0.098,
+   "median": 0.161,
+   "p75": 0.206,
+   "p90": 0.319,
+   "max": 0.755
+  },
+  "published_block_halfwidth_db": {
+   "p10": 0.052,
+   "p25": 0.069,
+   "median": 0.109,
+   "p75": 0.169,
+   "p90": 0.241,
+   "max": 0.664
+  },
+  "published_slot_halfwidth_db": {
+   "p10": 0.128,
+   "p25": 0.144,
+   "median": 0.177,
+   "p75": 0.253,
+   "p90": 0.383,
+   "max": 1.421
+  },
+  "ratio_to_block": {
+   "p10": 1.174,
+   "p25": 1.235,
+   "median": 1.373,
+   "p75": 1.556,
+   "p90": 1.678,
+   "max": 2.093
+  },
+  "ratio_to_slot": {
+   "p10": 0.52,
+   "p25": 0.611,
+   "median": 0.81,
+   "p75": 0.986,
+   "p90": 1.194,
+   "max": 1.27
+  },
+  "fraction_above_slot": 0.246,
+  "median_ratio_to_slot_by_ues_per_mcs": {
+   "1": 1.2,
+   "2": 0.95,
+   "3": 0.81,
+   "5": 0.68,
+   "6": 0.61,
+   "8": 0.5
+  }
+ },
+ "adjacent_pairs": {
+  "pairs": 1228,
+  "halfwidth_db": {
+   "p10": 0.023,
+   "p25": 0.038,
+   "median": 0.065,
+   "p75": 0.136,
+   "p90": 0.241,
+   "max": 1.13
+  },
+  "significant_fraction_by_difference_db": {
+   "0-0.05": {
+    "pairs": 270,
+    "significant": 0.111
+   },
+   "0.05-0.1": {
+    "pairs": 107,
+    "significant": 0.673
+   },
+   "0.1-0.2": {
+    "pairs": 151,
+    "significant": 0.868
+   },
+   "0.2-0.5": {
+    "pairs": 284,
+    "significant": 0.986
+   },
+   "0.5-inf": {
+    "pairs": 416,
+    "significant": 0.998
+   }
+  }
+ }
+}

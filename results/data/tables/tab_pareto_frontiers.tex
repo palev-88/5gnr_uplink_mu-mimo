@@ -3,23 +3,23 @@
 Channel & $M\times U$ & Mod.\ (MCS) & Choice ($\delta\!=\!0.5$) & SNR & $\Delta_{\mathrm{opt}}$ & Gain vs.\ \texttt{LMMSE} & Det.+Setup & Det.+Interp. & Adjacent Fixed Step \\
  &  &  &  & [dB] & [dB] & [dB] & [CMAC/RE] & [GCMAC/sl] & ($\Delta$SNR, Cost/RE) \\
 \midrule
-    CDL-C & $4\times 3$ & 16Q (13) & \textbf{\texttt{K-best}} & $10.52$ & $0.01^\approx$ & $+6.76$ & 196 & 0.01 & \texttt{LFSD} ($-0.01^\approx$, 870) \\
-    CDL-A & $16\times 8$ & 16Q (13) & \textbf{\texttt{EP}} & $0.35$ & $0.03^\approx$ & $+0.94$ & 2,896 & 0.12 & \texttt{SUMIS} ($-0.03^\approx$, 4.6k) \\
-    CDL-C & $16\times 8$ & 16Q (13) & \textbf{\texttt{FlexCore}} & $6.69$ & $0.00$ & $+6.35$ & 5,848 & 0.23 & \texttt{K-best} ($+0.51$, 1.5k) \\
-    CDL-D & $16\times 8$ & 16Q (13) & \textbf{\texttt{FlexCore}} & $11.10$ & $0.25$ & $+10.02$ & 5,848 & 0.23 & \texttt{LFSD} ($-0.25$, 8.8k) \\
+    CDL-C & $4\times 3$ & 16Q (13) & \textbf{\texttt{K-best}} & $10.53$ & $0.02^\approx$ & $+6.75$ & 196 & 0.01 & \texttt{LFSD} ($-0.02^\approx$, 870) \\
+    CDL-A & $16\times 8$ & 16Q (13) & \textbf{\texttt{K-best}} & $0.80$ & $0.48$ & $+0.49$ & 1,519 & 0.07 & \texttt{EP} ($-0.45$, 2.9k) \\
+    CDL-C & $16\times 8$ & 16Q (13) & \textbf{\texttt{K-best}} & $6.64$ & $0.00$ & $+6.40$ & 1,519 & 0.07 & \texttt{LMMSE} ($+6.40$, 289) \\
+    CDL-D & $16\times 8$ & 16Q (13) & \textbf{\texttt{K-best}} & $10.72$ & $0.00$ & $+10.40$ & 1,519 & 0.07 & \texttt{LMMSE} ($+10.40$, 289) \\
     CDL-C & $64\times 16$ & 16Q (10) & \textbf{\texttt{SVD-OAMP}} & $-2.68$ & $0.04^\approx$ & $+1.21$ & 8,578 & 0.38 & \texttt{EP} ($-0.04^\approx$, 18.8k) \\
-    CDL-C & $64\times 16$ & 16Q (16) & \textbf{\texttt{K-best}} & $1.36$ & $0.28$ & $+3.82$ & 7,159 & 0.32 & \texttt{FlexCore} ($-0.28$, 21.9k) \\
-    CDL-C & $64\times 16$ & 64Q (20) & \textbf{\texttt{K-best}} & $7.21$ & $0.36$ & $+1.64$ & 8,185 & 0.36 & \texttt{EP} ($-0.03^\approx$, 19.7k) \\
-    CDL-D & $64\times 16$ & 64Q (20) & \textbf{\texttt{FlexCore}} & $12.76$ & $0.00$ & $+5.32$ & 25,947 & 1.06 & \texttt{K-best} ($+1.78$, 8.2k) \\
-    UMa & $64\times 16$ & QPSK (6) & \textbf{\texttt{K-best}} & $-6.70$ & $0.00$ & $+2.11$ & 6,614 & 0.30 & \texttt{LFSD} ($+1.04$, 5.5k) \\
-    DeepMIMO LOS & $64\times 16$ & 16Q (13) & \textbf{\texttt{FlexCore}} & $10.15$ & $0.03^\approx$ & $+11.11$ & 21,851 & 0.90 & \texttt{LFSD} ($-0.03^\approx$, 37.5k) \\
-    DeepMIMO NLOS & $64\times 16$ & 16Q (13) & \textbf{\texttt{FlexCore}} & $16.32$ & $0.49$ & \textit{10.3\%@40} & 21,851 & 0.90 & \texttt{LFSD} ($-0.49$, 37.5k) \\
-    DeepMIMO NLOS & $256\times 16$ & 16Q (13) & \textbf{\texttt{FlexCore}} & $1.16$ & $0.00$ & $+5.97$ & 29,019 & 1.30 & \texttt{K-best} ($+1.19$, 14.3k) \\
+    CDL-C & $64\times 16$ & 16Q (16) & \textbf{\texttt{K-best}} & $0.86$ & $0.00$ & $+4.32$ & 7,159 & 0.32 & \texttt{LMMSE} ($+4.32$, 2.2k) \\
+    CDL-C & $64\times 16$ & 64Q (20) & \textbf{\texttt{K-best}} & $6.80$ & $0.00$ & $+2.05$ & 8,185 & 0.36 & \texttt{LMMSE} ($+2.05$, 2.2k) \\
+    CDL-D & $64\times 16$ & 64Q (20) & \textbf{\texttt{K-best}} & $12.32$ & $0.00$ & $+5.76$ & 8,185 & 0.36 & \texttt{LMMSE} ($+5.76$, 2.2k) \\
+    UMa & $64\times 16$ & QPSK (6) & \textbf{\texttt{K-best}} & $-6.89$ & $0.00$ & $+2.30$ & 6,614 & 0.30 & \texttt{LFSD} ($+1.23$, 5.5k) \\
+    DeepMIMO LOS & $64\times 16$ & 16Q (13) & \textbf{\texttt{K-best}} & $9.75$ & $0.00$ & $+11.51$ & 7,159 & 0.32 & \texttt{LMMSE} ($+11.51$, 2.2k) \\
+    DeepMIMO NLOS & $64\times 16$ & 16Q (13) & \textbf{\texttt{K-best}} & $15.78$ & $0.00$ & \textit{10.3\%@40} & 7,159 & 0.32 & \textit{sole fixed} \\
+    DeepMIMO NLOS & $256\times 16$ & 16Q (13) & \textbf{\texttt{K-best}} & $1.06$ & $0.00$ & $+6.07$ & 14,327 & 0.72 & \texttt{SVD-OAMP} ($+4.57$, 13.8k) \\
     CDL-C & $256\times 24$ & 64Q (20) & \textbf{\texttt{LMMSE}} & $-4.22$ & $0.42$ & $0.00$ (base) & 15,045 & 0.73 & \texttt{SVD-OAMP} ($-0.35$, 31.6k) \\
-    CDL-D & $256\times 24$ & 16Q (16) & \textbf{\texttt{K-best}} & $-2.65$ & $0.44$ & $+3.35$ & 31,172 & 1.26 & \texttt{FlexCore} ($-0.44$, 62.4k) \\
+    CDL-D & $256\times 24$ & 16Q (16) & \textbf{\texttt{K-best}} & $-3.47$ & $0.00$ & $+4.17$ & 31,172 & 1.26 & \texttt{LMMSE} ($+4.17$, 15.0k) \\
     UMa & $256\times 24$ & 16Q (13) & \textbf{\texttt{LMMSE}} & $-8.56$ & $0.47$ & $0.00$ (base) & 14,985 & 0.73 & \texttt{SVD-OAMP} ($-0.45$, 30.3k) \\
-    CDL-C & $256\times 48$ & 16Q (16) & \textbf{\texttt{SVD-OAMP}} & $-4.76$ & $0.11$ & $+2.72$ & 168,016 & 3.79 & \texttt{EP} ($-0.11$, 468.6k) \\
-    CDL-C & $16\times 16$ & QPSK (6) & \textbf{\texttt{EP}} & $10.02$ & $0.00$ & $+17.48$ & 17,111 & 0.68 & \texttt{SVD-OAMP} ($+2.02$, 6.8k) \\
-    DeepMIMO LOS & $16\times 16$ & QPSK (6) & \textbf{\texttt{EP}} & $18.14$ & $0.00$ & \textit{27.9\%@36} & 17,111 & 0.68 & \texttt{LFSD} ($+1.96$, 3.2k) \\
+    CDL-C & $256\times 48$ & 16Q (16) & \textbf{\texttt{K-best}} & $-5.12$ & $0.00$ & $+3.08$ & 149,698 & 3.43 & \texttt{LMMSE} ($+3.08$, 71.3k) \\
+    CDL-C & $16\times 16$ & QPSK (6) & \textbf{\texttt{EP}} & $10.02$ & $0.00$ & $+17.48$ & 17,111 & 0.68 & \texttt{SVD-OAMP} ($+2.14$, 6.8k) \\
+    DeepMIMO LOS & $16\times 16$ & QPSK (6) & \textbf{\texttt{K-best}} & $12.97$ & $0.00$ & \textit{27.9\%@36} & 4,822 & 0.20 & \texttt{LFSD} ($+7.13$, 3.2k) \\
 \bottomrule
 \end{tabular}
